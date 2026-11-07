@@ -1,0 +1,246 @@
+{
+  "status": "PASS",
+  "checks": {
+    "context.bin": {
+      "new": "5c97cb02c9217dd546efe985948551e7d766b9beb8514426402f560e75a7e2b7",
+      "old": "5c97cb02c9217dd546efe985948551e7d766b9beb8514426402f560e75a7e2b7"
+    },
+    "text_tags.bin": {
+      "new": "fe825621da495ffd54f41244cb8cdda76cd62055adba53dd28d2a2e344b2bfb1",
+      "old": "fe825621da495ffd54f41244cb8cdda76cd62055adba53dd28d2a2e344b2bfb1"
+    },
+    "encoder_token_ids.i32": {
+      "new": "1026d6776801ddc20d170b0bcf71905d0444071995e1cd222e9b48cdd4370f97",
+      "old": "1026d6776801ddc20d170b0bcf71905d0444071995e1cd222e9b48cdd4370f97"
+    },
+    "encoder_qwen_positions.i32": {
+      "new": "2f20fbbd667b732bb7b379c81834d87f123d1ecdab316c620fbfe938db48113b",
+      "old": "2f20fbbd667b732bb7b379c81834d87f123d1ecdab316c620fbfe938db48113b"
+    },
+    "packed_input.bin": {
+      "new": "67b1b72ee34fc4b17ef9491c654f69e0ee18cd929732611762e67d37dafc3830",
+      "old": "67b1b72ee34fc4b17ef9491c654f69e0ee18cd929732611762e67d37dafc3830"
+    },
+    "model_input.bin": {
+      "new": "67b1b72ee34fc4b17ef9491c654f69e0ee18cd929732611762e67d37dafc3830",
+      "old": "67b1b72ee34fc4b17ef9491c654f69e0ee18cd929732611762e67d37dafc3830"
+    },
+    "refiner/refined_context.f32": {
+      "new": "ced8a60ca5682c7db2965d05bedfc82e2c5b435e280fd5695dd7f18e88dbb0ca",
+      "old": "ced8a60ca5682c7db2965d05bedfc82e2c5b435e280fd5695dd7f18e88dbb0ca"
+    }
+  },
+  "queue_seconds": 15.393307586000446,
+  "raw_request_fingerprint": "prompt=48ef36bcd9c83fe8c795d3e6080380315214469e55ef48f36c3f7774ac47ac10|count=0",
+  "source_contracts": {
+    "asset_receipt_sha256": "06d6edeab46c64cc530fdd3d749b5f2b687464454a1f7865a339dfa5f8a817ba",
+    "capture_build_receipt_sha256": "168720c75788176a37a5e82ea0d5f6ea0ff1eef6adeb2f3387b69748a2a40387",
+    "conditioning_backend": {
+      "actual_producers": {
+        "native_encoder_binary_sha256": {
+          "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/native_encoder/bin/h3_vision_dual_probe_server_dynamic": "402907fe82f20a51a78ea017aad5cec6f7003de9f550f56f5ee106783cdd11ca"
+        },
+        "native_encoder_source": {
+          "path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/native_encoder/h3_vision_dual_probe_server_dynamic.cpp",
+          "sha256": "236cd90dec584d9d344ea5e275b4c12a65cf6834ec017ab82d6a5a259265f85a"
+        },
+        "python_worker": {
+          "path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/python_worker/conditioning_resident.py",
+          "sha256": "de06870f98f307f4daf495d65076f97c012c76585800e2e5edd579bbaa1383ce"
+        },
+        "raw_condition_client": {
+          "path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/raw_condition.py",
+          "sha256": "9382cc050925ba4cd15093d92debd65f43b2ebadf1df33ca548d0c0460c1bf16"
+        },
+        "refiner_client": {
+          "path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/refiner_client.py",
+          "sha256": "e745abe787073c8ff84ada6f1406edbd822c0111243e838c0ea8dd5af1f29127"
+        },
+        "worker_config": {
+          "path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/python_worker/worker-config.json",
+          "sha256": "7f59ae52a38f9d897b32bd441d278c2287330aa7707b109a2fe4655d319e6593"
+        }
+      },
+      "assets": {
+        "adapter": {
+          "path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+          "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3"
+        },
+        "base_families": {
+          "FL2VA": {
+            "path": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+            "sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+          },
+          "Ref2VA": {
+            "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+            "sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+          }
+        },
+        "clipproj": {
+          "path": "/home/debian/research/h3-ref2va-720-4b-20261031/encoder/weights/mmh3-4b-ClipProj-v3.1-mlp.safetensors",
+          "sha256": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0"
+        },
+        "q4_map": {
+          "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+          "sha256": "7274d63f97e08c2bd7906d2eef6a7219178413fc8ca6c1a53aec385fc6fdd27a"
+        },
+        "selected_base": {
+          "path": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+          "sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+        },
+        "selected_base_family": "FL2VA",
+        "text_gguf": {
+          "path": "/home/debian/h3-clipproj-interop-20261028/Qwen3-VL-4B-Instruct-UD-Q4_K_XL.gguf"
+        },
+        "vision_gguf": {
+          "path": "/home/debian/h3-4b-visiontower-20261030/qwen3vl_4b_visiontower_bf16.gguf"
+        }
+      },
+      "config": {
+        "path": "/home/debian/research/h3-service/config/conditioning_backend.json",
+        "sha256": "67cb9f2110d506576e14e4e93a6972a69cac027e4ba45a70b8fbb99be6e196b4"
+      },
+      "enabled": true,
+      "manifest": {
+        "path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/MANIFEST.json",
+        "schema": "h3-conditioning-resident-release-v1",
+        "sha256": "c8234da2eeaba1331c93a5a6179602ce0a38fd9b1eaeeca5abfbdcdcc58f68fe",
+        "status": "QUALIFIED_PRODUCTION_READY"
+      },
+      "native_encoder_binary_sha256": {
+        "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/native_encoder/bin/h3_vision_dual_probe_server_dynamic": "402907fe82f20a51a78ea017aad5cec6f7003de9f550f56f5ee106783cdd11ca"
+      },
+      "release": "conditioning-resident-v1",
+      "verified_release_files": {
+        "client.py": "c2f4d1a73866be152ffb4cc7dbcd999da88d13f05081eba210c2dcfc3243da48",
+        "native_encoder/BUILD.json": "b10841c075fbbf6be52a600a9098f773edddcf5a01859af01ebc1ec6df3d01ed",
+        "native_encoder/bin/h3_vision_dual_probe_server_dynamic": "402907fe82f20a51a78ea017aad5cec6f7003de9f550f56f5ee106783cdd11ca",
+        "native_encoder/build.sh": "1235f33c6ab30f72d1109e511804df1aec39fac4ed4fd4e7d5ddb4d3673b2895",
+        "native_encoder/h3_vision_dual_probe_server_dynamic.cpp": "236cd90dec584d9d344ea5e275b4c12a65cf6834ec017ab82d6a5a259265f85a",
+        "native_encoder/include/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+        "native_encoder/include/request_json.hpp": "0206ace36d834784bc58410281dd36ed826b81fabcf0bbfd0c3aac51e2703ec6",
+        "python_worker/conditioning_resident.py": "de06870f98f307f4daf495d65076f97c012c76585800e2e5edd579bbaa1383ce",
+        "python_worker/worker-config.json": "7f59ae52a38f9d897b32bd441d278c2287330aa7707b109a2fe4655d319e6593",
+        "raw_condition.py": "9382cc050925ba4cd15093d92debd65f43b2ebadf1df33ca548d0c0460c1bf16",
+        "refiner_client.py": "e745abe787073c8ff84ada6f1406edbd822c0111243e838c0ea8dd5af1f29127"
+      }
+    },
+    "encoder_family": "Qwen3-VL-4B tap24 + ClipProj v3.1 MLP",
+    "larry_receipt_sha256": "c53ac0163d01428ccc047062d59f11e8fe101c58f5387584d5601e98c0cc691b",
+    "runtime_asset_stats": {
+      "base_model": {
+        "bytes": 11420663904,
+        "inode": 32438378,
+        "mtime_ns": 1793640520000000000,
+        "path": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf"
+      },
+      "capture_binary": {
+        "bytes": 1171856,
+        "inode": 31656534,
+        "mtime_ns": 1793637374726816758,
+        "path": "/home/debian/research/h3-fleet-20261102/conditioning/bin-nfe-v2/h3-sampler-input-ref2v-nfe",
+        "sha256": "a5db5e580da27d596b60817c6d041807e3b95ed7ade33f699fe71dd504524351"
+      },
+      "larry_adapter": {
+        "bytes": 779849816,
+        "inode": 31657549,
+        "mtime_ns": 1793674598000000000,
+        "path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors"
+      },
+      "mlp_head": {
+        "bytes": 503423800,
+        "inode": 31401364,
+        "mtime_ns": 1793413329825763755,
+        "path": "/home/debian/research/h3-ref2va-720-4b-20261031/encoder/weights/mmh3-4b-ClipProj-v3.1-mlp.safetensors"
+      },
+      "resident_native_encoder_binary_0": {
+        "bytes": 232609224,
+        "inode": 33915597,
+        "mtime_ns": 1794041855445043910,
+        "path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/native_encoder/bin/h3_vision_dual_probe_server_dynamic"
+      },
+      "text_gguf": {
+        "bytes": 2546342176,
+        "inode": 30879275,
+        "mtime_ns": 1793187056326544426,
+        "path": "/home/debian/h3-clipproj-interop-20261028/Qwen3-VL-4B-Instruct-UD-Q4_K_XL.gguf"
+      },
+      "time_grid": {
+        "bytes": 5510600,
+        "inode": 31657654,
+        "mtime_ns": 1793697764125172410,
+        "path": "/home/debian/research/h3-fleet-20261102/larry-assets/h3_silu_temb_grid.safetensors",
+        "sha256": "30eb3c2cc7fb6b470d9717ff840d359313ac27cd64b705e32da1baa10f72d6a8"
+      },
+      "vae_probe": {
+        "bytes": 239036464,
+        "inode": 31398209,
+        "mtime_ns": 1793364059174404743,
+        "path": "/home/debian/h3-i2v-entry-20261030/encode/build/h3-vae-encode-probe"
+      },
+      "vae_probe_batch": {
+        "bytes": 239100376,
+        "inode": 33495446,
+        "mtime_ns": 1793798139908274677,
+        "path": "/home/debian/research/h3-service/releases/vae-reference-batch-v1/h3-vae-encode-probe-batch",
+        "sha256": "4e0dd6c38c3c579a2520bc0ed7a72d5f96591d205b6d68b0d3c55208c091095e"
+      },
+      "video_vae": {
+        "bytes": 5207808496,
+        "inode": 33783373,
+        "mtime_ns": 1792839869849446031,
+        "path": "/home/user1/ac922-h3-sdcpp-20261024/models/minimax_h3_video_vae_fp16.safetensors"
+      },
+      "vision_gguf": {
+        "bytes": 830714592,
+        "inode": 31399079,
+        "mtime_ns": 1793372333330397307,
+        "path": "/home/debian/h3-4b-visiontower-20261030/qwen3vl_4b_visiontower_bf16.gguf"
+      }
+    },
+    "schema": "h3-condition-source-contracts-v1",
+    "source_sha256": {
+      "assets_json": "7c41e8877eb597f607b1b3f7df3c95745622caa036bfd48252132e305a2389a7",
+      "clipproj_mlp": "08ed2d943dfbe6cc42cf54969d11a2507b2b448ff4f97b6b02a365b43711b3ba",
+      "conditioning_backend_client": "c2f4d1a73866be152ffb4cc7dbcd999da88d13f05081eba210c2dcfc3243da48",
+      "conditioning_backend_config": "67cb9f2110d506576e14e4e93a6972a69cac027e4ba45a70b8fbb99be6e196b4",
+      "conditioning_backend_refiner_client": "e745abe787073c8ff84ada6f1406edbd822c0111243e838c0ea8dd5af1f29127",
+      "cpu_capture_source": "eab5cb94760ee79aa311034274ab129cf729a7c152793f73fb5ead42ba207b38",
+      "dynamic_bundle_finalizer": "71c5405b554306b418a14e1c58d420232986ed130f498b803ef569187976f8eb",
+      "larry_folding": "b2d6c8a2413902cccb717dd8f45516fc28e6ad30e5afc0eb72fe253b65405d33",
+      "larry_refiner_finalizer": "a7af8c51a99b114cb84878c127338d43810f3ed04fadde497e49b35b517e3276",
+      "lora_fold_core": "49385f7941e64bbdb587387d7aa289f1740ff82a3d72388b4837e71e82ca6568",
+      "old_q4_refiner_api": "1bfadb65ad187c8faab2b5ed5e8ecc7d00dbe4514a5638d9a35e4d7220b459a6",
+      "payload_io": "6f9f5daff08fc1a4c2d1b34d6bf3a5cdfb9daafc029525ed9a8aad6de482e164",
+      "prepare_job": "7672cbf887675c45a0553e1631206a7388866b235d9de8a4afe6c0f495e9a4a7",
+      "profile_json": "896fa082d446f11b9a563246c920eb66220573919c980c066868e49d0036aea5",
+      "q4_ggml_helper": "839c16c886743f962f1ced548838614e8872f3eb8a60c2497c69cd6732ddfc9b",
+      "raw_encoder": "9382cc050925ba4cd15093d92debd65f43b2ebadf1df33ca548d0c0460c1bf16",
+      "request_executor": "cfc254fdb34ea0f1ed59e5a3a6d2e6ca1792c96cec772dd071591d6aaa502831",
+      "resident_native_encoder_binary_0": "402907fe82f20a51a78ea017aad5cec6f7003de9f550f56f5ee106783cdd11ca",
+      "resident_native_encoder_source": "236cd90dec584d9d344ea5e275b4c12a65cf6834ec017ab82d6a5a259265f85a",
+      "resident_python_worker": "de06870f98f307f4daf495d65076f97c012c76585800e2e5edd579bbaa1383ce",
+      "resident_worker_config": "7f59ae52a38f9d897b32bd441d278c2287330aa7707b109a2fe4655d319e6593",
+      "runtime_assets_json": "9963b213c41c865af5ca0f13d2c6002f7a174f987d5dff371a014195ebd4359b",
+      "service_config_json": "4d0fa529fac505d5e6edadadd3731dc5c809d6355dd1e8342013c3ada43beb64"
+    }
+  },
+  "recipe": {
+    "profile_id": "larry-t2v544",
+    "task": "T2V",
+    "refs": [],
+    "width": 544,
+    "height": 960,
+    "frames": 124,
+    "fps": 24,
+    "steps": 6,
+    "seed": 44,
+    "cfg": 1.0,
+    "lora_strength": 1.0,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "scheduler": "simple",
+    "id": "prep-resident-t2v-qualification-20261107",
+    "idempotency_key": "prep-resident-t2v-qualification-20261107"
+  }
+}

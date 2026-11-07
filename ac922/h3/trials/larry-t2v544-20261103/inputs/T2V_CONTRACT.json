@@ -1,0 +1,65 @@
+{
+  "schema": "h3-larry-t2v544-input-contract-v1",
+  "status": "PREPARATION_SPEC_ONLY",
+  "profile_id": "larry-t2v544",
+  "task": "T2V",
+  "conditioning_mode": "text_only",
+  "references": [],
+  "reference_count": 0,
+  "required_dialogue_exact": "man what can i say, manba out.",
+  "request": {
+    "width": 544,
+    "height": 960,
+    "frames": 124,
+    "fps": 24,
+    "steps": 6,
+    "seed": 44,
+    "cfg": 1.0,
+    "lora_strength": 1.0,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "scheduler": "simple"
+  },
+  "encoder_output": {
+    "condition": {
+      "shape": ["text_tokens", 5120],
+      "dtype": "float32-le",
+      "layout": "token-major"
+    },
+    "tags": {
+      "shape": ["text_tokens"],
+      "dtype": "int32-le"
+    },
+    "encoder_images": 0,
+    "cast_before_refiner": false
+  },
+  "base_model": {
+    "branch": "FL2VA",
+    "path": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+    "sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+    "asset_receipt": "/home/debian/research/h3-fleet-20261102/fasth3/candidate/CPU_ASSETS_FL2VA_T2VA.json"
+  },
+  "larry_refiner": {
+    "path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+    "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "static_pair_count": 8,
+    "blocks": 2,
+    "modules_per_block": ["attn.qkv_proj", "attn.out_proj", "mlp.fc1", "mlp.fc2"],
+    "strength": 1.0
+  },
+  "adaln_grid": {
+    "path": "/home/debian/research/h3-fleet-20261102/larry-assets/h3_silu_temb_grid.safetensors",
+    "sha256": "30eb3c2cc7fb6b470d9717ff840d359313ac27cd64b705e32da1baa10f72d6a8"
+  },
+  "source_contracts": {
+    "text_only_encoder_reference": "research/h3-fleet-20261102/fasth3/candidate/prepare_t2va.py",
+    "larry_refiner_reference": "research/h3-fleet-20261102/larry-native/run_larry_refiner.py",
+    "native_empty_reference_contract": "research/h3-fleet-20261102/larry-native/candidate/i2v_contract_prod124f.py",
+    "native_empty_reference_layout": "research/h3-fleet-20261102/larry-native/candidate/h3_i2v_input_sequence.py"
+  },
+  "evidence_boundary": {
+    "gpu_execution": false,
+    "sampler_execution": false,
+    "video_quality_verified": false
+  }
+}

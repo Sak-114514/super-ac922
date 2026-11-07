@@ -1,0 +1,41 @@
+{
+  "schema": "h3-conditioning-worker-v1",
+  "service_root": "/home/debian/research/h3-service",
+  "legacy_root": "/home/debian/research/h3-fleet-20261102",
+  "flash_extension_sha256": "a15c71e254a9875e31658aca9f8fbabe3d2035f47fe8a188c45609f436ad1b4d",
+  "q4_maps": {
+    "ref2va": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+    "fl2va": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json"
+  },
+  "min_free_mib": 256,
+  "profiles": {
+    "larry-ref544": {
+      "base_family": "Ref2VA",
+      "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+      "gguf": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+      "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json"
+    },
+    "larry-ref768": {
+      "base_family": "Ref2VA",
+      "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+      "gguf": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+      "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json"
+    },
+    "larry-t2v544": {
+      "base_family": "FL2VA",
+      "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+      "gguf": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+      "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json"
+    },
+    "larry-t2v768": {
+      "base_family": "FL2VA",
+      "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+      "gguf": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+      "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json"
+    }
+  },
+  "warm_profiles": [
+    "larry-ref768",
+    "larry-t2v544"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "SOURCE_ONLY",
+  "arms": [
+    "pv-fixed-group"
+  ],
+  "base_binary_sha256": "484caa3b1bcb7a8f2b271d5b80f76cb234736cf34a3d4969a68b1111f4199824",
+  "base_sources": {
+    "api_forward_q_only.cu": "186aa561c2eefd3c654f2da02b2b9b65cc191dc8f7bfc686a27bc844751f527b",
+    "default_fmha.h": "ded89b5797888233e09fd24aa1e266d820b992871a6557c42343b3470969eb9b",
+    "fmha.h": "c5bc326e7c6f2054af0a6c54145d2e140175f0fa5ae88f9b9b0a900361aa4fe7",
+    "prefetch_mma.h": "ba81bcafcd2b5d840d7e27f2ac85eecfe3234ad25ebdb55c3643430eb55253bd"
+  },
+  "patches": {
+    "pv-fixed-group": "205bae000e8944b913001c26e0c7faaa16d041f76f2cbccfd10a09ebdbb84735"
+  },
+  "sources": {
+    "api_forward_q_only.cu": "186aa561c2eefd3c654f2da02b2b9b65cc191dc8f7bfc686a27bc844751f527b",
+    "default_fmha.h": "c7ce2bf57959ad0b483941aa9053b2d737d826f20c7150d5c0383fbf7efd8a23",
+    "fmha.h": "c5bc326e7c6f2054af0a6c54145d2e140175f0fa5ae88f9b9b0a900361aa4fe7",
+    "prefetch_mma.h": "ba81bcafcd2b5d840d7e27f2ac85eecfe3234ad25ebdb55c3643430eb55253bd"
+  },
+  "module": "_h3_sm70_core_ed64146adbf9bc95"
+}

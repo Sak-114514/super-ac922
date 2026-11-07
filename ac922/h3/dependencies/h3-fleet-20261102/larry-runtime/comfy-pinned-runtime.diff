@@ -1,0 +1,79 @@
+diff --git a/comfy/utils.py b/comfy/utils.py
+index 9d42822..095d560 100644
+--- a/comfy/utils.py
++++ b/comfy/utils.py
+@@ -53,7 +53,10 @@ if True:  # ckpt/pt file whitelist for safe loading of old sd files
+     scalar.__module__ = "numpy.core.multiarray"
+ 
+     from numpy import dtype
+-    from numpy.dtypes import Float64DType
++    try:
++        from numpy.dtypes import Float64DType
++    except ImportError:  # NumPy < 2, including the POWER9 system runtime
++        Float64DType = dtype
+ 
+     def encode(*args, **kwargs):  # no longer necessary on newer torch
+         return None
+diff --git a/comfy_api/latest/_input_impl/video_types.py b/comfy_api/latest/_input_impl/video_types.py
+index 3f681f5..787ee3d 100644
+--- a/comfy_api/latest/_input_impl/video_types.py
++++ b/comfy_api/latest/_input_impl/video_types.py
+@@ -1,7 +1,24 @@
+ from av.bitstream import BitStreamFilterContext
+ from av.container import InputContainer
+ from av.subtitles.stream import SubtitleStream
+-from av.video.reformatter import ColorPrimaries, ColorRange, ColorTrc
++from av.video.reformatter import ColorRange
++try:
++    from av.video.reformatter import ColorPrimaries, ColorTrc
++except ImportError:  # Older distro PyAV (POWER9 currently ships 12.2 / FFmpeg 5.1)
++    from enum import IntEnum
++
++    # FFmpeg's public AVColorPrimaries / AVColorTransferCharacteristic enum values.
++    # PyAV 12 still exposes the underlying colorspace and range fields, but not
++    # the newer Python enum wrappers or VideoFrame color_primaries/color_trc.
++    class ColorPrimaries(IntEnum):
++        BT709 = 1
++        BT2020 = 9
++
++    class ColorTrc(IntEnum):
++        BT709 = 1
++        IEC61966_2_1 = 13
++        SMPTE2084 = 16
++        ARIB_STD_B67 = 18
+ from fractions import Fraction
+ from typing import Optional
+ from .._input import AudioInput, VideoInput
+@@ -200,15 +217,19 @@ def video_output_config(path: str | io.BytesIO, format: VideoContainer, codec: V
+ 
+ def set_video_color_properties(target, color_space):
+     is_hdr = color_space in HDR_COLOR_TRANSFERS
+-    target.color_primaries = ColorPrimaries.BT2020 if is_hdr else ColorPrimaries.BT709
+-    target.color_trc = VIDEO_COLOR_TRANSFERS[color_space]
++    if hasattr(target, "color_primaries"):
++        target.color_primaries = ColorPrimaries.BT2020 if is_hdr else ColorPrimaries.BT709
++    if hasattr(target, "color_trc"):
++        target.color_trc = VIDEO_COLOR_TRANSFERS[color_space]
+     target.colorspace = BT2020_NCL if is_hdr else BT709_NCL
+     target.color_range = ColorRange.MPEG
+ 
+ 
+ def copy_color_properties(source, target):
+-    target.color_primaries = source.color_primaries
+-    target.color_trc = source.color_trc
++    if hasattr(source, "color_primaries") and hasattr(target, "color_primaries"):
++        target.color_primaries = source.color_primaries
++    if hasattr(source, "color_trc") and hasattr(target, "color_trc"):
++        target.color_trc = source.color_trc
+     target.colorspace = source.colorspace
+     target.color_range = source.color_range
+ 
+@@ -216,7 +237,7 @@ def copy_color_properties(source, target):
+ def video_stream_color_space(stream) -> str | None:
+     if stream is None:
+         return None
+-    return VIDEO_TRANSFER_COLOR_SPACES.get(stream.color_trc)
++    return VIDEO_TRANSFER_COLOR_SPACES.get(getattr(stream, "color_trc", None))
+ 
+ 
+ def video_encoder_options(

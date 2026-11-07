@@ -1,0 +1,24 @@
+{
+  "h3-ref2va-q4": {
+    "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+    "sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+    "family": "Ref2VA"
+  },
+  "h3-fl2va-q4": {
+    "path": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+    "sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+    "family": "FL2VA",
+    "bytes": 11420663904
+  },
+  "larry-v4-600": {
+    "path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+    "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "bytes": 779849816,
+    "application": "W + B @ A"
+  },
+  "h3-time-grid": {
+    "path": "/home/debian/research/h3-fleet-20261102/larry-assets/h3_silu_temb_grid.safetensors",
+    "sha256": "30eb3c2cc7fb6b470d9717ff840d359313ac27cd64b705e32da1baa10f72d6a8",
+    "bytes": 5510600
+  }
+}

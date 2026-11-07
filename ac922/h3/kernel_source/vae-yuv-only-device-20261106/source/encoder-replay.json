@@ -1,0 +1,13 @@
+{
+  "scope": "Mac CPU synthetic raw half from accepted RGB fixture and original x264 flags",
+  "source_clip_sha256": "7c64607a48d1f4ab411c75a11b9d59b1faf14edd60e58335f03e4e3cb60b7f57",
+  "width": 768,
+  "height": 1344,
+  "frames": 124,
+  "yuv_bytes": 191987712,
+  "yuv_sha256": "18de3f2d1ab8894bdd205a27dab9f048e21e5e462f10785353c848aef0db6a9d",
+  "mp4_bytes": 27318087,
+  "mp4_sha256_both": "d19879261b170ca0822e03d63001ae22055f4943340a2a2b6ecc47b86d7a8605",
+  "native_ffprobe": true,
+  "gpu_executed": false
+}

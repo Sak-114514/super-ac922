@@ -1,0 +1,178 @@
+{
+  "updated_at": "2026-11-03T22:24:13.306855+08:00",
+  "status": "two_real_concurrent_gpu_jobs_and_native_outputs_complete",
+  "default_production_profile_changed": false,
+  "user_visual_acceptance_pending": true,
+  "recipe": {
+    "base": "ref2va_pruned-Q4_K_M",
+    "lora": "Larry v4-600 EMA",
+    "scheduler": "author TurboSampler / Simple",
+    "strength": 1.0,
+    "cfg": 1.0,
+    "video_audio_shift": [
+      12,
+      3
+    ],
+    "nfe": 6,
+    "frames": 124,
+    "fps": 24,
+    "chunk_tokens": 1024,
+    "query_tile": 128,
+    "encoder": "4B vision/text + ClipProj, director prompts supplied by parent",
+    "reference_latents_and_refiner": "fresh geometry-matched per job",
+    "decode": "resident LightVAE + AudioVAE; native canvas; no upscaler"
+  },
+  "parallelism_proof": "both were sampling in saved overlap-snapshot.json and had positive measured GPU activity; separate resident daemons and job windows",
+  "cases": [
+    {
+      "job_id": "ref544-cats-001",
+      "gpu": 0,
+      "parameters": {
+        "steps": 6,
+        "video_shift": 12.0,
+        "audio_shift": 3.0,
+        "profile": "larry-ref544",
+        "cfg": 1.0,
+        "seed": 42,
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24,
+        "reference_count": 4,
+        "chunk_tokens": 1024,
+        "query_tile": 128
+      },
+      "sequence_tokens": 24360,
+      "sampler_seconds": 242.42191500600165,
+      "resident_job_wall_seconds": 244.188,
+      "post_seconds": {
+        "decode_gpu2_seconds": 28.886,
+        "guard_record_seconds": 0.117,
+        "mux_seconds": 1.96,
+        "prepare_seconds": 0.565,
+        "total_seconds": 31.544,
+        "wait_seconds": 0.0
+      },
+      "lightvae_ms": {
+        "job_validation_and_input_hash": 32.041902,
+        "input_read_and_finite_check": 4.857293,
+        "host_to_device": 3.57552,
+        "decode_and_pixel_map_host_wall": 8112.475804,
+        "decode_and_pixel_map_cuda_event": 8112.32763671875,
+        "framewise_bt709_yuv420p_and_h264_all_intra_mp4": 3198.33162,
+        "job_total": 11376.391024
+      },
+      "lightvae_sm70_flash_attention_calls": 1260,
+      "guards": {
+        "samples": 107,
+        "maximum_temperature_c": 56.0,
+        "minimum_free_mib": 2203.0,
+        "corrected_ecc_values": [
+          "0"
+        ],
+        "uncorrected_ecc_values": [
+          "0"
+        ]
+      },
+      "route_checks_pass": true,
+      "fa1_fallback_calls": 0,
+      "main_dynamic_adaln_calls": 300,
+      "final_dynamic_adaln_calls": 6,
+      "video_sha256": "cd9734175e2503089a54dfffaeed3f56a4784d50c14bd9916d87898d5abca9e1",
+      "video_bytes": 18903073,
+      "local_video": "<LOCAL_SOURCE>/data/media/ref544-cats-001/larry-ref544-cats-6step.mp4",
+      "full_file_video_decode_pass": true,
+      "quality_review": {
+        "reviewer": "root preview of 10 distinct timestamped frames",
+        "pink_blocks_observed": false,
+        "user_acceptance_pending": true,
+        "spoken_words_not_independently_verified": true
+      },
+      "timing_scope": "sampler and post measured separately; excludes fresh conditioning, worker loading, manual delay, transfer and preview; post includes GPU2 serialization wait"
+    },
+    {
+      "job_id": "ref544-einstein-001",
+      "gpu": 3,
+      "parameters": {
+        "steps": 6,
+        "video_shift": 12.0,
+        "audio_shift": 3.0,
+        "profile": "larry-ref544",
+        "cfg": 1.0,
+        "seed": 43,
+        "width": 544,
+        "height": 960,
+        "frames": 124,
+        "fps": 24,
+        "reference_count": 1,
+        "chunk_tokens": 1024,
+        "query_tile": 128
+      },
+      "sequence_tokens": 20692,
+      "sampler_seconds": 198.2183163160007,
+      "resident_job_wall_seconds": 198.933,
+      "post_seconds": {
+        "decode_gpu2_seconds": 15.104,
+        "guard_record_seconds": 0.115,
+        "mux_seconds": 3.155,
+        "prepare_seconds": 0.564,
+        "total_seconds": 18.954,
+        "wait_seconds": 0.0
+      },
+      "lightvae_ms": {
+        "job_validation_and_input_hash": 75.253955,
+        "input_read_and_finite_check": 30.080467,
+        "host_to_device": 7.780934,
+        "decode_and_pixel_map_host_wall": 8350.705366,
+        "decode_and_pixel_map_cuda_event": 8340.85546875,
+        "framewise_bt709_yuv420p_and_h264_all_intra_mp4": 3542.786379,
+        "job_total": 12048.170077
+      },
+      "lightvae_sm70_flash_attention_calls": 1260,
+      "guards": {
+        "samples": 87,
+        "maximum_temperature_c": 54.0,
+        "minimum_free_mib": 2567.0,
+        "corrected_ecc_values": [
+          "0"
+        ],
+        "uncorrected_ecc_values": [
+          "0"
+        ]
+      },
+      "route_checks_pass": true,
+      "fa1_fallback_calls": 0,
+      "main_dynamic_adaln_calls": 300,
+      "final_dynamic_adaln_calls": 6,
+      "video_sha256": "60d0ec83671b3b45964a6d59a7101641934725131c2a61f5db7c6c8cc3424653",
+      "video_bytes": 46321231,
+      "local_video": "<LOCAL_SOURCE>/data/media/ref544-einstein-001/larry-ref544-einstein-6step.mp4",
+      "full_file_video_decode_pass": true,
+      "quality_review": {
+        "reviewer": "root preview of 10 distinct timestamped frames",
+        "pink_blocks_observed": false,
+        "user_acceptance_pending": true,
+        "spoken_words_not_independently_verified": true
+      },
+      "timing_scope": "sampler and post measured separately; excludes fresh conditioning, worker loading, manual delay, transfer and preview; post includes GPU2 serialization wait"
+    }
+  ],
+  "old_768_release_files_still_hash_match": 43,
+  "software_changes": [
+    "service/prepare_reference_job.py",
+    "service/native_workers.py",
+    "service/resident_entry.py",
+    "service/finish_reference_jobs.py"
+  ],
+  "verification": {
+    "catalog_cpu_tests_passed": 8,
+    "new_source_syntax_passed": true,
+    "live_ddr_overlay_check": "runtime/larry-ref544-validation-20261103/live-ddr-wrapper-check.json"
+  },
+  "remaining": [
+    "human final video/audio judgment",
+    "spoken-word accuracy, not ASR certified",
+    "unified API and complete production fleet cutover not part of these two renders"
+  ],
+  "known_operational_issue": "Historical <=24h DDR proof expiry blocked trial startup despite actual available DDR; new service overlay reads actual physical DDR nodes0+8, keeps8192MiB floor; old evidence untouched. One premature GPU0 relaunch encountered draining guard lock; no sampling retry. Existing GPU1 currently not resident as final runtime snapshot records; it was not relaunched or changed by this trial."
+}

@@ -1,0 +1,228 @@
+{
+  "005_component_result": {
+    "pair2_median_ms": 0.44860801100730896,
+    "production_median_ms": 0.6440799832344055,
+    "ratio": 1.4357300080044977,
+    "scope": "single actual FC1 1638+3 component ABBA; not whole-video latency"
+  },
+  "006_repeat": {
+    "operation": "private-q4k-fold-pair2-tile-gpu2-20261105-006",
+    "result_and_queue_paths_are_unique": true,
+    "status": "prepared, CPU/mock/static pass, not queued"
+  },
+  "candidate": "pair2 per-tile LoRA fold adapter proposal",
+  "candidate_pair2_library": {
+    "path": "experiments/pair2_half2/build/libq4k_pair2_half2_sm70.so",
+    "sha256": "9dcfe4bd10d31ebe765471a8d5c718217a9a2f555d201f35f8e0e902e4667a6f"
+  },
+  "cpu_mock_tests": "9 passed under AC922 executor Python with CUDA_VISIBLE_DEVICES empty; no CUDA initialization",
+  "decode_and_license_provenance": {
+    "independent_local_gguf_reference": {
+      "function": "dequantize_blocks_Q4_K",
+      "license_file_found_in_reference_directory": false,
+      "license_status": "unknown",
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/lightx2v_ggml_tensor_reference.py",
+      "sha256": "839c16c886743f962f1ced548838614e8872f3eb8a60c2497c69cd6732ddfc9b"
+    },
+    "installed_gguf_py_package": {
+      "license": "MIT classifier and installed LICENSE file",
+      "license_file": "/home/debian/ac922-vllm/venv/lib/python3.11/site-packages/gguf-0.19.0.dist-info/licenses/LICENSE",
+      "license_file_sha256": "ef78c7e6659e34c798194f0d344e807c722de70cbca1359ef54772661e11ca38",
+      "path": "/home/debian/ac922-vllm/venv/lib/python3.11/site-packages/gguf",
+      "scope_note": "package license only; not inferred for local headers or production .so",
+      "version": "0.19.0"
+    },
+    "local_q4k_decode_source": {
+      "attribution": "README Attribution lines 71-74 identifies this helper as adapted from the locally validated GGML-author Q4_K helper and says the MIT notice is retained",
+      "byte_identical_to_reference_source": true,
+      "header_comment": "GGML Q4_K v1 format",
+      "license": "MIT; evidence applies to the byte-identical helper source, not to the production .so",
+      "license_file_path": "experiments/pair2_half2/wiring/LICENSE.ggml",
+      "license_file_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "path": "include/q4k_decode.h",
+      "reference_readme_path": "/Users/lyx/Desktop/ssh/research/20261028/h3-three-gpu-replica/diagnostics/h3-q4k-direct-f16-20261030/README.md",
+      "reference_readme_sha256": "5c8b097a49f6730422551bfcd24533bb5df2cb3ebe9d06853498ca72674f1320",
+      "reference_source_path": "/Users/lyx/Desktop/ssh/research/20261028/h3-three-gpu-replica/diagnostics/h3-q4k-direct-f16-20261030/include/q4k_decode.h",
+      "reference_source_sha256": "7ad2fc55daa6385fec8e9d25b64ba1aeda4f8dd19fabe1d99dc0b9aedf0e29e9",
+      "sha256": "7ad2fc55daa6385fec8e9d25b64ba1aeda4f8dd19fabe1d99dc0b9aedf0e29e9",
+      "spdx_or_license_header": "not present"
+    },
+    "pair2_decode_helper": {
+      "independent_license_statement": "not present in pair2 helper header",
+      "packaging_note": "retain adjacent LICENSE.ggml for the byte-identical scalar helper",
+      "path": "experiments/pair2_half2/include/q4k_pair_decode.h",
+      "relationship": "uses the scalar helper and shares Q4_K metadata within paired decode",
+      "sha256": "f7ac3bbef51411e34878c9c73e04e647b27431110df5378e9de4a9e29a0ed9f6"
+    },
+    "production_direct_decoder": {
+      "entry": "h3_q4k_direct_to_f16_async",
+      "primary_binary_path": "/home/debian/research/h3-fleet-20261102/sampling/lane-fork/lib/libh3_q4k_direct_f16_sm70.so",
+      "resident_sampler_binary_path": "/home/debian/research/resident-sampler-20261101/lane-fork/lib/libh3_q4k_direct_f16_sm70.so",
+      "sha256": "37c57b650864da185457a063cf3b6d4b096d36d0a6db7f9cc025289db9a5ddac",
+      "source_and_license_status": "unknown; no build receipt maps the .so to the byte-identical helper",
+      "source_definition_found_in_local_research_tree": false,
+      "source_search": "grep exported symbol in .cu/.cuh/.cpp/.cc/.h under /home/debian/research"
+    }
+  },
+  "enabled_by_default": false,
+  "files": {
+    "evidence/q4-pair2-default-off-wiring-006.md": {
+      "bytes": 1819,
+      "sha256": "db1b0a70c881d88ca478324dd981f68fa3b616c008aa70ff9e5a6538cbd3fbf6"
+    },
+    "evidence/q4-pair2-full-tile-006-prequeue.md": {
+      "bytes": 1478,
+      "sha256": "e05f9200cb629d8546268ac3969f0d35ce693107efd33f85a00f978dad3677f2"
+    },
+    "evidence/q4-pair2-full-tile-executor-005.log": {
+      "bytes": 27914,
+      "sha256": "9f8cd99ffb26b9189f4d0d94b61b22577c1d148362f5c2012259219db8522fd7"
+    },
+    "evidence/q4-pair2-full-tile-executor-006.log": {
+      "bytes": 27913,
+      "sha256": "7e2d7f6b3521c1896dfe3b8f17d43c3b0611cfe4618f84f4f6fe45fe622ae5e9"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-005-provenance.json": {
+      "bytes": 8980,
+      "sha256": "f220becb1e06dab6d99ceb94a9399b0a59402b322759ebaa40588842c66138ba"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-005-status.md": {
+      "bytes": 1558,
+      "sha256": "20098d6c8c143d22d12602c69db1a10920662a49eb363da527c895d6b9079ca7"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-005/candidate-first.output-f16.bin": {
+      "bytes": 17644032,
+      "sha256": "82b2f3e1b69356cabc529133949972b7d2011916ced75288ca4b48fc119f3b4e"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-005/production-first.output-f16.bin": {
+      "bytes": 17644032,
+      "sha256": "82b2f3e1b69356cabc529133949972b7d2011916ced75288ca4b48fc119f3b4e"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-005/result.json": {
+      "bytes": 27914,
+      "sha256": "9f8cd99ffb26b9189f4d0d94b61b22577c1d148362f5c2012259219db8522fd7"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-006-provenance.json": {
+      "bytes": 5842,
+      "sha256": "82b8f02c6145df006939037e6966cd2c63d5f77232b2178a0a8ef7cb0033e3ed"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-006-status.md": {
+      "bytes": 1079,
+      "sha256": "5dbb35b65d4abd1f0f7f4edf834adfdd134ecab742e41fe9c5c492de44e33051"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-006/candidate-first.output-f16.bin": {
+      "bytes": 17644032,
+      "sha256": "82b2f3e1b69356cabc529133949972b7d2011916ced75288ca4b48fc119f3b4e"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-006/production-first.output-f16.bin": {
+      "bytes": 17644032,
+      "sha256": "82b2f3e1b69356cabc529133949972b7d2011916ced75288ca4b48fc119f3b4e"
+    },
+    "evidence/q4-pair2-full-tile-gpu2-006/result.json": {
+      "bytes": 27913,
+      "sha256": "7e2d7f6b3521c1896dfe3b8f17d43c3b0611cfe4618f84f4f6fe45fe622ae5e9"
+    },
+    "evidence/q4-pair2-full-tile-preflight-005.json": {
+      "bytes": 4800,
+      "sha256": "a419ba12516ddef2df11ca017ca9cce72f187e673a7711ba7871eeb81f9036f3"
+    },
+    "evidence/q4-pair2-full-tile-prequeue-006.json": {
+      "bytes": 8549,
+      "sha256": "b2efa88e30eaca96df6f3106a54cb551355bce98548c4c7b2c8be63d1ea0206d"
+    },
+    "evidence/q4-pair2-full-tile-queue-state-005.json": {
+      "bytes": 38742,
+      "sha256": "81afe7fa4d5c40684787e082a8e3ec4762af4ae8244a0b21846ac34d294f7f80"
+    },
+    "evidence/q4-pair2-full-tile-queue-state-006.json": {
+      "bytes": 38871,
+      "sha256": "b44536fb20869917f63bdf3cc405bcfe5f9e173fdb3cf43685aa345ac7793a0b"
+    },
+    "evidence/q4-pair2-full-tile-static-preflight-006.json": {
+      "bytes": 4508,
+      "sha256": "3173dce243b1795bf5f65db7e33002ae93b81f399be12725713a4e45915d6b08"
+    },
+    "evidence/q4-pair2-license-source-supplement-20261105.md": {
+      "bytes": 3050,
+      "sha256": "668d1e651ba863d03b3ce18c5a102f3d9d624a5d0bb5cc0cd6028430fa66cff3"
+    },
+    "evidence/q4-pair2-wiring-cpu-mock-006.log": {
+      "bytes": 1544,
+      "sha256": "904b34616237bf313e12d045d533ca95d3df90cb5ed430bd3041623127bfb012"
+    },
+    "experiments/pair2_half2/build/libq4k_pair2_half2_sm70.so": {
+      "bytes": 71872,
+      "sha256": "9dcfe4bd10d31ebe765471a8d5c718217a9a2f555d201f35f8e0e902e4667a6f"
+    },
+    "experiments/pair2_half2/build/pair2_half2_sm70.sass": {
+      "bytes": 40708,
+      "sha256": "497c3a4f67ebfefbf8020c340af67d7086752ea4e7ce54fdd7cb564ea2ebd52d"
+    },
+    "experiments/pair2_half2/include/q4k_pair_decode.h": {
+      "bytes": 1863,
+      "sha256": "f7ac3bbef51411e34878c9c73e04e647b27431110df5378e9de4a9e29a0ed9f6"
+    },
+    "experiments/pair2_half2/queue_pair2_full_tile_006.py": {
+      "bytes": 3506,
+      "sha256": "33d11b09a27fad8dbce164a521637d845e62899fa06e1a86e7da78b498a37671"
+    },
+    "experiments/pair2_half2/src/q4k_pair2_fold.cu": {
+      "bytes": 4499,
+      "sha256": "d89387aa95874a566740bf6851e7e6f25e54ea7898f82fec0179dc3972ac601e"
+    },
+    "experiments/pair2_half2/tests/test_pair2_full_tile.py": {
+      "bytes": 15688,
+      "sha256": "5d5fb4838ad6206ca41eccc981244bb84e8755bdb2a2eafcffc9ef0e05bcd0e2"
+    },
+    "experiments/pair2_half2/wiring/LICENSE.ggml": {
+      "bytes": 1078,
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+    },
+    "experiments/pair2_half2/wiring/README.md": {
+      "bytes": 4496,
+      "sha256": "a96dc7121780c0f112b4612856871c45055f4315f1a6957908f905bad32b37f5"
+    },
+    "experiments/pair2_half2/wiring/ROLLBACK.md": {
+      "bytes": 559,
+      "sha256": "8d26196f14b63f014b826dab29e90af719c950bd3146f82d7b8390fc51298dc5"
+    },
+    "experiments/pair2_half2/wiring/pair2_fold_adapter.py": {
+      "bytes": 11467,
+      "sha256": "f6e37464be3d49fe3984367be612e9ca4028a0cd0b8813ca0cf4d102ba13ea74"
+    },
+    "experiments/pair2_half2/wiring/tests/test_pair2_wiring.py": {
+      "bytes": 13993,
+      "sha256": "afa9e16c67c0a96f59baa9408e2c48d5eff525289eb0af5d2b89a51c94354b54"
+    },
+    "include/q4k_decode.h": {
+      "bytes": 2590,
+      "sha256": "7ad2fc55daa6385fec8e9d25b64ba1aeda4f8dd19fabe1d99dc0b9aedf0e29e9"
+    }
+  },
+  "gpu_kernel_run_for_wiring": false,
+  "production_modified": false,
+  "rollback": {
+    "paths_to_remove": [
+      "experiments/pair2_half2/wiring/",
+      "evidence/q4-pair2-wiring-cpu-mock-006.log"
+    ],
+    "production_changes": [],
+    "queue_registration_created": false
+  },
+  "schema": "h3-q4k-pair2-default-off-wiring-manifest-v1",
+  "second_abba_batch": {
+    "common_output_sha256": "82b2f3e1b69356cabc529133949972b7d2011916ced75288ca4b48fc119f3b4e",
+    "operation": "private-q4k-fold-pair2-tile-gpu2-20261105-006",
+    "pair2_median_ms": 0.4506880044937134,
+    "production_median_ms": 0.6741919815540314,
+    "ratio": 1.4959172971807722,
+    "scope": "single actual FC1 fold component; not whole-video latency",
+    "status": "PASS_BITWISE, executed by main agent; independent result and queue paths"
+  },
+  "status": "CPU_MOCK_PASS_NOT_INTEGRATED",
+  "test_log": {
+    "bytes": 1544,
+    "path": "evidence/q4-pair2-wiring-cpu-mock-006.log",
+    "sha256": "904b34616237bf313e12d045d533ca95d3df90cb5ed430bd3041623127bfb012"
+  }
+}

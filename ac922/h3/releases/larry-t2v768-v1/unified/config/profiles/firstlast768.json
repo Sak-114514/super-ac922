@@ -1,0 +1,44 @@
+{
+  "id": "firstlast768",
+  "name": "768p首尾帧 · 待接线",
+  "lifecycle": "planned",
+  "enabled": false,
+  "mode": "first-last-video",
+  "release": null,
+  "assets": {
+    "base": "h3-fl2va-q4",
+    "lora": null
+  },
+  "defaults": null,
+  "geometry": {
+    "alignment": 32,
+    "min_pixels": 825754,
+    "max_pixels": 1032192,
+    "presets": {
+      "landscape": [
+        1344,
+        768
+      ],
+      "portrait": [
+        768,
+        1344
+      ]
+    }
+  },
+  "inputs": {
+    "endpoint_images": 2,
+    "reference_count": [
+      0,
+      0
+    ]
+  },
+  "acceptance": {
+    "status": "not_implemented_not_tested",
+    "requires": [
+      "officialkeyframe latents/positions/masks",
+      "matchedLoRA/samplerrecipe",
+      "singlevideoacceptance"
+    ]
+  },
+  "weight_residency": "separateFL2VA stack; cannot co-residewithRef2VA~11GBperbase onone16GBV100"
+}

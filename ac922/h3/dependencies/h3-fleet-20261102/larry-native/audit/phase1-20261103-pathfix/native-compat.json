@@ -1,0 +1,120 @@
+{
+  "adaln_factors_packed_here": false,
+  "asset": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+  "asset_bytes": 779849816,
+  "asset_expected_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+  "block0_factor_bytes": 13303808,
+  "block0_legacy_resident_arena_bytes": 13303808,
+  "block0_raw_fused_static_bytes": 11927552,
+  "cuda_initialized": false,
+  "dynamic_adaln_module_count": 51,
+  "factor_manifest": {
+    "fc1": {
+      "down_shape": [
+        64,
+        5376
+      ],
+      "down_up_bit_exact": true,
+      "down_up_bytes": 4358144,
+      "effective_scale": 1.0,
+      "module": "blocks.0.ff.net.0.proj",
+      "rank": 64,
+      "up_shape": [
+        28672,
+        64
+      ]
+    },
+    "fc2": {
+      "down_shape": [
+        64,
+        14336
+      ],
+      "down_up_bit_exact": true,
+      "down_up_bytes": 2523136,
+      "effective_scale": 1.0,
+      "module": "blocks.0.ff.net.2",
+      "rank": 64,
+      "up_shape": [
+        5376,
+        64
+      ]
+    },
+    "k": {
+      "down_shape": [
+        64,
+        5376
+      ],
+      "down_up_bit_exact": true,
+      "down_up_bytes": 1605632,
+      "effective_scale": 1.0,
+      "module": "blocks.0.attn.to_k",
+      "rank": 64,
+      "up_shape": [
+        7168,
+        64
+      ]
+    },
+    "out": {
+      "down_shape": [
+        64,
+        7168
+      ],
+      "down_up_bit_exact": true,
+      "down_up_bytes": 1605632,
+      "effective_scale": 1.0,
+      "module": "blocks.0.attn.to_out.0",
+      "rank": 64,
+      "up_shape": [
+        5376,
+        64
+      ]
+    },
+    "q": {
+      "down_shape": [
+        64,
+        5376
+      ],
+      "down_up_bit_exact": true,
+      "down_up_bytes": 1605632,
+      "effective_scale": 1.0,
+      "module": "blocks.0.attn.to_q",
+      "rank": 64,
+      "up_shape": [
+        7168,
+        64
+      ]
+    },
+    "v": {
+      "down_shape": [
+        64,
+        5376
+      ],
+      "down_up_bit_exact": true,
+      "down_up_bytes": 1605632,
+      "effective_scale": 1.0,
+      "module": "blocks.0.attn.to_v",
+      "rank": 64,
+      "up_shape": [
+        7168,
+        64
+      ]
+    }
+  },
+  "factor_pair_count": 259,
+  "factor_tensor_count": 518,
+  "full_asset_sha_computed": false,
+  "gpu_used": false,
+  "header_validated": true,
+  "native_expected_50layer_arena_bytes": 665190400,
+  "old_native_rank128_scale0_0625_validator": "REJECTED: 8-step layer 0 q rank/scale mismatch",
+  "private_larry_rank64_scale1_validator": "PASS",
+  "qkv_a_alias_extra_bytes_50_layers": 68812800,
+  "qkv_a_alias_extra_bytes_per_block": 1376256,
+  "qkv_a_alias_extra_decimal_mb_50_layers": 68.8128,
+  "qkv_a_duplicated_by_existing_resident_adapter_view": true,
+  "qkv_a_shared_in_source_loader": true,
+  "refiner_static_factor_tensors": 16,
+  "refiner_static_module_count": 8,
+  "static_module_count": 208,
+  "status": "LARRY_NATIVE_COMPAT_CPU_PASS"
+}

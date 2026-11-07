@@ -1,0 +1,26 @@
+--- nodes.py
++++ nodes.py
+@@ -3,6 +3,7 @@
+ import logging
+ import inspect
+ import collections
++import os
+ 
+ import nodes
+ import comfy.sd
+@@ -112,10 +113,11 @@
+                             linked.append((n, m))
+                             continue
+             if linked and self.load_device != self.offload_device:
+-                logging.info(f"Attempting to release mmap ({len(linked)})")
+-                for n, m in linked:
+-                    # TODO: possible to OOM, find better way to detach
+-                    m.to(self.load_device).to(self.offload_device)
++                if os.environ.get("H3_LARRY_KEEP_GGUF_MMAP") != "1":
++                    logging.info(f"Attempting to release mmap ({len(linked)})")
++                    for n, m in linked:
++                        # TODO: possible to OOM, find better way to detach
++                        m.to(self.load_device).to(self.offload_device)
+             self.mmap_released = True
+             self.named_modules_to_munmap = {}
+ 

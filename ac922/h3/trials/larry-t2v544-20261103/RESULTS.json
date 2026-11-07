@@ -1,0 +1,75 @@
+{
+  "updated_at": "2026-11-03T23:48:30.819447+08:00",
+  "status": "native_video_audio_render_complete_pending_user_review",
+  "profile": "larry-t2v544",
+  "task": "T2V",
+  "base": "FL2VA Q4",
+  "references": 0,
+  "prompt_sha256": "48ef36bcd9c83fe8c795d3e6080380315214469e55ef48f36c3f7774ac47ac10",
+  "requested_dialogue": "man what can i say, manba out.",
+  "dialogue_spelling_preserved": true,
+  "audio_transcript_independently_verified": false,
+  "parameters": {
+    "steps": 6,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "profile": "larry-t2v544",
+    "cfg": 1.0,
+    "seed": 44,
+    "width": 544,
+    "height": 960,
+    "frames": 124,
+    "fps": 24,
+    "reference_count": 0,
+    "chunk_tokens": 1024,
+    "query_tile": 128
+  },
+  "sampler_seconds": 175.90114187500149,
+  "post_seconds": {
+    "prepare": 0.5573199490027037,
+    "decode": 14.595671143004438,
+    "mux": 2.8884326789993793
+  },
+  "post_total_seconds": 18.04142377100652,
+  "timing_scope": "successful sampler and post stages, excludes loading/conditioning/debug/manual pauses; not fullrequest e2e",
+  "route_checks": true,
+  "fa1_fallback_calls": 0,
+  "main_layers_executed": 300,
+  "main_dynamic_adaln_calls": 300,
+  "final_dynamic_adaln_calls": 6,
+  "lightvae_sm70_fa_calls": 1260,
+  "guard_pass": "PASS",
+  "sampling_temperature_peak_c": 53,
+  "sampling_min_free_mib": 2621,
+  "ecc_uncorrected_values": [
+    0
+  ],
+  "video_sha256": "008ab2924bbea187c8cb4523fcc24569ef103c0547e7e554330d52cf09d8cbf8",
+  "video_bytes": 33718849,
+  "local_video": "/Users/lyx/Desktop/ssh/research/h3-service/data/media/t2v544-kobe-001/larry-t2v544-kobe-6step.mp4",
+  "full_video_audio_decode_pass": true,
+  "visual_preview": "10distincttimestampedframes; stablecloseup, eyecontact, speakingmouthmotion, closingnod/smile; no pinkblocksseen",
+  "not_certified": [
+    "exact spoken transcript",
+    "frame-exact lip sync",
+    "all prompts/other resolutions/step counts",
+    "public API endtoend"
+  ],
+  "failure_history_preserved": [
+    "GPU2 firstqueueenvelope missing values; corrected beforeGPUwork",
+    "firstsampler rejected missing unconditional audiooverride beforemainlayers; newtrialinputbuilder added andsamebundle reused",
+    "post1 used oldRef2VA assetreceipt; corrected selectedreceipt andresumedpostonly fromsame successfulsampler"
+  ],
+  "residency": "GPU1 loadedFL2VA+Larry andready; GPU0/3 acceptedRef544 ready; GPU2shareddecoder retained",
+  "source_files": {
+    "service/prepare_t2v_job.py": "cc63a53a1e541ad7c1509303f43af9dae3e3b3f93bd4355bcb53b2c17f52ca9e",
+    "service/start_t2v_worker.py": "ff110912baec2b8e1c467fc61a6187f4864b868b2bf6743557b822c873b39f3e",
+    "service/native_handoff.py": "6eac1e5c2ccf030d2ed977d7751079b28c14eb83f5478c75d708a4508a74432f",
+    "service/finish_reference_jobs.py": "a08a8971c2544335ece1b8ff765a03f4383a9df4f0deaac3547245d6755a5b88",
+    "trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_input_contract.py": "785f08f94d295f4b679bafbca3ff281577220ac3756778f792c4df41fe4bada9",
+    "trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_resident_daemon.py": "73b58334e9d1045f6238bbb1d3ae0f19aff80af3502ca97720841d2c47cede52",
+    "trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_sampler_launcher.py": "c3f610991b23d659d089b2a53302c3c735a3fd5c5adc8992f511a6795a50baf4",
+    "trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_resident_sampler.py": "f3d7b482720f15be5694fd3c4888fb3daa45e68ee92bb8c5940724f8f4ca767b",
+    "trials/larry-t2v544-20261103/runtime/candidate/t2v_input_sequence.py": "bde0dffea18ce0a80e7e5d981b1a81ac19465b3045784f90fa9504c5227d030e"
+  }
+}

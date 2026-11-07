@@ -1,0 +1,45 @@
+{
+  "enabled": true,
+  "manifest_sha256": "2bb7253fa93d32da1f842f80f785175ccf6f007d1ec0ed512f89bee157e45fa5",
+  "norm_adaln_exact": {
+    "enabled": true,
+    "manifest_sha256": "ffb42e69e54b73dd178f82766c6a6bd9ba9ffd2203cb7049a925fef008c97d08",
+    "profiles": [
+      "larry-ref544",
+      "larry-ref768",
+      "larry-t2v544",
+      "larry-t2v768"
+    ],
+    "release": "larry-norm-adaln-exact-v2"
+  },
+  "profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "projection_fp16": {
+    "enabled": true,
+    "manifest_sha256": "d1a4d03efb304218d4aa92274fd966b5e6453e0d84abe4062e220d934247b778",
+    "profiles": [
+      "larry-ref544",
+      "larry-ref768",
+      "larry-t2v544",
+      "larry-t2v768"
+    ],
+    "release": "larry-fp16-projection-v1"
+  },
+  "release": "larry-combined-v2-fa-window-v1",
+  "schema": "h3-larry-fastpath-policy-v1",
+  "silu_scaled_mlp": {
+    "enabled": true,
+    "manifest_sha256": "31b003981a89d27896d029e62277d8f30ac28747fb3d16d360fd479c396f11ed",
+    "profiles": [
+      "larry-ref544",
+      "larry-ref768",
+      "larry-t2v544",
+      "larry-t2v768"
+    ],
+    "release": "larry-silu-scaled-mlp-v1"
+  }
+}

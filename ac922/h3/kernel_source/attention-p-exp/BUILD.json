@@ -1,0 +1,36 @@
+{
+  "status": "COMPILE_IMPORT_PASS_NO_KERNEL",
+  "module": "_h3_sm70_core_8e2a5117de46ff27",
+  "binary": "/home/debian/research/h3-service/trials/h3-op-round2-20261107T1230/prepared/p-only-exp2/build/_h3_sm70_core_8e2a5117de46ff27.cpython-311-powerpc64le-linux-gnu.so",
+  "sha256": "7e51eee5124577539e04c0066260d2b292138e4f3ab039086d3014964ea7df46",
+  "base_binary_sha256": "2c972c773a5bb4564e7a55125200e6b105d738a31b60bb3466d8d11d53af4873",
+  "prepared_sha256": "6affa1e36069c50808611a6e28390bfc3aab6419b121b55ab72a2de087412f8b",
+  "arms": [
+    "p-only-exp2"
+  ],
+  "sources": {
+    "/home/debian/research/h3-service/trials/h3-op-round2-20261107T1230/prepared/p-only-exp2/sources/api_forward_q_only.cu": "186aa561c2eefd3c654f2da02b2b9b65cc191dc8f7bfc686a27bc844751f527b",
+    "/home/debian/research/h3-service/trials/h3-op-round2-20261107T1230/prepared/p-only-exp2/sources/default_fmha.h": "c7ce2bf57959ad0b483941aa9053b2d737d826f20c7150d5c0383fbf7efd8a23",
+    "/home/debian/research/h3-service/trials/h3-op-round2-20261107T1230/prepared/p-only-exp2/sources/fmha.h": "21b82b87bbfa89f1aa012fd88a3bc1704e68e9ce5a2646372d2903d49e31d71f",
+    "/home/debian/research/h3-service/trials/h3-op-round2-20261107T1230/prepared/p-only-exp2/sources/prefetch_mma.h": "ba81bcafcd2b5d840d7e27f2ac85eecfe3234ad25ebdb55c3643430eb55253bd"
+  },
+  "cutlass_header_sha256": {
+    "examples/41_fused_multi_head_attention/gemm/mma_from_smem.h": "95590ab909c5eb8982879a80a8507a660a8861fe97faa8e846eee5ab234b555f",
+    "examples/41_fused_multi_head_attention/gemm/mma_accum_lambda_iterator.h": "accfb930f650a3bdcba40d956e5aae4338ca15b8e0e62f4c4354a391f7fe0c28",
+    "examples/41_fused_multi_head_attention/epilogue/epilogue_rescale_output.h": "2755d045a6b78e6898b4a31f7ed750e09ae06f4d0f01adc53f225aa71a01b0f7",
+    "examples/41_fused_multi_head_attention/iterators/predicated_tile_iterator_residual_last.h": "a02cb8cd5756d9dd8bfc1bfcab07e3a910e24398cfd7297f5d513dfd2e59aa07",
+    "include/cutlass/gemm/warp/mma_tensor_op_tile_iterator_sm70.h": "ab4a9ed15a796bc4e6c9c88fc5662c9443f0b8badca7728aa90d39229cd996aa"
+  },
+  "toolchain": {
+    "nvcc": "3f63cba3fcbc4d7b12f0a1d265d58e9b5cda5ac79576706df19e22f518a2f20a",
+    "ptxas": "3ba58cfe0f943fadab5627a9dd8976a937451d4c7388c8f36601658ee07f5146",
+    "cuobjdump": "c3f47b6753196cd9325e4244aa0193f3f098e706de3880dfafa188a2ffb1e21c"
+  },
+  "cuda_flags": [
+    "-O3",
+    "-lineinfo",
+    "-Xptxas=-v",
+    "-gencode=arch=compute_70,code=sm_70"
+  ],
+  "torch_version": "2.10.0"
+}

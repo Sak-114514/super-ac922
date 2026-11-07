@@ -1,0 +1,116 @@
+{
+  "baseline": {
+    "job_id": "h3-20261104T015213-cdad3643",
+    "gpu": 4,
+    "sampler_s": 533.9160106799973,
+    "fa_s": 317.81089806,
+    "fa_calls": 13200,
+    "fa_fallbacks": 0,
+    "route_pass": true,
+    "packed_sha256": "fa240bf6ba5aa67bafd0785010dcdf058ee6054b55b2c1674b847961bc9cb004",
+    "mp4_sha256": "7c64607a48d1f4ab411c75a11b9d59b1faf14edd60e58335f03e4e3cb60b7f57",
+    "artifact": "/home/debian/research/h3-service/data/jobs/h3-20261104T015213-cdad3643/post/native-audio.mp4",
+    "min_free_mib": 832.9375,
+    "step_s": [
+      90.89607744500245,
+      89.47150514199893,
+      88.65387714900135,
+      88.34155416199792,
+      87.34205757000018,
+      87.87388714800181
+    ],
+    "variant": null
+  },
+  "trial": {
+    "job_id": "h3-20261104T121425-dab89aa6",
+    "gpu": 4,
+    "sampler_s": 501.73444479900013,
+    "fa_s": 304.732915634,
+    "fa_calls": 3300,
+    "fa_fallbacks": 0,
+    "route_pass": true,
+    "packed_sha256": "fa240bf6ba5aa67bafd0785010dcdf058ee6054b55b2c1674b847961bc9cb004",
+    "mp4_sha256": "b343096e0067aa918784cad78688680c9da1d8ca224f796a40a7b05af19a84f7",
+    "artifact": "/home/debian/research/h3-service/data/jobs/h3-20261104T121425-dab89aa6/post/native-audio.mp4",
+    "min_free_mib": 803.375,
+    "step_s": [
+      83.26335520200018,
+      83.27144148000002,
+      83.36953900900016,
+      83.40218360999984,
+      83.60268173300005,
+      83.49927952300004
+    ],
+    "variant": {
+      "attention_chunk_tokens": 4096,
+      "binding_sha256": "4ade01aa8aac3210945caa0503a2dbec4f41659e180d659a543c63e8c419412e",
+      "candidate_source_sha256": {
+        "h3_attention_query_cache.py": "e40ff594fce27e6c853cbba67ecd0826477a5cef75155d80d57ce1e619138467",
+        "h3_fp32_writeback.py": "bfd51b78ddc95e33024fddb4ce3617cd82d0936be5b906d891f97ebf9c883415",
+        "h3_mlp_chunk.py": "1827f11ded07a4fa8aee0996d0685aca89c4324f9e2d560b3c553563aed34e93",
+        "trial_bundle.py": "07ab6c75d50969af080f607cfd4531205eb107f08f067196fbfc8d6b6f44a3a4"
+      },
+      "expected_fa_calls_per_layer": 11,
+      "fa1_sha256": "9d4263f5496fb2f7ab1f84a19709ba2d9039456b5035f812231046e32cf830bd",
+      "fa_window_chunks": 4,
+      "gpu": 4,
+      "kernel_sha256": "ca8caa89a1a85b4edf3fc4e743369c90ae3719680eaf08ae5beac954fdbbbf84",
+      "projection_chunk_tokens": 1024,
+      "task_id": "h3-20261104T121425-dab89aa6",
+      "variant": "combined-v2-fa-window"
+    }
+  },
+  "sampler_saved_s": 32.18156588099714,
+  "sampler_fraction_saved": 0.06027458483593817,
+  "fa_saved_s": 13.077982426000005,
+  "fa_fraction_saved": 0.04115020128583191,
+  "bitwise": {
+    "six_velocities": true,
+    "six_euler_states": true,
+    "final_latent": true,
+    "mp4": false
+  },
+  "streams": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 768,
+        "height": 1344,
+        "nb_frames": "124"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "channels": 2,
+        "nb_frames": "163"
+      }
+    ],
+    "format": {
+      "duration": "5.175000"
+    }
+  },
+  "stage_times": {
+    "done": 1793766312.0440843,
+    "posting": 1793766283.4144785,
+    "preparing": 1793765665.548356,
+    "queued": 1793765665.3738906,
+    "sampling": 1793765776.62863
+  },
+  "condition_cache_reused": false,
+  "safety": {
+    "ready": true,
+    "healthy": true,
+    "gpu4_temp_c": 40,
+    "gpu4_uncorrectable_ecc": "0"
+  },
+  "api": {
+    "http": 200,
+    "ready": true,
+    "ready_workers": 5,
+    "requested_workers": 5
+  },
+  "scope": "One complete historical matched replay on GPU4, all optimization switches together."
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "h3-larry-qresident-pair2-policy-v1",
+  "release": "larry-qresident-pair2-v1",
+  "enabled": true,
+  "profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "sampler_sha256": "f3d7b482720f15be5694fd3c4888fb3daa45e68ee92bb8c5940724f8f4ca767b",
+  "accepted_fastpath_release": "larry-combined-v2-fa-window-v1",
+  "accepted_fastpath_variant": "combined-v2-fa-window",
+  "base_sha256_allowlist": [
+    "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+    "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+  ],
+  "lora_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+  "candidate_kernel_gates": "Q-resident and pair2 modules enforce their measured device, dtype, shape, stride, scale, stream, and row-range contracts; rejected calls use the existing callback before launch",
+  "manifest_sha256": "d3c58a91187b69839597283d864c537ee9eb1cf5267417354a21afbb8bf05005",
+  "fixed_query_group_enabled": true
+}

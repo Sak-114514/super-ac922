@@ -1,0 +1,296 @@
+{
+  "guard": {
+    "pid": 35979,
+    "command": [
+      "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/run_resident_replay.py",
+      "--guard-dir",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1-guard",
+      "--worker-config",
+      "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/python_worker/worker-config.json"
+    ],
+    "gpu_uuid": "GPU-e6529eb8-aa1f-1d02-5d63-dfb7995bf1eb",
+    "timeout_s": 600,
+    "daemon": false,
+    "no_kill_on_job_fault": false,
+    "drain_grace_s": 600,
+    "guard_argv": [
+      "--gpu",
+      "2",
+      "--out",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1-guard",
+      "--timeout",
+      "600",
+      "--orphan-tolerance-mib",
+      "1024",
+      "--ddr-launch-window-s",
+      "0",
+      "--watch-source",
+      "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/python_worker/conditioning_resident.py",
+      "--",
+      "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/run_resident_replay.py",
+      "--guard-dir",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1-guard",
+      "--worker-config",
+      "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/python_worker/worker-config.json"
+    ]
+  },
+  "worker_pid": 35984,
+  "runs": [
+    {
+      "label": "ref-first",
+      "profile": "larry-ref768",
+      "wall_s": 2.2334458389996144,
+      "sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+      "archived_sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+      "bitexact": true,
+      "reply": {
+        "ok": true,
+        "op": "refiner_result",
+        "profile_id": "larry-ref768",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+        "output_dir": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-first/bundle/refiner",
+        "refined_context": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-first/bundle/refiner/refined_context.f32",
+        "manifest": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-first/bundle/refiner/manifest.json",
+        "output_hidden": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-first/bundle/refiner/refined_context.f32",
+        "finalized": {
+          "status": "REFINER_ATTACHED",
+          "bundle": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-first/bundle",
+          "refined_context_sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+          "refiner_manifest_sha256": "3cfcd1b05d415a62814cadf74e239ab00f20cfc76545ceb00d901d17b61b4d4d"
+        },
+        "forward_ms": 490.3550589988299,
+        "shape": [
+          3765,
+          5376
+        ],
+        "hidden_sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+        "v": 1
+      }
+    },
+    {
+      "label": "t2v-first",
+      "profile": "larry-t2v544",
+      "wall_s": 1.8877796870001475,
+      "sha256": "ced8a60ca5682c7db2965d05bedfc82e2c5b435e280fd5695dd7f18e88dbb0ca",
+      "archived_sha256": "ced8a60ca5682c7db2965d05bedfc82e2c5b435e280fd5695dd7f18e88dbb0ca",
+      "bitexact": true,
+      "reply": {
+        "ok": true,
+        "op": "refiner_result",
+        "profile_id": "larry-t2v544",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+        "output_dir": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/t2v-first/bundle/refiner",
+        "refined_context": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/t2v-first/bundle/refiner/refined_context.f32",
+        "manifest": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/t2v-first/bundle/refiner/manifest.json",
+        "output_hidden": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/t2v-first/bundle/refiner/refined_context.f32",
+        "finalized": {
+          "status": "REFINER_ATTACHED",
+          "bundle": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/t2v-first/bundle",
+          "refined_context_sha256": "ced8a60ca5682c7db2965d05bedfc82e2c5b435e280fd5695dd7f18e88dbb0ca",
+          "refiner_manifest_sha256": "be724396c0d774140b75b22b2289c93c476a6d5bd6d40c46c1d3b9ecc3b78816"
+        },
+        "forward_ms": 1357.9314419985167,
+        "shape": [
+          356,
+          5376
+        ],
+        "hidden_sha256": "ced8a60ca5682c7db2965d05bedfc82e2c5b435e280fd5695dd7f18e88dbb0ca",
+        "v": 1
+      }
+    },
+    {
+      "label": "ref-warm",
+      "profile": "larry-ref768",
+      "wall_s": 1.3142093659989769,
+      "sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+      "archived_sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+      "bitexact": true,
+      "reply": {
+        "ok": true,
+        "op": "refiner_result",
+        "profile_id": "larry-ref768",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+        "output_dir": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-warm/bundle/refiner",
+        "refined_context": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-warm/bundle/refiner/refined_context.f32",
+        "manifest": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-warm/bundle/refiner/manifest.json",
+        "output_hidden": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-warm/bundle/refiner/refined_context.f32",
+        "finalized": {
+          "status": "REFINER_ATTACHED",
+          "bundle": "/home/debian/research/h3-service/trials/production-tightening-20261107/resident-replay-v1/ref-warm/bundle",
+          "refined_context_sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+          "refiner_manifest_sha256": "eafe8c28c9794fdad41f20bb95828108498f73ef8a7c070c49424d3122352a63"
+        },
+        "forward_ms": 382.6036579994252,
+        "shape": [
+          3765,
+          5376
+        ],
+        "hidden_sha256": "d60ff39dbeb5ca5bf33596a0f7095c319babd3f37d3f5bfa0f862ec3d505cfd2",
+        "v": 1
+      }
+    }
+  ],
+  "boot": {
+    "v": 1,
+    "op": "stats_result",
+    "ok": true,
+    "jobs_done": 0,
+    "jobs_failed": 0,
+    "busy": "",
+    "load_s": {
+      "head_s": 4.56,
+      "total_s": 4.56
+    },
+    "ready": false,
+    "accepting_jobs": true,
+    "stage": "ready",
+    "family_stage": "partial",
+    "mlp_ready": true,
+    "gpu_ready": false,
+    "device_mode": "cuda",
+    "head_sha": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "head_sha256": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "adapter_sha": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "adapter_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "flash_extension_sha256": null,
+    "loaded_families": [],
+    "families_loaded": [],
+    "families": {
+      "fl2va": {
+        "ready": false,
+        "status": "cold",
+        "error": null
+      },
+      "ref2va": {
+        "ready": false,
+        "status": "cold",
+        "error": null
+      }
+    },
+    "profiles": {
+      "larry-ref544": {
+        "ready": false,
+        "loaded": false,
+        "status": "cold",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-ref768": {
+        "ready": false,
+        "loaded": false,
+        "status": "cold",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-t2v544": {
+        "ready": false,
+        "loaded": false,
+        "status": "cold",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      },
+      "larry-t2v768": {
+        "ready": false,
+        "loaded": false,
+        "status": "cold",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      }
+    }
+  },
+  "final_stats": {
+    "v": 1,
+    "op": "stats_result",
+    "ok": true,
+    "jobs_done": 3,
+    "jobs_failed": 0,
+    "busy": "",
+    "load_s": {
+      "head_s": 4.56,
+      "total_s": 4.56
+    },
+    "ready": true,
+    "accepting_jobs": true,
+    "stage": "ready",
+    "family_stage": "ready",
+    "mlp_ready": true,
+    "gpu_ready": true,
+    "device_mode": "cuda",
+    "head_sha": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "head_sha256": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "adapter_sha": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "adapter_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "flash_extension_sha256": "a15c71e254a9875e31658aca9f8fbabe3d2035f47fe8a188c45609f436ad1b4d",
+    "loaded_families": [
+      "fl2va",
+      "ref2va"
+    ],
+    "families_loaded": [
+      "fl2va",
+      "ref2va"
+    ],
+    "families": {
+      "fl2va": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "error": null,
+        "profile_id": "larry-t2v544",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+        "gguf": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+        "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+        "load_s": 0.43
+      },
+      "ref2va": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "error": null,
+        "profile_id": "larry-ref768",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+        "gguf": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+        "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+        "load_s": 0.81
+      }
+    },
+    "profiles": {
+      "larry-ref544": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-ref768": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-t2v544": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      },
+      "larry-t2v768": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      }
+    }
+  },
+  "status": "PASS",
+  "worker_exit": 0
+}

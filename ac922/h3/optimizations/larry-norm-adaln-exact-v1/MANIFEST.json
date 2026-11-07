@@ -1,0 +1,40 @@
+{
+  "schema": "h3-exact-norm-release-v1",
+  "release": "larry-norm-adaln-exact-v1",
+  "qualified_profiles": [
+    "larry-ref768"
+  ],
+  "status": "ACTUAL_PRODUCTION_HOOK_QUALIFIED",
+  "files": {
+    "h3_norm_adaln_exact.py": "c5262a5c7b1f3a102683ff90eb9b0dc2433fa21187b3fe2309e2e88f80a8531c",
+    "artifacts/BUILD.json": "ca416b682afde749e61b70e530b2a0f4ff98af5bec6348f021ee76f58010695a",
+    "artifacts/norm_exact_ext.cpython-311-powerpc64le-linux-gnu.so": "7afbf9e5db6e426879e156b387cdf7ba62724ca71237babf4ed72a91be340b39"
+  },
+  "steps_precision_lora_changed": false,
+  "qualification": {
+    "initial_layer_ms": [
+      1460.4047241210938,
+      1445.4708251953125
+    ],
+    "scope": "complete first layer with production SiLU; original counted norm outer wrapper; no full sampler run",
+    "actual_production_median_ms": {
+      "A": 1459.4405517578125,
+      "B": 1445.547607421875
+    },
+    "actual_production_relative_gain": 0.009519362963571365,
+    "fused_rows_per_layer": 89720,
+    "kernel_calls_per_layer": 116,
+    "output_sha256": "12f2880bacfb58a3790c32e754574629220279ecf2ffeb59b78b3ecc6c5b2fa7",
+    "source_scope": "shared ABI for four recipes, device complete-layer benchmark Ref768 only"
+  },
+  "production_hook": "PASS",
+  "runtime_eligible_profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "gpu_measured_profiles": [
+    "larry-ref768"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H3统一生成服务",
+  "api_host": "127.0.0.1",
+  "api_port": 8765,
+  "default_profile": "larry-ref768",
+  "target_server_root": "/home/debian/research/h3-service",
+  "legacy_runtime_root": "/home/debian/research/h3-fleet-20261102",
+  "job_root": "data/jobs",
+  "asset_root": "data/assets",
+  "api_token_file": "/path/to/h3/api-token",
+  "job_timeout_s": 7200,
+  "gpu2_poll_s": 0.5,
+  "asset_upload_max_bytes": 20971520,
+  "profile_aliases": {
+    "ref544": "larry-ref544",
+    "ref768": "larry-ref768"
+  },
+  "outputs": "native video and audio; no upscaling by default",
+  "state_schema": "h3-unified-api-v1"
+}

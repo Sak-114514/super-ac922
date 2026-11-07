@@ -1,0 +1,203 @@
+{
+  "schema": "h3-larry-v4-600-native-fold-full6-124f-route-b-resident-v1",
+  "status": "LARRY6_124F_ROUTE_B_OK",
+  "requested_nfe": 6,
+  "route": "B (Larry v4-600 static LoRA folded into decoded FP16; dynamic AdaLN applied on the author curve path; per-chunk static PDMD2 bypass; private FA1)",
+  "checks": {
+    "forward_h3_block0_calls": 300,
+    "forward_calls_expected": 300,
+    "forward_calls_ok": true,
+    "lora_none_violations": 0,
+    "pdmd2_lora_dropped": 300,
+    "pdmd2_calls_this_job": 0,
+    "pdmd2_calls_expected_B": 0,
+    "route_during_service": "B",
+    "route_is_B": true,
+    "fa_calls": {
+      "A": 0,
+      "B": 13500
+    },
+    "fa_calls_B_expected": 13500,
+    "fa_canon_calls_on_B": 0,
+    "fa1_fallback_calls": 0,
+    "fa1_available": true,
+    "fa1_load_error": null,
+    "fold_branch_counts": {
+      "fc1": 300,
+      "fc2": 300,
+      "k": 300,
+      "out": 300,
+      "q": 300,
+      "v": 300
+    },
+    "fold_counts_expected": {
+      "fc1": 300,
+      "fc2": 300,
+      "k": 300,
+      "out": 300,
+      "q": 300,
+      "v": 300
+    },
+    "fold_counts_ok": true,
+    "all_route_b_gates_ok": true,
+    "combo_stats": {
+      "route": "B",
+      "fa_event_ms_by_route": {
+        "B": 339514.187906
+      },
+      "fa_calls": {
+        "A": 0,
+        "B": 13500
+      },
+      "fa1_fallback_calls": 0,
+      "fa1_available": true,
+      "fold_event_ms_by_branch": {
+        "fc1": 2202.052741,
+        "fc2": 1347.953983,
+        "k": 442.987515,
+        "out": 453.241537,
+        "q": 848.795651,
+        "v": 465.894368
+      },
+      "fold_total_event_ms": 5760.925794,
+      "fold_branch_counts": {
+        "fc1": 300,
+        "fc2": 300,
+        "k": 300,
+        "out": 300,
+        "q": 300,
+        "v": 300
+      },
+      "fold_branch_meta": {
+        "fc1": {
+          "weight": "mlp.fc1",
+          "rows": [
+            0,
+            28672
+          ],
+          "K": 5376,
+          "rank": 64,
+          "effective_scale": 1.0,
+          "tile_rows": 1638,
+          "up_shape": [
+            28672,
+            64
+          ],
+          "down_shape": [
+            64,
+            5376
+          ]
+        },
+        "fc2": {
+          "weight": "mlp.fc2",
+          "rows": [
+            0,
+            5376
+          ],
+          "K": 14336,
+          "rank": 64,
+          "effective_scale": 1.0,
+          "tile_rows": 614,
+          "up_shape": [
+            5376,
+            64
+          ],
+          "down_shape": [
+            64,
+            14336
+          ]
+        },
+        "k": {
+          "weight": "attn.qkv_proj",
+          "rows": [
+            7168,
+            14336
+          ],
+          "K": 5376,
+          "rank": 64,
+          "effective_scale": 1.0,
+          "tile_rows": 1638,
+          "up_shape": [
+            7168,
+            64
+          ],
+          "down_shape": [
+            64,
+            5376
+          ]
+        },
+        "out": {
+          "weight": "attn.out_proj",
+          "rows": [
+            0,
+            5376
+          ],
+          "K": 7168,
+          "rank": 64,
+          "effective_scale": 1.0,
+          "tile_rows": 1228,
+          "up_shape": [
+            5376,
+            64
+          ],
+          "down_shape": [
+            64,
+            7168
+          ]
+        },
+        "q": {
+          "weight": "attn.qkv_proj",
+          "rows": [
+            0,
+            7168
+          ],
+          "K": 5376,
+          "rank": 64,
+          "effective_scale": 1.0,
+          "tile_rows": 1638,
+          "up_shape": [
+            7168,
+            64
+          ],
+          "down_shape": [
+            64,
+            5376
+          ]
+        },
+        "v": {
+          "weight": "attn.qkv_proj",
+          "rows": [
+            14336,
+            21504
+          ],
+          "K": 5376,
+          "rank": 64,
+          "effective_scale": 1.0,
+          "tile_rows": 1638,
+          "up_shape": [
+            7168,
+            64
+          ],
+          "down_shape": [
+            64,
+            5376
+          ]
+        }
+      }
+    }
+  },
+  "harness_sources": {
+    "daemon": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/resident_sampler_daemon.py",
+      "sha256": "245db1bcc9436ab9ebda99e1a1960421e9260df3336b37321bfa66348d11ab9d"
+    },
+    "candidate_launcher": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/i2v_sampler_launcher_4step124f_resident.py",
+      "sha256": "ccfdc2cb7d5bc7f8c15218e364fe6540c2017e68140a468aa29aa29f1cd59152"
+    },
+    "probe_fork": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/i2v_native1344_probe_4step124f_resident.py",
+      "sha256": "a7972454701d11b926a1e3b067cb1b4ace460e85d410c8bdfffbc209f6348960"
+    }
+  }
+}

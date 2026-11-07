@@ -1,0 +1,63 @@
+diff --git a/h3_arch.py b/h3_arch.py
+new file mode 100644
+index 0000000..8531d51
+--- /dev/null
++++ b/h3_arch.py
+@@ -0,0 +1,11 @@
++"""Narrow architecture signature for the existing root-key H3 GGUF format."""
++
++H3_DIFFUSION_SIGNATURE = frozenset((
++    "video_patch_proj.weight",
++    "audio_patch_proj.weight",
++))
++
++
++def is_minimax_h3(tensor_names):
++    """H3's native Comfy detector uses this same pair of projection keys."""
++    return H3_DIFFUSION_SIGNATURE.issubset(tensor_names)
+diff --git a/loader.py b/loader.py
+index 7cefb11..33d1963 100644
+--- a/loader.py
++++ b/loader.py
+@@ -8,8 +8,9 @@ import os
+ 
+ from .ops import GGMLTensor
+ from .dequant import is_quantized, dequantize_tensor
++from .h3_arch import is_minimax_h3
+ 
+-IMG_ARCH_LIST = {"flux", "sd1", "sdxl", "sd3", "aura", "hidream", "cosmos", "ltxv", "hyvid", "wan", "lumina2", "qwen_image"}
++IMG_ARCH_LIST = {"flux", "sd1", "sdxl", "sd3", "aura", "hidream", "cosmos", "ltxv", "hyvid", "wan", "lumina2", "qwen_image", "minimax_h3"}
+ TXT_ARCH_LIST = {"t5", "t5encoder", "llama", "qwen2vl", "qwen3", "qwen3vl", "gemma3"}
+ VIS_TYPE_LIST = {"clip-vision", "mmproj"}
+ 
+@@ -96,13 +97,23 @@ def gguf_sd_loader(path, handle_prefix="model.diffusion_model.", is_text_model=F
+     if arch_str in [None, "pig", "cow"]:
+         if is_text_model:
+             raise ValueError(f"This gguf file is incompatible with llama.cpp!\nConsider using safetensors or a compatible gguf file\n({path})")
+-        compat = "sd.cpp" if arch_str is None else arch_str
+-        # import here to avoid changes to convert.py breaking regular models
+-        from .tools.convert import detect_arch
+-        try:
+-            arch_str = detect_arch(set(val[0] for val in tensors)).arch
+-        except Exception as e:
+-            raise ValueError(f"This model is not currently supported - ({e})")
++        tensor_names = {sd_key for sd_key, _ in tensors}
++        if is_minimax_h3(tensor_names):
++            # The existing MiniMax-H3 Q4 GGUF stores the H3 tensor names but no
++            # general.architecture field. The old converter whitelist does not
++            # know H3, while Comfy's native detector does recognize these keys.
++            # Preserve the tensors unchanged and pass only an architecture label
++            # through to Comfy's existing diffusion-model loader.
++            arch_str = "minimax_h3"
++            logging.info("Detected MiniMax-H3 GGUF from its video/audio patch projections")
++        else:
++            compat = "sd.cpp" if arch_str is None else arch_str
++            # import here to avoid changes to convert.py breaking regular models
++            from .tools.convert import detect_arch
++            try:
++                arch_str = detect_arch(tensor_names).arch
++            except Exception as e:
++                raise ValueError(f"This model is not currently supported - ({e})")
+     elif arch_str not in TXT_ARCH_LIST and is_text_model:
+         if type_str not in VIS_TYPE_LIST:
+             raise ValueError(f"Unexpected text model architecture type in GGUF file: {arch_str!r}")

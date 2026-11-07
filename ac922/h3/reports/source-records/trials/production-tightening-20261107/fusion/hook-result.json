@@ -1,0 +1,62 @@
+{
+  "status": "ACTUAL_PRODUCTION_HOOK_BITEXACT",
+  "guard": {
+    "pid": 38435,
+    "command": [
+      "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/fusion/run_v2_hook.py",
+      "--guard-dir",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/fusion/hook-guard"
+    ],
+    "gpu_uuid": "GPU-e6529eb8-aa1f-1d02-5d63-dfb7995bf1eb",
+    "timeout_s": 120,
+    "daemon": false,
+    "no_kill_on_job_fault": false,
+    "drain_grace_s": 120,
+    "guard_argv": [
+      "--gpu",
+      "2",
+      "--out",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/fusion/hook-guard",
+      "--timeout",
+      "120",
+      "--orphan-tolerance-mib",
+      "1024",
+      "--ddr-launch-window-s",
+      "0",
+      "--watch-source",
+      "/home/debian/research/h3-service/service/worker_runtime/profile_fastpath.py",
+      "--",
+      "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/fusion/run_v2_hook.py",
+      "--guard-dir",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/fusion/hook-guard"
+    ]
+  },
+  "input": {
+    "source": "captured_real_h3_norm2_inputs",
+    "manifest": "/home/debian/research/h3-service/trials/h3-silu-scaled-20261107/integration-runs/runs/h3-qk-lifetime-20261107T063045/norm-fixture/manifest.json",
+    "manifest_sha256": "06271249192d51bc9b1bf113c5caf6a7883ea4fad9db3dc87bd07b5db74a04e7",
+    "tensor_sha256": {
+      "hidden_first": "8dd3b4c2b5fa6e7deef50685c225c68e0fd94243415b261782a1c2f6d3543e45",
+      "norm2_weight": "e6f51148fb48a7d68679bbfce6462e33a356dcb4c8127d764c48f490f8de1584",
+      "modulation_rows": "fab3b99673c7256727c9df2b205ef29b4f8f083dfb9b1028d1439685e82421ed"
+    }
+  },
+  "hook": {
+    "norm_adaln_exact": {
+      "release": "larry-norm-adaln-exact-v2",
+      "applied": true,
+      "kernel_calls": 4,
+      "fused_rows": 1024,
+      "binary_sha256": "7afbf9e5db6e426879e156b387cdf7ba62724ca71237babf4ed72a91be340b39",
+      "reason": "temporary exact norm wrapper installed",
+      "restored": true,
+      "restore_needed": true
+    }
+  },
+  "output_sha256": "bb6c54f30115ffa3327313b57af6d9addc2de2be04a4528d8ea2df63d888ec20",
+  "source_sha256": "af2e768936b5febb6667982c24d48db0377557c0f04eade16028474c5b1f1d7a",
+  "steps_precision_lora_changed": false,
+  "new_timing_claim": false
+}

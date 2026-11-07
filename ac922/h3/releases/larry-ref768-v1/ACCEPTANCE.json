@@ -1,0 +1,10 @@
+{
+  "release_id": "larry-ref768-v1",
+  "lifecycle": "production_source_approved",
+  "approved_by": "user in this chat",
+  "approval_text": "这个768p也要保留生产，这个源码可以转正",
+  "recorded_at": "2026-11-03T19:31:54.102156+08:00",
+  "release_manifest_sha256": "15637bb661c1c9b50bf11b9c29910c1d028d698da6f8ddd03a64b9d390733165",
+  "approved_evidence": "1344x768,124f,6steps,4refs; accepted nativevideo",
+  "scope_limit": "sourcepromotion only; doesnotclaimtwo-cardcutover/portrait/544/firstlastacceptance"
+}

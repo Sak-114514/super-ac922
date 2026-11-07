@@ -1,0 +1,49 @@
+{
+  "updated_at": "2026-11-03T17:08:22.106445+08:00",
+  "scope": "existing native Q4 resident/fold path with exact Larry author controls; existing accepted6 baseline reused",
+  "phase_1": {
+    "status": "COMPLETE",
+    "cpu_tests": 14,
+    "native_compat": "actual block0 factors + existing native validator and resident packer PASS",
+    "cuda_initialized": false,
+    "author_video_shift": 12.0,
+    "author_audio_shift": 3.0,
+    "native_static_arena_bytes": 665190400,
+    "baseline_lock": "BASELINE_LOCK.json",
+    "author_schedule": "AUTHOR_SCHEDULE_FROZEN.json",
+    "audit": "audit/phase1-20261103-pathfix/summary.json"
+  },
+  "phase_2": {
+    "status": "READY_FOR_SOURCE_INTEGRATION_NOT_GPU_READY",
+    "entry_points": [
+      {
+        "file": "sampling/lane-fork/resident_sampler_daemon.py",
+        "change": "new explicitLarry loader/profile selection; preserve oldprofile defaults; rank64/strength1; no drop of dynamicAdaLN"
+      },
+      {
+        "file": "sampling/lane-fork/i2v_native1344_probe_4step124f_resident.py",
+        "change": "bind new native factor arena from actualshapes; load51dynamicfactors; author curve interpolation; addmain andFinalLayer deltas before reshape"
+      },
+      {
+        "file": "sampling/lane-fork/h3_fourstep_schedule_gate.py",
+        "change": "Larry-specific explicitprofile12/3 andexact frozenSimple ladder, perrequestNFE6; oldroutes unchanged"
+      },
+      {
+        "file": "conditioning/vendor/ref2va_token_refiner_probe.py",
+        "change": "newLarryrefiner8 staticmatrices; distinctloader and cacheidentity; ensure no duplicate perinputLoRA afterfold"
+      }
+    ],
+    "policy": "stage a private candidate and inspect its narrow diff before applying any production changes"
+  },
+  "phase_3": {
+    "status": "PENDING_PHASE_2",
+    "scope": "one guarded small realGPU operator/AdaLN check; no full baseline replay"
+  },
+  "phase_4": {
+    "status": "PENDING_COMPONENT_PASS",
+    "scope": "one full native6-step1344x768124f4refsseed42; existingLightVAE and accepted export route; compare acceptedbaseline"
+  },
+  "production_original_sources_unchanged": true,
+  "new_gpu_jobs_this_phase": 0,
+  "full_video_quality_or_speed_proven": false
+}

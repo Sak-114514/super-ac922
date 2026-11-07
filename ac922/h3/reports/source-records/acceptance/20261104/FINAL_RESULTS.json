@@ -1,0 +1,1186 @@
+{
+  "date": "2026-11-04",
+  "updated_at": "2026-11-04T02:46:49.266321+08:00",
+  "phase": "complete_powered_off",
+  "production_profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "default_steps": 6,
+  "allowed_steps": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "family_bindings": {
+    "reference-video": "Ref2VA Q4",
+    "text-video": "FL2VA Q4"
+  },
+  "lora": "Larry v4-600 EMA strength1",
+  "sampler": "author TurboSampler/Simple12/3 CFG1",
+  "worker_assignment": {
+    "0": "adoptedRef544",
+    "3": "adoptedRef544",
+    "1": "sameFL2VAT2V544+768",
+    "4": "Ref768pluscompatiblelongRef544",
+    "5": "Ref768pluscompatiblelongRef544",
+    "2": "sharedguardedcondition/decodequeue"
+  },
+  "api": {
+    "https_base": "https://your-host.example:8443/h3",
+    "mac_oneclick_base": "http://127.0.0.1:8765/h3",
+    "external_auth": "existinggatewayAPIkey, no keyincluded",
+    "internal_api": "127.0.0.1:8765",
+    "upload_ids": true,
+    "idempotency_proved_same_job": true,
+    "director_plan_preserved": true
+  },
+  "verification": {
+    "cpu_tests": 71,
+    "cpu_tests_all_passed_on_server": true,
+    "cpu_log": "final-cpu-tests.log",
+    "real_new_video_samples": 5,
+    "old_baseline_rerendered": false,
+    "all5resident_ready_before_shutdown": true,
+    "oneclick_idempotence_same_generator_pids": true,
+    "mac_client_proof": {
+      "mac_ssh_tunnel": true,
+      "ready_workers": 5,
+      "api_service": "h3-unified-api",
+      "generator_pids": {
+        "0": 288899,
+        "1": 551975,
+        "3": 288911,
+        "4": 552746,
+        "5": 554003
+      },
+      "mac_tailnet_tls_hostname_verified": true
+    },
+    "audio_405_to207_bitexact": true,
+    "post_only_retry_kept_sampler_and_video": true
+  },
+  "cases": [
+    {
+      "job_id": "h3-20261104T014026-1a9adced",
+      "gpu": 1,
+      "stage": "done",
+      "sampler_s": 418.78861745400354,
+      "post_s": 28.237933084004908,
+      "frames": 124,
+      "steps": 6,
+      "sha256": "2c657b4ceec8f00aef1c68421805459daa1b5a05a335fb590614a67c90da0983",
+      "post_retry_attempt": null,
+      "video_decode_reused": null,
+      "profile": "larry-t2v768",
+      "width": 768,
+      "height": 1344,
+      "reference_count": 0,
+      "nominal_duration_seconds": 5,
+      "actual_video_seconds": 5.166666666666667,
+      "http_artifact": {
+        "job_id": "h3-20261104T014026-1a9adced",
+        "file": "/home/debian/research/h3-service/acceptance/20261104/export/t2v768-portrait-chef.mp4",
+        "bytes": 55080692,
+        "sha256": "2c657b4ceec8f00aef1c68421805459daa1b5a05a335fb590614a67c90da0983",
+        "https_download_complete": true
+      },
+      "local_file": "<LOCAL_SOURCE>/acceptance/20261104/export/t2v768-portrait-chef.mp4",
+      "full_decode": {
+        "sha256": "2c657b4ceec8f00aef1c68421805459daa1b5a05a335fb590614a67c90da0983",
+        "full_video_audio_decode": true,
+        "frames": 124,
+        "width": 768,
+        "height": 1344,
+        "fps": "24/1",
+        "audio_sample_rate": "32000",
+        "audio_channels": 2,
+        "audio_duration": "5.175000",
+        "preview_frames": [
+          0,
+          14,
+          27,
+          41,
+          55,
+          68,
+          82,
+          96,
+          109,
+          123
+        ]
+      },
+      "lightvae_video_decode_job_s": 22.090615421,
+      "post_timing_scope": "actualpostcallbackwork; excludesqueue/model load",
+      "route_checks": {
+        "all_route_b_gates_ok": true,
+        "combo_stats": {
+          "fa1_available": true,
+          "fa1_fallback_calls": 0,
+          "fa_calls": {
+            "A": 0,
+            "B": 11400
+          },
+          "fa_event_ms_by_route": {
+            "B": 235343.691969
+          },
+          "fold_branch_counts": {
+            "fc1": 300,
+            "fc2": 300,
+            "k": 300,
+            "out": 300,
+            "q": 300,
+            "v": 300
+          },
+          "fold_branch_meta": {
+            "fc1": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                28672
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                28672,
+                64
+              ],
+              "weight": "mlp.fc1"
+            },
+            "fc2": {
+              "K": 14336,
+              "down_shape": [
+                64,
+                14336
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 614,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "mlp.fc2"
+            },
+            "k": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                7168,
+                14336
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "out": {
+              "K": 7168,
+              "down_shape": [
+                64,
+                7168
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 1228,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "attn.out_proj"
+            },
+            "q": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                7168
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "v": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                14336,
+                21504
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            }
+          },
+          "fold_event_ms_by_branch": {
+            "fc1": 2309.989978,
+            "fc2": 899.299838,
+            "k": 449.38912,
+            "out": 464.347135,
+            "q": 1099.825984,
+            "v": 484.699392
+          },
+          "fold_total_event_ms": 5707.551448,
+          "route": "B"
+        },
+        "fa1_available": true,
+        "fa1_fallback_calls": 0,
+        "fa_calls": {
+          "A": 0,
+          "B": 11400
+        },
+        "fa_calls_b_expected": 11400,
+        "fold_branch_counts": {
+          "fc1": 300,
+          "fc2": 300,
+          "k": 300,
+          "out": 300,
+          "q": 300,
+          "v": 300
+        },
+        "fold_counts_expected": {
+          "fc1": 300,
+          "fc2": 300,
+          "k": 300,
+          "out": 300,
+          "q": 300,
+          "v": 300
+        },
+        "fold_counts_ok": true,
+        "forward_calls": 300,
+        "forward_calls_expected": 300,
+        "forward_calls_ok": true,
+        "lora_none_violations": 0,
+        "pdmd2_calls_this_job": 0,
+        "route": "B"
+      },
+      "main_layer_calls": 300,
+      "all_steps_finite": true,
+      "preview_review": {
+        "ten_distinct_frames_viewed": true,
+        "pink_blocks_observed": false,
+        "instruction_timing_and_transcript_not_certified": true
+      }
+    },
+    {
+      "job_id": "h3-20261104T015213-cdad3643",
+      "gpu": 4,
+      "stage": "done",
+      "sampler_s": 533.9160106799973,
+      "post_s": 26.441851333998784,
+      "frames": 124,
+      "steps": 6,
+      "sha256": "7c64607a48d1f4ab411c75a11b9d59b1faf14edd60e58335f03e4e3cb60b7f57",
+      "post_retry_attempt": null,
+      "video_decode_reused": null,
+      "profile": "larry-ref768",
+      "width": 768,
+      "height": 1344,
+      "reference_count": 4,
+      "nominal_duration_seconds": 5,
+      "actual_video_seconds": 5.166666666666667,
+      "http_artifact": {
+        "job_id": "h3-20261104T015213-cdad3643",
+        "file": "/home/debian/research/h3-service/acceptance/20261104/export/ref768-portrait-museum.mp4",
+        "bytes": 27893532,
+        "sha256": "7c64607a48d1f4ab411c75a11b9d59b1faf14edd60e58335f03e4e3cb60b7f57",
+        "https_download_complete": true
+      },
+      "local_file": "<LOCAL_SOURCE>/acceptance/20261104/export/ref768-portrait-museum.mp4",
+      "full_decode": {
+        "sha256": "7c64607a48d1f4ab411c75a11b9d59b1faf14edd60e58335f03e4e3cb60b7f57",
+        "full_video_audio_decode": true,
+        "frames": 124,
+        "width": 768,
+        "height": 1344,
+        "fps": "24/1",
+        "audio_sample_rate": "32000",
+        "audio_channels": 2,
+        "audio_duration": "5.175000",
+        "preview_frames": [
+          0,
+          14,
+          27,
+          41,
+          55,
+          68,
+          82,
+          96,
+          109,
+          123
+        ]
+      },
+      "lightvae_video_decode_job_s": 21.796975948,
+      "post_timing_scope": "actualpostcallbackwork; excludesqueue/model load",
+      "route_checks": {
+        "all_route_b_gates_ok": true,
+        "combo_stats": {
+          "fa1_available": true,
+          "fa1_fallback_calls": 0,
+          "fa_calls": {
+            "A": 0,
+            "B": 13200
+          },
+          "fa_event_ms_by_route": {
+            "B": 317810.89806
+          },
+          "fold_branch_counts": {
+            "fc1": 300,
+            "fc2": 300,
+            "k": 300,
+            "out": 300,
+            "q": 300,
+            "v": 300
+          },
+          "fold_branch_meta": {
+            "fc1": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                28672
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                28672,
+                64
+              ],
+              "weight": "mlp.fc1"
+            },
+            "fc2": {
+              "K": 14336,
+              "down_shape": [
+                64,
+                14336
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 614,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "mlp.fc2"
+            },
+            "k": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                7168,
+                14336
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "out": {
+              "K": 7168,
+              "down_shape": [
+                64,
+                7168
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 1228,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "attn.out_proj"
+            },
+            "q": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                7168
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "v": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                14336,
+                21504
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            }
+          },
+          "fold_event_ms_by_branch": {
+            "fc1": 2652.107388,
+            "fc2": 894.791035,
+            "k": 450.090624,
+            "out": 448.303456,
+            "q": 1617.138978,
+            "v": 472.003775
+          },
+          "fold_total_event_ms": 6534.435256,
+          "route": "B"
+        },
+        "fa1_available": true,
+        "fa1_fallback_calls": 0,
+        "fa_calls": {
+          "A": 0,
+          "B": 13200
+        },
+        "fa_calls_b_expected": 13200,
+        "fold_branch_counts": {
+          "fc1": 300,
+          "fc2": 300,
+          "k": 300,
+          "out": 300,
+          "q": 300,
+          "v": 300
+        },
+        "fold_counts_expected": {
+          "fc1": 300,
+          "fc2": 300,
+          "k": 300,
+          "out": 300,
+          "q": 300,
+          "v": 300
+        },
+        "fold_counts_ok": true,
+        "forward_calls": 300,
+        "forward_calls_expected": 300,
+        "forward_calls_ok": true,
+        "lora_none_violations": 0,
+        "pdmd2_calls_this_job": 0,
+        "route": "B"
+      },
+      "main_layer_calls": 300,
+      "all_steps_finite": true,
+      "preview_review": {
+        "ten_distinct_frames_viewed": true,
+        "pink_blocks_observed": false,
+        "instruction_timing_and_transcript_not_certified": true
+      }
+    },
+    {
+      "job_id": "h3-20261104T015213-f995b491",
+      "gpu": 5,
+      "stage": "done",
+      "sampler_s": 294.9310234430013,
+      "post_s": 8.795881091005867,
+      "frames": 243,
+      "steps": 4,
+      "sha256": "359d58a296dc23a18e573cc7786a1a0dd9875cc0f2048bccf411d1adec5ba1ae",
+      "post_retry_attempt": 1,
+      "video_decode_reused": true,
+      "profile": "larry-ref544",
+      "width": 960,
+      "height": 544,
+      "reference_count": 1,
+      "nominal_duration_seconds": 10,
+      "actual_video_seconds": 10.125,
+      "http_artifact": {
+        "job_id": "h3-20261104T015213-f995b491",
+        "file": "/home/debian/research/h3-service/acceptance/20261104/export/ref544-landscape-cat10s.mp4",
+        "bytes": 62238429,
+        "sha256": "359d58a296dc23a18e573cc7786a1a0dd9875cc0f2048bccf411d1adec5ba1ae",
+        "https_download_complete": true
+      },
+      "local_file": "<LOCAL_SOURCE>/acceptance/20261104/export/ref544-landscape-cat10s.mp4",
+      "full_decode": {
+        "sha256": "359d58a296dc23a18e573cc7786a1a0dd9875cc0f2048bccf411d1adec5ba1ae",
+        "full_video_audio_decode": true,
+        "frames": 243,
+        "width": 960,
+        "height": 544,
+        "fps": "24/1",
+        "audio_sample_rate": "32000",
+        "audio_channels": 2,
+        "audio_duration": "10.125000",
+        "preview_frames": [
+          0,
+          27,
+          54,
+          81,
+          108,
+          134,
+          161,
+          188,
+          215,
+          242
+        ]
+      },
+      "lightvae_video_decode_job_s": 22.666894077000002,
+      "post_timing_scope": "audio+muxresumeonly; originalvideo decode kept",
+      "route_checks": {
+        "all_route_b_gates_ok": true,
+        "combo_stats": {
+          "fa1_available": true,
+          "fa1_fallback_calls": 0,
+          "fa_calls": {
+            "A": 0,
+            "B": 7600
+          },
+          "fa_event_ms_by_route": {
+            "B": 163769.302172
+          },
+          "fold_branch_counts": {
+            "fc1": 200,
+            "fc2": 200,
+            "k": 200,
+            "out": 200,
+            "q": 200,
+            "v": 200
+          },
+          "fold_branch_meta": {
+            "fc1": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                28672
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                28672,
+                64
+              ],
+              "weight": "mlp.fc1"
+            },
+            "fc2": {
+              "K": 14336,
+              "down_shape": [
+                64,
+                14336
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 614,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "mlp.fc2"
+            },
+            "k": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                7168,
+                14336
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "out": {
+              "K": 7168,
+              "down_shape": [
+                64,
+                7168
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 1228,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "attn.out_proj"
+            },
+            "q": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                7168
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "v": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                14336,
+                21504
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            }
+          },
+          "fold_event_ms_by_branch": {
+            "fc1": 2039.614754,
+            "fc2": 597.404577,
+            "k": 297.619488,
+            "out": 304.984576,
+            "q": 1113.772353,
+            "v": 317.016576
+          },
+          "fold_total_event_ms": 4670.412323,
+          "route": "B"
+        },
+        "fa1_available": true,
+        "fa1_fallback_calls": 0,
+        "fa_calls": {
+          "A": 0,
+          "B": 7600
+        },
+        "fa_calls_b_expected": 7600,
+        "fold_branch_counts": {
+          "fc1": 200,
+          "fc2": 200,
+          "k": 200,
+          "out": 200,
+          "q": 200,
+          "v": 200
+        },
+        "fold_counts_expected": {
+          "fc1": 200,
+          "fc2": 200,
+          "k": 200,
+          "out": 200,
+          "q": 200,
+          "v": 200
+        },
+        "fold_counts_ok": true,
+        "forward_calls": 200,
+        "forward_calls_expected": 200,
+        "forward_calls_ok": true,
+        "lora_none_violations": 0,
+        "pdmd2_calls_this_job": 0,
+        "route": "B"
+      },
+      "main_layer_calls": 200,
+      "all_steps_finite": true,
+      "preview_review": {
+        "ten_distinct_frames_viewed": true,
+        "pink_blocks_observed": false,
+        "instruction_timing_and_transcript_not_certified": true
+      }
+    },
+    {
+      "job_id": "h3-20261104T014026-4a1f8e0e",
+      "gpu": 1,
+      "stage": "done",
+      "sampler_s": 217.99709743999847,
+      "post_s": 15.342786770997918,
+      "frames": 124,
+      "steps": 8,
+      "sha256": "5df71bdc789c881bd9b699dc15e0a762967b372032f96255384ce140d9a1a4dd",
+      "post_retry_attempt": null,
+      "video_decode_reused": null,
+      "profile": "larry-t2v544",
+      "width": 960,
+      "height": 544,
+      "reference_count": 0,
+      "nominal_duration_seconds": 5,
+      "actual_video_seconds": 5.166666666666667,
+      "http_artifact": {
+        "job_id": "h3-20261104T014026-4a1f8e0e",
+        "file": "/home/debian/research/h3-service/acceptance/20261104/export/t2v544-landscape-astronaut.mp4",
+        "bytes": 20314561,
+        "sha256": "5df71bdc789c881bd9b699dc15e0a762967b372032f96255384ce140d9a1a4dd",
+        "https_download_complete": true
+      },
+      "local_file": "<LOCAL_SOURCE>/acceptance/20261104/export/t2v544-landscape-astronaut.mp4",
+      "full_decode": {
+        "sha256": "5df71bdc789c881bd9b699dc15e0a762967b372032f96255384ce140d9a1a4dd",
+        "full_video_audio_decode": true,
+        "frames": 124,
+        "width": 960,
+        "height": 544,
+        "fps": "24/1",
+        "audio_sample_rate": "32000",
+        "audio_channels": 2,
+        "audio_duration": "5.175000",
+        "preview_frames": [
+          0,
+          14,
+          27,
+          41,
+          55,
+          68,
+          82,
+          96,
+          109,
+          123
+        ]
+      },
+      "lightvae_video_decode_job_s": 11.41692609,
+      "post_timing_scope": "actualpostcallbackwork; excludesqueue/model load",
+      "route_checks": {
+        "all_route_b_gates_ok": true,
+        "combo_stats": {
+          "fa1_available": true,
+          "fa1_fallback_calls": 0,
+          "fa_calls": {
+            "A": 0,
+            "B": 8000
+          },
+          "fa_event_ms_by_route": {
+            "B": 82774.516366
+          },
+          "fold_branch_counts": {
+            "fc1": 400,
+            "fc2": 400,
+            "k": 400,
+            "out": 400,
+            "q": 400,
+            "v": 400
+          },
+          "fold_branch_meta": {
+            "fc1": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                28672
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                28672,
+                64
+              ],
+              "weight": "mlp.fc1"
+            },
+            "fc2": {
+              "K": 14336,
+              "down_shape": [
+                64,
+                14336
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 614,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "mlp.fc2"
+            },
+            "k": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                7168,
+                14336
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "out": {
+              "K": 7168,
+              "down_shape": [
+                64,
+                7168
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                5376
+              ],
+              "tile_rows": 1228,
+              "up_shape": [
+                5376,
+                64
+              ],
+              "weight": "attn.out_proj"
+            },
+            "q": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                0,
+                7168
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            },
+            "v": {
+              "K": 5376,
+              "down_shape": [
+                64,
+                5376
+              ],
+              "effective_scale": 1.0,
+              "rank": 64,
+              "rows": [
+                14336,
+                21504
+              ],
+              "tile_rows": 1638,
+              "up_shape": [
+                7168,
+                64
+              ],
+              "weight": "attn.qkv_proj"
+            }
+          },
+          "fold_event_ms_by_branch": {
+            "fc1": 2911.059614,
+            "fc2": 1200.619427,
+            "k": 602.118528,
+            "out": 615.978369,
+            "q": 1333.034913,
+            "v": 641.464992
+          },
+          "fold_total_event_ms": 7304.275843,
+          "route": "B"
+        },
+        "fa1_available": true,
+        "fa1_fallback_calls": 0,
+        "fa_calls": {
+          "A": 0,
+          "B": 8000
+        },
+        "fa_calls_b_expected": 8000,
+        "fold_branch_counts": {
+          "fc1": 400,
+          "fc2": 400,
+          "k": 400,
+          "out": 400,
+          "q": 400,
+          "v": 400
+        },
+        "fold_counts_expected": {
+          "fc1": 400,
+          "fc2": 400,
+          "k": 400,
+          "out": 400,
+          "q": 400,
+          "v": 400
+        },
+        "fold_counts_ok": true,
+        "forward_calls": 400,
+        "forward_calls_expected": 400,
+        "forward_calls_ok": true,
+        "lora_none_violations": 0,
+        "pdmd2_calls_this_job": 0,
+        "route": "B"
+      },
+      "main_layer_calls": 400,
+      "all_steps_finite": true,
+      "preview_review": {
+        "ten_distinct_frames_viewed": true,
+        "pink_blocks_observed": false,
+        "instruction_timing_and_transcript_not_certified": true
+      }
+    },
+    {
+      "job_id": "h3-20261104T015152-ebf5a4ed",
+      "gpu": 0,
+      "stage": "done",
+      "sampler_s": 209.4710333260009,
+      "post_s": 16.54486904699297,
+      "frames": 124,
+      "steps": 6,
+      "sha256": "6db22067ae208c542b0e84272f408b96469df64d044e9c31abee36e721a2e153",
+      "post_retry_attempt": null,
+      "video_decode_reused": null,
+      "profile": "larry-ref544",
+      "width": 544,
+      "height": 960,
+      "reference_count": 1,
+      "nominal_duration_seconds": 5,
+      "actual_video_seconds": 5.166666666666667,
+      "http_artifact": {
+        "job_id": "h3-20261104T015152-ebf5a4ed",
+        "file": "/home/debian/research/h3-service/acceptance/20261104/export/ref544-portrait-cat-window.mp4",
+        "bytes": 28033737,
+        "sha256": "6db22067ae208c542b0e84272f408b96469df64d044e9c31abee36e721a2e153",
+        "https_download_complete": true
+      },
+      "local_file": "<LOCAL_SOURCE>/acceptance/20261104/export/ref544-portrait-cat-window.mp4",
+      "full_decode": {
+        "sha256": "6db22067ae208c542b0e84272f408b96469df64d044e9c31abee36e721a2e153",
+        "full_video_audio_decode": true,
+        "frames": 124,
+        "width": 544,
+        "height": 960,
+        "fps": "24/1",
+        "audio_sample_rate": "32000",
+        "audio_channels": 2,
+        "audio_duration": "5.175000",
+        "preview_frames": [
+          0,
+          14,
+          27,
+          41,
+          55,
+          68,
+          82,
+          96,
+          109,
+          123
+        ]
+      },
+      "lightvae_video_decode_job_s": 11.556285184,
+      "post_timing_scope": "actualpostcallbackwork; excludesqueue/model load",
+      "route_checks": null,
+      "main_layer_calls": 300,
+      "all_steps_finite": true,
+      "preview_review": {
+        "ten_distinct_frames_viewed": true,
+        "pink_blocks_observed": false,
+        "instruction_timing_and_transcript_not_certified": true
+      }
+    }
+  ],
+  "safety": {
+    "t2v768-portrait-chef": {
+      "telemetry_samples": 188,
+      "maximum_temperature_c": 58.0,
+      "minimum_free_mib": 1235.0,
+      "corrected_ecc_values": [
+        "0"
+      ],
+      "uncorrected_ecc_values": [
+        "0"
+      ],
+      "power_limit_w": [
+        300.0
+      ]
+    },
+    "ref768-portrait-museum": {
+      "telemetry_samples": 236,
+      "maximum_temperature_c": 59.0,
+      "minimum_free_mib": 832.0,
+      "corrected_ecc_values": [
+        "0"
+      ],
+      "uncorrected_ecc_values": [
+        "0"
+      ],
+      "power_limit_w": [
+        300.0
+      ]
+    },
+    "ref544-landscape-cat10s": {
+      "telemetry_samples": 129,
+      "maximum_temperature_c": 61.0,
+      "minimum_free_mib": 1284.0,
+      "corrected_ecc_values": [
+        "0"
+      ],
+      "uncorrected_ecc_values": [
+        "0"
+      ],
+      "power_limit_w": [
+        300.0
+      ]
+    },
+    "t2v544-landscape-astronaut": {
+      "telemetry_samples": 96,
+      "maximum_temperature_c": 56.0,
+      "minimum_free_mib": 2597.0,
+      "corrected_ecc_values": [
+        "0"
+      ],
+      "uncorrected_ecc_values": [
+        "0"
+      ],
+      "power_limit_w": [
+        300.0
+      ]
+    },
+    "ref544-portrait-cat-window": {
+      "telemetry_samples": 90,
+      "maximum_temperature_c": 56.0,
+      "minimum_free_mib": 2563.0,
+      "corrected_ecc_values": [
+        "0"
+      ],
+      "uncorrected_ecc_values": [
+        "0"
+      ],
+      "power_limit_w": [
+        300.0
+      ]
+    }
+  },
+  "failed_attempts_preserved": {
+    "api_preparation_failures": 6,
+    "why": [
+      "PNG-vs-F32hashmix",
+      "resultfieldnames"
+    ],
+    "main_sampler_runs_for_final_cases": 5,
+    "post_audio_shape_rejection": 1,
+    "main_resampling_after_post_failure": false,
+    "https_truncated_download": 1,
+    "fixed_by": "nativeFileResponsefullSHAandRangetest; failedpartialpreserved"
+  },
+  "scope_limits": [
+    "54410s realcase isreferencevideo; T2V54410s openedbyuser+CPUcontractwithoutcrossproductrerender",
+    "T2V768portraitreal;landscapeopenedandCPUrequestcontractchecked",
+    "4Bencoderisstillperrequest/cache, DiTs/LoRA/VAEsresident",
+    "noautomaticASRorframe-exactlipsync/brandtextcertification",
+    "stage timesarenotfullrequeste2eperformance"
+  ],
+  "shutdown": {
+    "normal_host_shutdown_command": "sudo /sbin/shutdown -h +1",
+    "accepted": true,
+    "scheduled_poweroff_cst": "2026-11-04T02:57:46+08:00",
+    "all_h3_sockets_closed": true,
+    "own_model_processes_stopped": true,
+    "bmc_confirmation": "pending",
+    "confirmed_at_cst": "2026-11-04T03:11:10.109240+08:00",
+    "bmc_host_state": "Off",
+    "legacy_power_control_pgood": 0,
+    "legacy_power_control_state": 0,
+    "powered_off_target": "active",
+    "bmc_high_level_chassis_state": "On (not synchronized with lower-level signals)",
+    "poweroff_confirmed": true,
+    "chassis_off_request": "issued onlyafterHostOff",
+    "bmc_power_sequence_log": {
+      "pgood_zero_cst": "2026-11-04T02:57:59+08:00",
+      "powered_off_target_reached_cst": "2026-11-04T02:58:01+08:00",
+      "power_sequence_pgood_fault_log_preserved": true
+    },
+    "bmc_configuration_or_firmware_changed": false,
+    "wall_power_cut": false
+  },
+  "completed_at": "2026-11-04T03:11:10.109240+08:00"
+}

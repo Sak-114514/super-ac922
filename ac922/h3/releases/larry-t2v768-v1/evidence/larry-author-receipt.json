@@ -1,0 +1,2251 @@
+{
+  "schema": "larry-v4-600-ema-local-asset-receipt-v1",
+  "verified_at_utc": "2026-11-03T02:58:58.686493+00:00",
+  "scope": "Untouched author files downloaded and inspected. No conversion, server copy, or GPU test.",
+  "lora": {
+    "repository": "larryvrh/MiniMax-H3-Turbo-Lora",
+    "revision": "43a74557ac3f6539db8e0f2a959d03feb7a81480",
+    "source_url": "https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora/resolve/43a74557ac3f6539db8e0f2a959d03feb7a81480/minimax_h3_turbo_v4_step600_ema.safetensors",
+    "publisher_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "header_inspection": {
+      "filename": "minimax_h3_turbo_v4_step600_ema.safetensors",
+      "bytes": 779849816,
+      "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+      "header_bytes": 57424,
+      "payload_bytes": 779792384,
+      "tensor_count": 518,
+      "dtype_counts": {
+        "BF16": 518
+      },
+      "metadata": {
+        "application": "W_eff = W + lora_B @ lora_A",
+        "base_model": "MiniMax-H3"
+      },
+      "tensor_shapes": {
+        "blocks.0.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.0.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.0.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.0.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.0.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.0.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.0.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.0.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.0.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.0.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.1.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.1.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.1.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.1.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.1.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.1.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.1.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.1.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.1.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.1.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.10.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.10.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.10.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.10.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.10.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.10.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.10.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.10.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.10.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.10.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.11.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.11.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.11.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.11.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.11.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.11.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.11.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.11.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.11.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.11.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.12.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.12.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.12.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.12.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.12.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.12.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.12.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.12.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.12.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.12.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.13.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.13.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.13.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.13.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.13.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.13.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.13.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.13.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.13.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.13.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.14.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.14.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.14.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.14.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.14.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.14.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.14.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.14.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.14.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.14.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.15.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.15.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.15.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.15.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.15.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.15.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.15.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.15.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.15.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.15.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.16.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.16.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.16.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.16.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.16.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.16.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.16.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.16.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.16.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.16.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.17.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.17.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.17.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.17.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.17.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.17.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.17.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.17.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.17.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.17.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.18.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.18.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.18.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.18.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.18.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.18.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.18.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.18.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.18.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.18.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.19.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.19.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.19.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.19.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.19.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.19.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.19.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.19.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.19.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.19.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.2.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.2.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.2.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.2.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.2.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.2.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.2.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.2.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.2.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.2.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.20.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.20.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.20.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.20.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.20.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.20.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.20.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.20.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.20.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.20.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.21.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.21.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.21.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.21.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.21.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.21.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.21.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.21.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.21.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.21.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.22.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.22.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.22.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.22.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.22.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.22.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.22.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.22.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.22.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.22.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.23.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.23.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.23.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.23.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.23.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.23.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.23.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.23.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.23.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.23.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.24.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.24.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.24.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.24.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.24.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.24.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.24.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.24.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.24.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.24.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.25.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.25.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.25.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.25.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.25.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.25.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.25.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.25.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.25.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.25.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.26.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.26.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.26.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.26.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.26.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.26.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.26.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.26.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.26.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.26.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.27.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.27.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.27.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.27.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.27.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.27.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.27.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.27.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.27.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.27.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.28.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.28.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.28.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.28.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.28.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.28.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.28.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.28.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.28.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.28.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.29.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.29.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.29.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.29.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.29.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.29.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.29.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.29.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.29.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.29.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.3.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.3.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.3.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.3.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.3.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.3.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.3.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.3.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.3.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.3.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.30.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.30.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.30.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.30.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.30.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.30.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.30.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.30.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.30.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.30.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.31.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.31.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.31.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.31.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.31.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.31.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.31.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.31.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.31.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.31.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.32.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.32.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.32.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.32.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.32.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.32.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.32.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.32.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.32.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.32.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.33.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.33.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.33.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.33.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.33.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.33.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.33.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.33.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.33.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.33.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.34.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.34.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.34.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.34.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.34.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.34.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.34.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.34.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.34.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.34.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.35.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.35.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.35.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.35.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.35.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.35.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.35.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.35.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.35.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.35.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.36.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.36.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.36.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.36.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.36.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.36.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.36.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.36.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.36.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.36.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.37.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.37.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.37.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.37.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.37.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.37.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.37.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.37.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.37.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.37.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.38.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.38.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.38.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.38.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.38.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.38.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.38.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.38.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.38.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.38.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.39.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.39.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.39.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.39.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.39.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.39.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.39.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.39.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.39.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.39.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.4.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.4.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.4.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.4.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.4.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.4.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.4.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.4.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.4.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.4.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.40.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.40.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.40.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.40.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.40.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.40.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.40.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.40.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.40.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.40.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.41.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.41.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.41.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.41.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.41.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.41.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.41.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.41.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.41.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.41.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.42.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.42.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.42.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.42.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.42.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.42.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.42.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.42.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.42.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.42.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.43.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.43.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.43.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.43.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.43.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.43.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.43.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.43.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.43.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.43.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.44.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.44.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.44.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.44.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.44.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.44.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.44.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.44.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.44.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.44.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.45.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.45.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.45.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.45.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.45.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.45.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.45.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.45.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.45.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.45.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.46.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.46.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.46.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.46.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.46.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.46.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.46.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.46.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.46.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.46.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.47.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.47.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.47.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.47.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.47.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.47.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.47.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.47.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.47.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.47.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.48.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.48.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.48.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.48.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.48.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.48.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.48.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.48.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.48.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.48.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.49.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.49.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.49.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.49.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.49.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.49.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.49.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.49.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.49.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.49.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.5.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.5.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.5.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.5.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.5.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.5.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.5.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.5.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.5.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.5.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.6.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.6.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.6.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.6.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.6.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.6.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.6.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.6.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.6.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.6.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.7.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.7.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.7.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.7.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.7.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.7.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.7.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.7.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.7.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.7.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.8.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.8.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.8.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.8.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.8.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.8.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.8.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.8.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.8.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.8.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.9.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "blocks.9.adaln_proj.linear.lora_B.weight": [
+          96768,
+          16
+        ],
+        "blocks.9.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "blocks.9.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "blocks.9.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.9.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "blocks.9.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "blocks.9.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "blocks.9.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "blocks.9.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "final_layer.adaln_proj.linear.lora_A.weight": [
+          16,
+          2688
+        ],
+        "final_layer.adaln_proj.linear.lora_B.weight": [
+          10752,
+          16
+        ],
+        "token_refiner.blocks.0.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "token_refiner.blocks.0.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "token_refiner.blocks.0.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "token_refiner.blocks.0.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "token_refiner.blocks.0.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "token_refiner.blocks.0.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "token_refiner.blocks.0.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "token_refiner.blocks.0.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ],
+        "token_refiner.blocks.1.attn.out_proj.lora_A.weight": [
+          64,
+          7168
+        ],
+        "token_refiner.blocks.1.attn.out_proj.lora_B.weight": [
+          5376,
+          64
+        ],
+        "token_refiner.blocks.1.attn.qkv_proj.lora_A.weight": [
+          64,
+          5376
+        ],
+        "token_refiner.blocks.1.attn.qkv_proj.lora_B.weight": [
+          21504,
+          64
+        ],
+        "token_refiner.blocks.1.mlp.fc1.lora_A.weight": [
+          64,
+          5376
+        ],
+        "token_refiner.blocks.1.mlp.fc1.lora_B.weight": [
+          28672,
+          64
+        ],
+        "token_refiner.blocks.1.mlp.fc2.lora_A.weight": [
+          64,
+          14336
+        ],
+        "token_refiner.blocks.1.mlp.fc2.lora_B.weight": [
+          5376,
+          64
+        ]
+      },
+      "payload_contiguous": true
+    },
+    "author_readme_url": "https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora/blob/43a74557ac3f6539db8e0f2a959d03feb7a81480/README.md",
+    "author_contract": "Pinned author README states all BF16 and alpha=rank, so alpha/rank=1. Safetensors metadata does not itself encode alpha.",
+    "pair_count": 259,
+    "rank_counts": {
+      "16": 51,
+      "64": 208
+    },
+    "module_rank_inventory": [
+      {
+        "scope": "block",
+        "module": "adaln_proj.linear",
+        "rank": 16,
+        "dtype": "BF16",
+        "pairs": 50
+      },
+      {
+        "scope": "block",
+        "module": "attn.out_proj",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 50
+      },
+      {
+        "scope": "block",
+        "module": "attn.qkv_proj",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 50
+      },
+      {
+        "scope": "block",
+        "module": "mlp.fc1",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 50
+      },
+      {
+        "scope": "block",
+        "module": "mlp.fc2",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 50
+      },
+      {
+        "scope": "final_layer",
+        "module": "final_layer.adaln_proj.linear",
+        "rank": 16,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.0.attn.out_proj",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.0.attn.qkv_proj",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.0.mlp.fc1",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.0.mlp.fc2",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.1.attn.out_proj",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.1.attn.qkv_proj",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.1.mlp.fc1",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      },
+      {
+        "scope": "token_refiner",
+        "module": "token_refiner.blocks.1.mlp.fc2",
+        "rank": 64,
+        "dtype": "BF16",
+        "pairs": 1
+      }
+    ]
+  },
+  "pruned_time_curve": {
+    "repository": "Larryvrh/ComfyUI-MiniMax-H3-Turbo",
+    "revision": "4274783a23afcfdbea3b4876cb79effd6c510785",
+    "source_url": "https://raw.githubusercontent.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo/4274783a23afcfdbea3b4876cb79effd6c510785/h3_silu_temb_grid.safetensors",
+    "header_inspection": {
+      "filename": "h3_silu_temb_grid.safetensors",
+      "bytes": 5510600,
+      "sha256": "30eb3c2cc7fb6b470d9717ff840d359313ac27cd64b705e32da1baa10f72d6a8",
+      "header_bytes": 192,
+      "payload_bytes": 5510400,
+      "tensor_count": 1,
+      "dtype_counts": {
+        "BF16": 1
+      },
+      "metadata": {
+        "grid": "linspace(0,1,1025)",
+        "desc": "silu(time_embedder(t)) aligned with adaln_t_table rows"
+      },
+      "tensor_shapes": {
+        "silu_t_emb_grid": [
+          1025,
+          2688
+        ]
+      },
+      "payload_contiguous": true
+    },
+    "purpose": "Pinned author node README says the silu(t_emb) table re-injects LoRA time-conditioning for pruned/curve bases; grid is linspace(0,1,1025)."
+  },
+  "workflow_recommendation": {
+    "checkpoint": "v4 step600 EMA recommended for most cases",
+    "strength": 1.0,
+    "scheduler": "simple",
+    "steps": "6-8 preferred/useful; 4 is minimum; >8 not recommended",
+    "low_vram": "off is sharpest default; on merges updates into weights and may soften quantized/pruned bases"
+  },
+  "local_validation": {
+    "safetensors_headers_parsed": true,
+    "all_tensor_offsets_cover_file_exactly": true,
+    "publisher_lora_sha256_matched": true,
+    "grid_sha256_computed_from_pinned_raw_file": true,
+    "free_disk_bytes": 33088225280,
+    "gpu_or_server_used": false
+  }
+}

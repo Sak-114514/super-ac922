@@ -1,0 +1,21 @@
+{
+  "schema": "h3-audio-command-field-patch-v1",
+  "production_target": "/home/debian/research/h3-fleet-20261102/commands.json",
+  "baseline_snapshot": "../evidence/commands.before.json",
+  "baseline_sha256": "97b294e83811ffe9fcbb6c35ad2ae0a7a1a89816c0fce1d5716acc4c3543f195",
+  "after_example": "commands.after.example.json",
+  "after_example_sha256": "a962ad5e3c831c162bfffdc0e4d2c04bbfc50fdd1562206cf668418c15450d8f",
+  "operations": [
+    {
+      "op": "replace",
+      "path": "/gpu2_services/1/command/0",
+      "old_value": "/home/debian/research/h3-service/native/audio/build/h3-audio-vae-serve-dynamic/h3-audio-vae-serve-dynamic",
+      "value": "/home/debian/research/h3-service/optimizations/audio-vae-valid-taps-v1/bin/h3-audio-vae-serve-dynamic-valid-taps-v1"
+    }
+  ],
+  "changed_json_paths": [
+    "/gpu2_services/1/command/0"
+  ],
+  "production_modified": false,
+  "requires_apply_gate": "manifest_gate.py --enable-check --binary PATH --acceptance-receipt PATH"
+}

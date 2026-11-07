@@ -1,0 +1,5 @@
+{
+  "sha256": "9e642fc8749c74f8da5e2382877ab5c7aa37b9a73b7fd0d6d457bd1b3cb1ae99",
+  "file": "minimax_h3_ref2v_turbo_4step_v0.1_bf16.safetensors",
+  "note": "v0.1_544p generation adapter (phase2 lane sidecar)"
+}

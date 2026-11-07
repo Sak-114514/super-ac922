@@ -1,0 +1,40 @@
+{
+  "larry-ref768": {
+    "enabled": true,
+    "mode": "ref2v",
+    "base": {
+      "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+      "sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+    },
+    "frames": 124,
+    "fps": 24,
+    "cfg": 1.0,
+    "lora_scale": 1.0,
+    "max_references": 4,
+    "resize": "match",
+    "variable_steps": true,
+    "width": 1344,
+    "height": 768,
+    "min_pixels": 825754,
+    "max_pixels": 1032192,
+    "default_steps": 6,
+    "trained_steps": null,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "shift_note": "author actualModelSamplingAV12/3; frozenSimple ladder",
+    "lora": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+      "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3"
+    },
+    "lora_kind": "larry_v4_600",
+    "recommended_steps": [
+      6,
+      8
+    ],
+    "schedule": "author TurboSampler / Simple",
+    "adaln_grid": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-assets/h3_silu_temb_grid.safetensors",
+      "sha256": "30eb3c2cc7fb6b470d9717ff840d359313ac27cd64b705e32da1baa10f72d6a8"
+    }
+  }
+}

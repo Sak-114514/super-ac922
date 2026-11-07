@@ -1,0 +1,17 @@
+{
+  "status": "PRIVATE_FORWARD_EXTENSION_COMPILED_AND_IMPORTED_NO_KERNEL",
+  "module_name": "_h3_flashattn_qresident_fullv2",
+  "binary": "q_only/full_fa/build/ac922-sm70/extension/_h3_flashattn_qresident_fullv2.cpython-311-powerpc64le-linux-gnu.so",
+  "sha256": "cc9a214b9f509a3d6f39a54c4498fcd290d521685b45a9f5116fe489dd45cff3",
+  "torch_version": "2.10.0",
+  "cuda_visible_devices": "",
+  "torch_cuda_initialized_after_import": false,
+  "nvcc": "Build cuda_12.4.r12.4/compiler.34097967_0",
+  "forward_doc": "forward(q: torch.Tensor, k: torch.Tensor, v: torch.Tensor, scale: typing.SupportsFloat, key_tile: typing.SupportsInt = 0, query_tile: typing.SupportsInt = 64) -> torch.Tensor\n",
+  "embedded_sm70_cubins": [
+    "ELF file    1: _h3_flashattn_qresident_fullv2.cpython-311-powerpc64le-linux-gnu.1.sm_70.cubin"
+  ],
+  "resource_usage_file": "q_only/full_fa/build/ac922-sm70/extension/resource-usage.txt",
+  "sass_file": "q_only/full_fa/build/ac922-sm70/extension/full-extension-sass.txt",
+  "note": "The production-compatible forward signature is exported. The module was imported with CUDA_VISIBLE_DEVICES empty; forward was never called."
+}

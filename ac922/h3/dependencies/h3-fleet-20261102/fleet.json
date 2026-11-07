@@ -1,0 +1,136 @@
+{
+  "root": "/home/debian/research/h3-fleet-20261102",
+  "job_timeout_s": 7200,
+  "sampler_cards": [
+    {
+      "gpu": 0,
+      "uuid": "GPU-80452dac-e8c1-99fd-225c-ea846276ae6f",
+      "profile": "ref768",
+      "width": 768,
+      "height": 1344,
+      "chunk_tokens": 512,
+      "enabled": true,
+      "socket": "/dev/shm/h3-fleet-gpu0.sock",
+      "spool": "/dev/shm/h3-fleet-gpu0",
+      "bootstrap_dir": "/home/debian/research/h3-fleet-20261102/jobs/bootstrap-ref768-768x1344-d13bee6a/condition/bundle",
+      "command": [
+        "bash",
+        "/home/debian/research/h3-fleet-20261102/sampling/start_worker.sh",
+        "0",
+        "ref768",
+        "{bootstrap_dir}"
+      ],
+      "log": "/home/debian/research/h3-fleet-20261102/logs/gpu0.log",
+      "id": "gpu0",
+      "launch_pid_file": "/home/debian/research/h3-fleet-20261102/var/gpu0-launch.pid"
+    },
+    {
+      "gpu": 1,
+      "uuid": "GPU-ac5b33c1-276d-c1ae-15a6-46f7894daefb",
+      "profile": "ref768",
+      "width": 1344,
+      "height": 768,
+      "chunk_tokens": 512,
+      "enabled": true,
+      "socket": "/dev/shm/h3-fleet-gpu1.sock",
+      "spool": "/dev/shm/h3-fleet-gpu1",
+      "bootstrap_dir": "/home/debian/research/h3-fleet-20261102/jobs/bootstrap-ref768-1344x768-a1aba102/condition/bundle",
+      "command": [
+        "bash",
+        "/home/debian/research/h3-fleet-20261102/sampling/start_worker.sh",
+        "1",
+        "ref768",
+        "{bootstrap_dir}"
+      ],
+      "log": "/home/debian/research/h3-fleet-20261102/logs/gpu1.log",
+      "id": "gpu1",
+      "launch_pid_file": "/home/debian/research/h3-fleet-20261102/var/gpu1-launch.pid"
+    },
+    {
+      "gpu": 3,
+      "uuid": "GPU-fadb0459-4d30-907b-289a-862b3014f165",
+      "profile": "ref544",
+      "width": 960,
+      "height": 544,
+      "chunk_tokens": 512,
+      "enabled": true,
+      "socket": "/dev/shm/h3-fleet-gpu3.sock",
+      "spool": "/dev/shm/h3-fleet-gpu3",
+      "bootstrap_dir": "/home/debian/research/h3-fleet-20261102/jobs/bootstrap-ref544-960x544-9d37c4a0/condition/bundle",
+      "command": [
+        "bash",
+        "/home/debian/research/h3-fleet-20261102/sampling/start_worker.sh",
+        "3",
+        "ref544",
+        "{bootstrap_dir}"
+      ],
+      "log": "/home/debian/research/h3-fleet-20261102/logs/gpu3.log",
+      "id": "gpu3",
+      "launch_pid_file": "/home/debian/research/h3-fleet-20261102/var/gpu3-launch.pid"
+    },
+    {
+      "gpu": 4,
+      "uuid": "GPU-760ce501-32f6-69b6-215b-1020da68bbfc",
+      "profile": "ref544",
+      "width": 960,
+      "height": 544,
+      "chunk_tokens": 512,
+      "enabled": true,
+      "socket": "/dev/shm/h3-fleet-gpu4.sock",
+      "spool": "/dev/shm/h3-fleet-gpu4",
+      "bootstrap_dir": "/home/debian/research/h3-fleet-20261102/jobs/bootstrap-ref544-960x544-9d37c4a0/condition/bundle",
+      "command": [
+        "bash",
+        "/home/debian/research/h3-fleet-20261102/sampling/start_worker.sh",
+        "4",
+        "ref544",
+        "{bootstrap_dir}"
+      ],
+      "log": "/home/debian/research/h3-fleet-20261102/logs/gpu4.log",
+      "id": "gpu4",
+      "launch_pid_file": "/home/debian/research/h3-fleet-20261102/var/gpu4-launch.pid"
+    },
+    {
+      "gpu": 5,
+      "uuid": "GPU-d3558623-deca-c702-3cc0-01b4aa9c667a",
+      "profile": "fasth3-t2v",
+      "width": 1344,
+      "height": 768,
+      "chunk_tokens": 1024,
+      "enabled": true,
+      "socket": "/dev/shm/resident-gpu5-fasth3.sock",
+      "spool": "/dev/shm/resident-gpu5-fasth3",
+      "bootstrap_dir": "/home/debian/research/h3-fleet-20261102/bootstrap/fasth3-t2v-landscape",
+      "command": [
+        "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+        "/home/debian/research/h3-fleet-20261102/fasth3/candidate/runtime/fasth3_t2v_service.py",
+        "--root",
+        "/home/debian/research/h3-fleet-20261102/fasth3"
+      ],
+      "log": "/home/debian/research/h3-fleet-20261102/logs/gpu5.log",
+      "id": "gpu5",
+      "execution_mode": "guarded-oneshot",
+      "process_marker": "/home/debian/research/h3-fleet-20261102/fasth3/candidate/runtime/fasth3_t2v_service.py",
+      "launch_pid_file": "/home/debian/research/h3-fleet-20261102/var/gpu5-launch.pid"
+    }
+  ],
+  "gpu2": {
+    "gpu": 2,
+    "uuid": "GPU-e6529eb8-aa1f-1d02-5d63-dfb7995bf1eb",
+    "lock": "/dev/shm/h3-fleet-gpu2.lock",
+    "lightvae_sock": "/dev/shm/h3-fleet-lightvae.sock",
+    "audio_sock": "/dev/shm/h3-fleet-audio.sock"
+  },
+  "api": {
+    "port": 8765,
+    "health_url": "http://127.0.0.1:8765/healthz",
+    "drain_url": "http://127.0.0.1:8765/v1/control/drain",
+    "token_file": "/home/debian/research/api-facade-20261101/secrets/api-token"
+  },
+  "python": "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+  "guard_record_builder": "/home/debian/research/m3-orderform-20261102/tools_res/build_guard_record.py",
+  "limits": {
+    "temperature_stop_c": 65,
+    "gpu_min_free_mib": 256
+  }
+}

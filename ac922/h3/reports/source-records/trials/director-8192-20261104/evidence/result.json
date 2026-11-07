@@ -1,0 +1,53 @@
+{
+  "job_id": "h3-20261104T144943-c83f1a4d",
+  "status": "done",
+  "director_source": "mock",
+  "director_calls": 1,
+  "sampling_s": 512.8155709759994,
+  "sequence_tokens": 45422,
+  "fa_event_s": 313.82519208499997,
+  "window_layers": {
+    "8": 300
+  },
+  "fa_calls": 1800,
+  "fa_probe": {
+    "fa8192_ms": 186.387451171875,
+    "kv_tokens": 45422,
+    "q_tokens": 8192,
+    "scope": "one paired window",
+    "status": "bitwise_equal",
+    "two_fa4096_ms": 187.81385803222656
+  },
+  "fa_probe_fraction_saved": 0.007594790263595996,
+  "minimum_free_mib": 685.375,
+  "layer_end_empty_cache_s": 3.5240991699884034,
+  "layer_end_empty_cache_calls": 300,
+  "layer_end_empty_cache_fraction_of_sampler": 0.006872059604744991,
+  "other_empty_cache_timing": {
+    "h3_8step_50layer.py:release_attention_projection_cache:194": {
+      "calls": 300,
+      "wall_seconds": 359.65458823701374
+    },
+    "larry_t2v544_resident_sampler.py:model_call:1024": {
+      "calls": 6,
+      "wall_seconds": 0.020535313997243065
+    },
+    "larry_t2v544_resident_sampler.py:model_call:1091": {
+      "calls": 6,
+      "wall_seconds": 0.027855765001731925
+    },
+    "larry_t2v544_resident_sampler.py:model_call:1100": {
+      "calls": 6,
+      "wall_seconds": 0.024718770997424144
+    },
+    "larry_t2v544_resident_sampler.py:model_call:1151": {
+      "calls": 300,
+      "wall_seconds": 3.5240991699884034
+    }
+  },
+  "guard": "PASS",
+  "artifact_sha256": "cdc885fc48a92f1160e2fa71bdf22c346bd4331ff47e74a614ace6bbdf36ba58",
+  "av_decode_passed": true,
+  "visual_check": "At 4.4 s brand wordmark and Chinese brand name are visible; the wide slogan is clipped by both side edges. Brand delivery quality not passed.",
+  "comparison_scope": "One 8192 vs two 4096 calls on identical first-window Q/K/V. Whole-video comparison with earlier ref768 prompt is not paired."
+}

@@ -1,0 +1,1 @@
+The compiled `norm_exact_ext*.so` and its `BUILD.json` receipt are intentionally not present in this source preparation. The parent agent will stage the exact SM70 binary and record its SHA-256 here before any device use.

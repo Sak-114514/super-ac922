@@ -1,0 +1,17 @@
+{
+  "status": "FULL_SAMPLER_BITWISE_PASS",
+  "sampler_seconds": 465.37435296600006,
+  "previous_full_sampler_seconds": 488.4876553319996,
+  "sampler_reduction_seconds": 23.113302365999516,
+  "sampler_reduction_percent": 4.731604189729344,
+  "fa_seconds": 276.097538902,
+  "previous_fa_seconds": 298.81263604000003,
+  "all_six_euler_states_bitwise": true,
+  "final_latent_sha256": "fa240bf6ba5aa67bafd0785010dcdf058ee6054b55b2c1674b847961bc9cb004",
+  "selected_kernel_calls": 3300,
+  "min_free_gpu_mib": 731.375,
+  "max_gpu_temperature_c": 56.0,
+  "guard_status": "PASS",
+  "postprocessing_executed": false,
+  "baseline_scope": "different-time single runs; includes both Q and PV fixed-group changes"
+}

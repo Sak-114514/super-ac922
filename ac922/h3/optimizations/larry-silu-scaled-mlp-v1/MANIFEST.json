@@ -1,0 +1,59 @@
+{
+  "schema": "h3-silu-scaled-mlp-release-v1",
+  "release": "larry-silu-scaled-mlp-v1",
+  "release_status": "ready",
+  "policy_default_enabled": false,
+  "policy_example": {
+    "silu_scaled_mlp": {
+      "enabled": false
+    }
+  },
+  "qualified_profiles": [
+    "larry-ref768"
+  ],
+  "qualification": {
+    "status": "PASS_COMPONENT_REPORTED",
+    "evidence_source": "lead-reported guarded GPU4 MLP replay; receipt not copied to this local release",
+    "receipt_path": "trials/h3-silu-scaled-20261107/integration-runs/runs/h3-qk-lifetime-20261107T063045/qk-layer.json",
+    "receipt_present_locally": false,
+    "baseline_gpu_ms": 288.078186,
+    "candidate_gpu_ms": 281.303238,
+    "candidate_samples_faster": 4,
+    "mismatched_fp32_elements": 0,
+    "output_sha256_prefix": "12f2880b",
+    "guard_status": "PASS",
+    "scope": "Ref768 route-B folded-LoRA first-block MLP-only replay; not full sampler or video qualification",
+    "full_mlp_output_size_reported": "965 MB"
+  },
+  "production_overlay": {
+    "status": "PASS_ACTUAL_PRODUCTION_BINDING",
+    "policy_enabled": false,
+    "profiles_enabled": [],
+    "receipt": "acceptance/qk-layer.json",
+    "baseline_gpu_ms": 287.1133117675781,
+    "candidate_gpu_ms": 282.3848419189453,
+    "relative_gain": 0.016469002497733642,
+    "output_sha256": "12f2880bacfb58a3790c32e754574629220279ecf2ffeb59b78b3ecc6c5b2fa7",
+    "guard": "acceptance/guard/guard-result.json",
+    "validated_manifest_sha256": "c38d636c8e5e8bd9cd07aff61895e87014584142586d2feca6b43d68c9fd1b9b",
+    "runtime_file_digests_unchanged": true
+  },
+  "files": {
+    "README.md": "05b265b539573bbdb021e6873222dd47cd5575c2af46331a5af2e39f18c6d12d",
+    "h3_mlp_chunk.py": "542f26e81b3be41d6271ce96d4b4bba0cf8fbfc7b7d720574d0345e67d3ebba9",
+    "silu_scale.py": "9b0fcd2a7bc3e5c88ccc91ad52c19668076e62d8b8aa9d1a7945234f3f22caf8",
+    "src/h3_silu_scale_fp16.cu": "8c1cbd7799ff1e5e4a5f890a9c8373490d1cc0915ae6d38f2e9461d859b423f4",
+    "tests/test_silu_scaled_mlp.py": "78532e3e669d0a55768753835737f1f9dbc36f0c5ff6f6c5a63fd3a6519b4473",
+    "_h3_silu_scale_fp16_sm70_candidate.cpython-311-powerpc64le-linux-gnu.so": "f5606d515e8925b0eef30a3ff7d648616315b4b1ab6f9a5d7929b1df9aef3a91"
+  },
+  "runtime_eligible_profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "gpu_measured_profiles": [
+    "larry-ref768"
+  ],
+  "coverage_basis": "shared H5376/FFN14336, FP16/F32, route-B folded ABI; per-call fallback; no repeated videos"
+}

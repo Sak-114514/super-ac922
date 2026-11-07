@@ -1,0 +1,33 @@
+{
+  "schema": "h3-mlp-profile-corrected-summary-v1",
+  "source_result_sha256": "f58d3521019087cafe5dc94cb3c64d66676ef2ae306b20b3b3406e52badf4789",
+  "source_result": "evidence/profile-result.json",
+  "q4_linear_calls_metric": "Derived from the measured run loop: each MLP chunk calls FC1 and FC2 once.",
+  "q4_linear_calls_per_run": {
+    "1024": {
+      "fc1": 6,
+      "fc2": 6
+    },
+    "1536": {
+      "fc1": 4,
+      "fc2": 4
+    }
+  },
+  "end_to_end_median_ms": {
+    "1024": 38.56515312194824,
+    "1536": 37.65286445617676
+  },
+  "relative_delta": -0.02365577709199551,
+  "fc1_fc2_gemm_stage_median_ms": {
+    "1024": 31.660031497478485,
+    "1536": 30.49023973941803
+  },
+  "peak_allocated_bytes_median": {
+    "1024": 1053308416.0,
+    "1536": 1211119104.0
+  },
+  "output_relative_l2": 1.3814827883291897e-06,
+  "output_max_abs": 0.50390625,
+  "gpu_kernel_executed": true,
+  "activation_is_synthetic": true
+}

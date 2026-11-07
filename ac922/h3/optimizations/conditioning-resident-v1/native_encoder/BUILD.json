@@ -1,0 +1,71 @@
+{
+  "built_at_local": "2026-11-07",
+  "build_host": "ac922",
+  "build_command": "cd /home/debian/research/h3-service/optimizations/conditioning-resident-v1/native_encoder && bash ./build.sh",
+  "build_result": "BUILD_OK",
+  "source": {
+    "file": "h3_vision_dual_probe_server_dynamic.cpp",
+    "sha256": "236cd90dec584d9d344ea5e275b4c12a65cf6834ec017ab82d6a5a259265f85a"
+  },
+  "headers": {
+    "include/request_json.hpp": "0206ace36d834784bc58410281dd36ed826b81fabcf0bbfd0c3aac51e2703ec6",
+    "include/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63"
+  },
+  "build_script": {
+    "file": "build.sh",
+    "sha256": "1235f33c6ab30f72d1109e511804df1aec39fac4ed4fd4e7d5ddb4d3673b2895",
+    "compiler": "/usr/bin/c++ (Debian 12.2.0)",
+    "compile_flags": [
+      "-DH3_CLIPPROJ_PROBE_CUDA",
+      "-DGGML_MAX_NAME=160",
+      "-DGGML_USE_CPU",
+      "-DGGML_USE_CUDA",
+      "-O3",
+      "-DNDEBUG",
+      "-std=gnu++17",
+      "-I<encoder-v3>/.",
+      "-I<encoder-v3>/src",
+      "-I<encoder-v3>/include",
+      "-I<encoder-v3>/src/core",
+      "-I<encoder-v3>/thirdparty",
+      "-I<encoder-v3>/ggml/include",
+      "-I<native_encoder>/include"
+    ],
+    "link_inputs": [
+      "<frozen>/thirdparty/CMakeFiles/zip.dir/zip.c.o",
+      "<encoder-v3-build>/libstable-diffusion.a",
+      "<frozen>/thirdparty/libwebp/libwebp.a",
+      "<frozen>/thirdparty/libwebp/libwebpmux.a",
+      "<frozen>/thirdparty/libwebm/libwebm.a",
+      "<frozen>/ggml/src/libggml.a",
+      "<frozen>/ggml/src/libggml-cpu.a",
+      "<frozen>/ggml/src/ggml-cuda/libggml-cuda.a",
+      "<frozen>/ggml/src/libggml-base.a",
+      "CUDA 12.4 runtime/cublas/stubs/NCCL libraries",
+      "PowerPC pthread, rt, math, gomp libraries"
+    ],
+    "link_flags": [
+      "-O3",
+      "-DNDEBUG",
+      "-Wl,-rpath,/usr/local/cuda-12.4/targets/ppc64le-linux/lib:/usr/local/cuda/lib:",
+      "-ldl",
+      "-lm"
+    ]
+  },
+  "artifact": {
+    "remote_path": "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/native_encoder/bin/h3_vision_dual_probe_server_dynamic",
+    "local_path": "bin/h3_vision_dual_probe_server_dynamic",
+    "sha256": "402907fe82f20a51a78ea017aad5cec6f7003de9f550f56f5ee106783cdd11ca",
+    "architecture": "ELF 64-bit PowerPC/OpenPOWER ELF V2",
+    "cuda_enabled": true,
+    "executed": false
+  },
+  "verification": {
+    "ac922_json_parser_test": "PASS",
+    "local_json_parser_test": "PASS",
+    "lsp_diagnostics": "0 reported diagnostics; backend command was TypeScript tsc, C++ verified by the AC922 compile/link",
+    "gpu_run": false
+  },
+  "params_changed": false,
+  "gpu_run": false
+}

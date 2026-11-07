@@ -1,0 +1,514 @@
+{
+  "schema": "h3-source-release-v1",
+  "release_id": "larry-t2v768-v1",
+  "release_status": "production_authorized_api_verified",
+  "verified_capability": "FL2VA+Larry768:portrait124f6stepsrealAPI;landscapeopenwithsamepixelbudgetperuser",
+  "source_files": [
+    {
+      "release_path": "candidate/ddr_monitor.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/ddr_monitor.py",
+      "bytes": 1531,
+      "sha256": "360f275499675498f5e1533b2719ac2a3ef7b18dc964b8b1af9b37d5ceb387f8"
+    },
+    {
+      "release_path": "candidate/fleet_bringup_load_watcher.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/fleet_bringup_load_watcher.py",
+      "bytes": 1317,
+      "sha256": "5812bcf06d4505f5b5470930db77f2fb3c9266bdb85add488eb27d68dc7d5941"
+    },
+    {
+      "release_path": "candidate/fold_fa1_support.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/fold_fa1_support.py",
+      "bytes": 12106,
+      "sha256": "01c1614ea0e0b5486294f3e6705b52ec860c13a4d9f66a56a4194ad40c152113"
+    },
+    {
+      "release_path": "candidate/full4_i2v_launcher_4step124f.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/full4_i2v_launcher_4step124f.py",
+      "bytes": 13610,
+      "sha256": "4119fce351de2f1fdd80c6c74ab0e2891c39341752537fb5531be932fbd33f08"
+    },
+    {
+      "release_path": "candidate/h3_attention_query_cache.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/h3_attention_query_cache.py",
+      "bytes": 13845,
+      "sha256": "03f72986dd96763bc25fd66ae56d08bbde5db0062df8bccd4359b0666832274b"
+    },
+    {
+      "release_path": "candidate/h3_fold_fa1_ab_runtime.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/h3_fold_fa1_ab_runtime.py",
+      "bytes": 32539,
+      "sha256": "5ee633ed5c70092f7cf007f28ee320ec0144db393d424daa1b041e3548f1e0e6"
+    },
+    {
+      "release_path": "candidate/h3_fourstep_resident_sampler_gate.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/h3_fourstep_resident_sampler_gate.py",
+      "bytes": 3202,
+      "sha256": "ce6b65e68987d635d45fe4dc3fabe5cb1ffe5d87cb7eedcd6df74886d3e4a9d1"
+    },
+    {
+      "release_path": "candidate/h3_fourstep_sampler_bridge_gate.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/h3_fourstep_sampler_bridge_gate.py",
+      "bytes": 6376,
+      "sha256": "72b11cd73eab1219585953867e7efa65c5aaddd23f416f2755ab564419db1ea3"
+    },
+    {
+      "release_path": "candidate/h3_fourstep_schedule_gate.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/h3_fourstep_schedule_gate.py",
+      "bytes": 4356,
+      "sha256": "bcd728130c3908ebbce2b947d66cf10b8363dc1db0993c4844c7613dd644d942"
+    },
+    {
+      "release_path": "candidate/h3_i2v_input_sequence.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/h3_i2v_input_sequence.py",
+      "bytes": 2710,
+      "sha256": "c7caf0e3b5c0de11799d148ae410cf124a830a92d24e85b685a629f80820440a"
+    },
+    {
+      "release_path": "candidate/h3_i2v_input_sequence_author.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/h3_i2v_input_sequence_author.py",
+      "bytes": 12155,
+      "sha256": "ec73181f9dbf593afa1d29b5ef1a4772f2be4cb960ed90a9c8b6015535f3e2ca"
+    },
+    {
+      "release_path": "candidate/i2v_contract_prod124f.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/i2v_contract_prod124f.py",
+      "bytes": 15714,
+      "sha256": "68e833773e45ab63d1dcccc0cc830e7f321a538188bd46d3edaaf62fda3819e5"
+    },
+    {
+      "release_path": "candidate/i2v_native1344_probe_4step124f.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/i2v_native1344_probe_4step124f.py",
+      "bytes": 67848,
+      "sha256": "5467817a753bc9748823d33431667f61256ddbc6d3c4d300fa30b58d2aa7e5c8"
+    },
+    {
+      "release_path": "candidate/i2v_native1344_probe_4step124f_resident.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/i2v_native1344_probe_4step124f_resident.py",
+      "bytes": 100538,
+      "sha256": "a7972454701d11b926a1e3b067cb1b4ace460e85d410c8bdfffbc209f6348960"
+    },
+    {
+      "release_path": "candidate/i2v_sampler_launcher_4step124f.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/i2v_sampler_launcher_4step124f.py",
+      "bytes": 23522,
+      "sha256": "d219de5d70560e1b059ee40f826cab69fb7de88114cfa8555d13bfa83b92e268"
+    },
+    {
+      "release_path": "candidate/i2v_sampler_launcher_4step124f_resident.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/i2v_sampler_launcher_4step124f_resident.py",
+      "bytes": 25320,
+      "sha256": "ccfdc2cb7d5bc7f8c15218e364fe6540c2017e68140a468aa29aa29f1cd59152"
+    },
+    {
+      "release_path": "candidate/lora_fold_core.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/lora_fold_core.py",
+      "bytes": 3856,
+      "sha256": "49385f7941e64bbdb587387d7aa289f1740ff82a3d72388b4837e71e82ca6568"
+    },
+    {
+      "release_path": "candidate/qcache_integration.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/qcache_integration.py",
+      "bytes": 6069,
+      "sha256": "cbb4d710ec1696866142614d2aedb052e2fbf38a3f71a376a1d7ab428d462840"
+    },
+    {
+      "release_path": "candidate/qcache_memory.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/qcache_memory.py",
+      "bytes": 6168,
+      "sha256": "a719ac28467c07642fcd239ecc28ed524cb3b615edcb6353939824be4bab6f09"
+    },
+    {
+      "release_path": "candidate/resident_sampler_daemon.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/resident_sampler_daemon.py",
+      "bytes": 55969,
+      "sha256": "245db1bcc9436ab9ebda99e1a1960421e9260df3336b37321bfa66348d11ab9d"
+    },
+    {
+      "release_path": "candidate/tier_env_patch.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/tier_env_patch.py",
+      "bytes": 3681,
+      "sha256": "c2fa54b38da9201482a4a5b2c7efbd0d4038e764e458e6368e1cd0ccad234bd1"
+    },
+    {
+      "release_path": "candidate/tier_geom_patch.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/tier_geom_patch.py",
+      "bytes": 4680,
+      "sha256": "537f2e5bcd0fd57c5b1b542d3478b0b34ec1e3891dc2d864cec7c3249a878c14"
+    },
+    {
+      "release_path": "candidate/tier_verify.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/candidate/tier_verify.py",
+      "bytes": 2911,
+      "sha256": "3723388ef6d39ed09618f5ff5e2b4c94d47dac1c5d3ce0a2ba262d0f350d29c2"
+    },
+    {
+      "release_path": "folding.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/folding.py",
+      "bytes": 18695,
+      "sha256": "b2d6c8a2413902cccb717dd8f45516fc28e6ad30e5afc0eb72fe253b65405d33"
+    },
+    {
+      "release_path": "author_contract.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/author_contract.py",
+      "bytes": 7860,
+      "sha256": "8ee1b3123e291b6a650323e53cd79ce795fd96cfd9a2b6b2c789aa7da900486f"
+    },
+    {
+      "release_path": "runtime_larry.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/runtime_larry.py",
+      "bytes": 10351,
+      "sha256": "fb20a594548f42c8c1574267a1155d103f5b87ebe982704abe75eaea91370bd7"
+    },
+    {
+      "release_path": "start_native.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/start_native.py",
+      "bytes": 4410,
+      "sha256": "a91e24db56fefdf990f27a085b9841e603fb79371b1c1305066567eb355db838"
+    },
+    {
+      "release_path": "finish_native.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/finish_native.py",
+      "bytes": 1905,
+      "sha256": "8bd76175cf16180c7fb5fed3bc02eaabdf1119714b6ab674bda86f7e76130122"
+    },
+    {
+      "release_path": "prepare_inputs.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/prepare_inputs.py",
+      "bytes": 16924,
+      "sha256": "a7af8c51a99b114cb84878c127338d43810f3ed04fadde497e49b35b517e3276"
+    },
+    {
+      "release_path": "run_larry_refiner.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/run_larry_refiner.py",
+      "bytes": 16853,
+      "sha256": "f5ace4419c7489eb40cabdfaea467716551534138f07fa7dce4403cb504db3e3"
+    },
+    {
+      "release_path": "recipes.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/recipes.json",
+      "bytes": 1240,
+      "sha256": "6bb8c603aff21a212125c23a4156c03e5c99bcd19074ac291c69b9feed9a33cf"
+    },
+    {
+      "release_path": "fleet.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/fleet.json",
+      "bytes": 4977,
+      "sha256": "29d052553dac791e6b89295cd0ff85f58548975168cfea693bde3f959bcb622c"
+    },
+    {
+      "release_path": "post/post_existing_native_samples.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/post/post_existing_native_samples.py",
+      "bytes": 21673,
+      "sha256": "47887a70a4e6f43262157bf387dfc29b4bd05046081336ff1ff5b6b02f0ddf9e"
+    },
+    {
+      "release_path": "post/dynamic_handoff.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/post/dynamic_handoff.py",
+      "bytes": 14920,
+      "sha256": "f4e34f69901874e30365c268cf2ad094aba6b910ab3dd6bbc3a87634866fa331"
+    },
+    {
+      "release_path": "evidence/BASELINE_LOCK.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/BASELINE_LOCK.json",
+      "bytes": 3474,
+      "sha256": "5179a0069adaae2ea92ffa7987118711194ce5eb7f86f409780400c427ec4369"
+    },
+    {
+      "release_path": "evidence/NATIVE_REQUEST_LOCK.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/NATIVE_REQUEST_LOCK.json",
+      "bytes": 2510,
+      "sha256": "15b61de010746b7a1e070161c64a6125bc8fd1b9eff453eaf4171938cd832391"
+    },
+    {
+      "release_path": "evidence/AUTHOR_SCHEDULE_FROZEN.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/AUTHOR_SCHEDULE_FROZEN.json",
+      "bytes": 28335,
+      "sha256": "fa12d72abb36e00215de56faaaf2e7c206fc3a10a523a6c33fda227ac215d2a8"
+    },
+    {
+      "release_path": "evidence/PHASES.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/PHASES.json",
+      "bytes": 2209,
+      "sha256": "b11453c330a6a1e60bdb6031ddaf048233a99c7e8e28bb148835389b8c67ee29"
+    },
+    {
+      "release_path": "evidence/larry-author-receipt.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-assets/ASSET_RECEIPT.json",
+      "bytes": 52078,
+      "sha256": "c53ac0163d01428ccc047062d59f11e8fe101c58f5387584d5601e98c0cc691b"
+    },
+    {
+      "release_path": "evidence/RESULT_SUMMARY.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/deliverables/RESULT_SUMMARY.json",
+      "bytes": 1782,
+      "sha256": "b398ff37c3e6c3ea943df556beada2201bc420ba15cb26964825d79918bc979f"
+    },
+    {
+      "release_path": "evidence/FINAL_NATIVE_RESULT.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/deliverables/FINAL_NATIVE_RESULT.json",
+      "bytes": 5762,
+      "sha256": "805316c34315be1db7355edfe08e5d6d5e7feac3af23eb827c8019cb6e3dd093"
+    },
+    {
+      "release_path": "evidence/route-checks.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/deliverables/route-checks.json",
+      "bytes": 4779,
+      "sha256": "0e8aba3b78254b8f6279b4efec260fc04d255f3e6d30d559af9cbbaafd9fb99b"
+    },
+    {
+      "release_path": "evidence/media/contact-vfr.jpg",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/larry-native/deliverables/contact-vfr.jpg",
+      "bytes": 339265,
+      "sha256": "aa70f81ec6b74a1bf6ede89c41002fa109b80489514dc2693b149566490f71ba"
+    },
+    {
+      "release_path": "t2v-runtime/larry_t2v544_input_contract.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_input_contract.py",
+      "bytes": 16236,
+      "sha256": "785f08f94d295f4b679bafbca3ff281577220ac3756778f792c4df41fe4bada9"
+    },
+    {
+      "release_path": "t2v-runtime/larry_t2v544_resident_daemon.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_resident_daemon.py",
+      "bytes": 54616,
+      "sha256": "73b58334e9d1045f6238bbb1d3ae0f19aff80af3502ca97720841d2c47cede52"
+    },
+    {
+      "release_path": "t2v-runtime/larry_t2v544_sampler_launcher.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_sampler_launcher.py",
+      "bytes": 24016,
+      "sha256": "c3f610991b23d659d089b2a53302c3c735a3fd5c5adc8992f511a6795a50baf4"
+    },
+    {
+      "release_path": "t2v-runtime/larry_t2v544_resident_sampler.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/trials/larry-t2v544-20261103/runtime/candidate/larry_t2v544_resident_sampler.py",
+      "bytes": 100017,
+      "sha256": "f3d7b482720f15be5694fd3c4888fb3daa45e68ee92bb8c5940724f8f4ca767b"
+    },
+    {
+      "release_path": "t2v-runtime/t2v_input_sequence.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/trials/larry-t2v544-20261103/runtime/candidate/t2v_input_sequence.py",
+      "bytes": 11202,
+      "sha256": "bde0dffea18ce0a80e7e5d981b1a81ac19465b3045784f90fa9504c5227d030e"
+    },
+    {
+      "release_path": "unified/service/worker_runtime/__init__.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/worker_runtime/__init__.py",
+      "bytes": 60,
+      "sha256": "fc640246132757441511b4aa3645f5b4353ea57beafcdb786dc9819b515f9b64"
+    },
+    {
+      "release_path": "unified/service/worker_runtime/bindings.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/worker_runtime/bindings.py",
+      "bytes": 6395,
+      "sha256": "5f534fde800cc17fea3aaaf92ba4ee3497c7389bef53b47e439d8ca7ccaa14d1"
+    },
+    {
+      "release_path": "unified/service/worker_runtime/contracts.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/worker_runtime/contracts.py",
+      "bytes": 34890,
+      "sha256": "b8a24a029eab7cdf8be85b3577f1c36da2efbc91542caa900249c8e7d9295bec"
+    },
+    {
+      "release_path": "unified/service/worker_runtime/provenance.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/worker_runtime/provenance.py",
+      "bytes": 8405,
+      "sha256": "d2473c1f43086f0885698f220437ea302dde964578a2e4d1f104496b6c81579a"
+    },
+    {
+      "release_path": "unified/service/worker_runtime/ddr.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/worker_runtime/ddr.py",
+      "bytes": 1229,
+      "sha256": "c0b45dd7b6600af10728f227dee63178c64cc0b3438cbbcdd7b789fd5fb7ae2f"
+    },
+    {
+      "release_path": "unified/service/worker_runtime/daemon.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/worker_runtime/daemon.py",
+      "bytes": 52236,
+      "sha256": "1cfe627a930ba6d3af82bcf531725f301b9e105e60227789e2673c365ebbbbd3"
+    },
+    {
+      "release_path": "unified/service/catalog.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/catalog.py",
+      "bytes": 15613,
+      "sha256": "63db71f720d337d3dbef2e0a7b51bc5c26c18f2b4f9a7e0f237b13115c118da5"
+    },
+    {
+      "release_path": "unified/service/gateway_h3.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/gateway_h3.py",
+      "bytes": 3005,
+      "sha256": "fe3c7dafaa39d2ac62ce7d86d84ed2ea246432ba3d7293612d5b7f17aec01cb1"
+    },
+    {
+      "release_path": "unified/service/__init__.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/__init__.py",
+      "bytes": 65,
+      "sha256": "5e1043f6cb13ee7994c3fce66b9d73c795e30c2ef962ec54764a78f3f34b3c82"
+    },
+    {
+      "release_path": "unified/service/prepare_job.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/prepare_job.py",
+      "bytes": 100706,
+      "sha256": "7f1150c06a196d197dbbcf504528a519f9a52754ec2f7a98216e96954c79b971"
+    },
+    {
+      "release_path": "unified/service/api.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/api.py",
+      "bytes": 69470,
+      "sha256": "7fce519a1d605eda3563d75ddf09b605d7520f4a1554f064a69edf25931c5549"
+    },
+    {
+      "release_path": "unified/service/operations.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/operations.py",
+      "bytes": 95909,
+      "sha256": "51d034ed99594274625125a36862db6defcc4564969c6a69fda73f2dcd234bc9"
+    },
+    {
+      "release_path": "unified/service/post_job.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/service/post_job.py",
+      "bytes": 16347,
+      "sha256": "328d4eb0a2c651b85f3f9ec66eeb1264dfc4f9ce74295aa77ef78e028f543d1f"
+    },
+    {
+      "release_path": "unified/config/service.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/service.json",
+      "bytes": 665,
+      "sha256": "4d0fa529fac505d5e6edadadd3731dc5c809d6355dd1e8342013c3ada43beb64"
+    },
+    {
+      "release_path": "unified/config/workers.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/workers.json",
+      "bytes": 5480,
+      "sha256": "a322d1bbfb4e2ff3a04ea1f805a1281103b8aacda498d76034cfd1fef88007c7"
+    },
+    {
+      "release_path": "unified/config/preserved-recipes.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/preserved-recipes.json",
+      "bytes": 3187,
+      "sha256": "fa21973318e7e83a2ef7d82c02a4245dc8eb5b092947bb8f69f78d04f6364b21"
+    },
+    {
+      "release_path": "unified/config/assets.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/assets.json",
+      "bytes": 982,
+      "sha256": "7c41e8877eb597f607b1b3f7df3c95745622caa036bfd48252132e305a2389a7"
+    },
+    {
+      "release_path": "unified/config/profiles/larry-ref544.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/profiles/larry-ref544.json",
+      "bytes": 2201,
+      "sha256": "936d03243f958b5cffcb6ff57eb759ebb1bc859bd78904d834748ec0b718546d"
+    },
+    {
+      "release_path": "unified/config/profiles/larry-ref768.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/profiles/larry-ref768.json",
+      "bytes": 2222,
+      "sha256": "582b865f6772f36d6cacffcf0bc29547b70b923ef92ea6e65b3c7edc3ea3510e"
+    },
+    {
+      "release_path": "unified/config/profiles/larry-t2v768.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/profiles/larry-t2v768.json",
+      "bytes": 1966,
+      "sha256": "c76f023d479d60bebd42bd11e301f8bb0399427fb61737d8470a5c8990f0185f"
+    },
+    {
+      "release_path": "unified/config/profiles/larry-t2v544.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/profiles/larry-t2v544.json",
+      "bytes": 2158,
+      "sha256": "896fa082d446f11b9a563246c920eb66220573919c980c066868e49d0036aea5"
+    },
+    {
+      "release_path": "unified/config/profiles/firstlast768.json",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/config/profiles/firstlast768.json",
+      "bytes": 871,
+      "sha256": "cd67e85d384bdeffb5765b5cf8c71ec398225aa422d8eadea9d7479de3c5a029"
+    },
+    {
+      "release_path": "unified/operations/drain.sh",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/drain.sh",
+      "bytes": 309,
+      "sha256": "cb463bf7498abb6a075ae056da6022b39cf4b96434c231ed2dc50dcb39decee4"
+    },
+    {
+      "release_path": "unified/operations/H3_Drain.command",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/H3_Drain.command",
+      "bytes": 159,
+      "sha256": "e9f948ec1db501a3a911de8c8e8c97a6d674620a19c82de3b275dd2cb91a021d"
+    },
+    {
+      "release_path": "unified/operations/status.sh",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/status.sh",
+      "bytes": 310,
+      "sha256": "e2183ff2144d37fd72c8ad2e50c5859c3ad389b3d389a299f75a6fe5f3fb2ecf"
+    },
+    {
+      "release_path": "unified/operations/H3_Start.command",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/H3_Start.command",
+      "bytes": 702,
+      "sha256": "29b115674b2d389bf947b5b6f0dbf058f6f088725f12644a6c9dd40a425bc261"
+    },
+    {
+      "release_path": "unified/operations/H3_Check.command",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/H3_Check.command",
+      "bytes": 110,
+      "sha256": "cc1fccf3597a0a94dd44c6aa3ed93696ce879cc4213deae795653864cacf3a78"
+    },
+    {
+      "release_path": "unified/operations/H3_Stop.command",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/H3_Stop.command",
+      "bytes": 158,
+      "sha256": "fd936f3e8f9c491a1b7c6d2e90133e46cfafc19602822d6fd4ccb8b8d6dc4726"
+    },
+    {
+      "release_path": "unified/operations/stop.sh",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/stop.sh",
+      "bytes": 308,
+      "sha256": "f2ce3dba91abcb95612719ee47fb58a13adae274eccc69263e0feb34c4ec0d2b"
+    },
+    {
+      "release_path": "unified/operations/start.sh",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/start.sh",
+      "bytes": 309,
+      "sha256": "62359279dc709878905591152b8fb6db233a08f6ceec7c47e39b47546f0a1534"
+    },
+    {
+      "release_path": "unified/operations/H3_Status.command",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/operations/H3_Status.command",
+      "bytes": 161,
+      "sha256": "fef8d054ab47a69ecf2ece51ce55114edfbbfb5153c713a250b02b422fa5bb1f"
+    },
+    {
+      "release_path": "unified/native/audio/h3_audio_vae_probe_serve_dynamic.cpp",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/native/audio/h3_audio_vae_probe_serve_dynamic.cpp",
+      "bytes": 19574,
+      "sha256": "a67a51628f36217706858f73fc050bbd71f3fef013c466845c838d986294d026"
+    },
+    {
+      "release_path": "unified/native/audio/build_audio_vae_serve_dynamic.py",
+      "source_path": "/Users/lyx/Desktop/ssh/research/h3-service/native/audio/build_audio_vae_serve_dynamic.py",
+      "bytes": 3926,
+      "sha256": "cd7a37e1a1be16409fd4b0494ad07f72210f95ed0e3b1847b050407f5b7f0377"
+    }
+  ],
+  "verified_video": "/Users/lyx/Desktop/ssh/research/h3-service/acceptance/20261104/export/t2v768-portrait-chef.mp4",
+  "video_sha256": "2c657b4ceec8f00aef1c68421805459daa1b5a05a335fb590614a67c90da0983",
+  "timing": {
+    "sampler_seconds": 418.78861745400354
+  },
+  "accepted_statement": "文生视频直接开放544p，768p横竖屏，最好可以不卸载模型切换",
+  "runtime_dependencies": "existing pinnedoldrootNN modules+envs+twoQ4GGUF+Larry; sourceonly,nobundledmodelweights",
+  "pending_profiles": [
+    "768T2V realAPIacceptance",
+    "544longduration realAPIacceptance"
+  ],
+  "excluded_unused_control_helpers": [
+    "unified/service/native_handoff.py",
+    "unified/service/finish_reference_jobs.py",
+    "unified/service/prepare_t2v_job.py",
+    "unified/service/prepare_reference_job.py",
+    "unified/service/start_t2v_worker.py",
+    "unified/service/native_workers.py",
+    "unified/service/resident_entry.py"
+  ]
+}

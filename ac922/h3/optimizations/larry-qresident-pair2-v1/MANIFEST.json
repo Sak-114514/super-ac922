@@ -1,0 +1,19 @@
+{
+  "files": {
+    "candidate_binding.py": "0759fa76e2536e6bcb645e041b2ffbf35baab55360ceda712ac9afe17434f6fd",
+    "combined_candidate.py": "a3826562111ee3f0a5d7bd5530f6ce40de6cc6498f645f1fc12804cf528a7ce4",
+    "q4_pair2/build/libq4k_pair2_half2_sm70.so": "9dcfe4bd10d31ebe765471a8d5c718217a9a2f555d201f35f8e0e902e4667a6f",
+    "q4_pair2/wiring/pair2_fold_adapter.py": "f6e37464be3d49fe3984367be612e9ca4028a0cd0b8813ca0cf4d102ba13ea74",
+    "qresident/artifacts/_h3_flashattn_qresident_fullv2.cpython-311-powerpc64le-linux-gnu.so": "cc9a214b9f509a3d6f39a54c4498fcd290d521685b45a9f5116fe489dd45cff3",
+    "qresident/qresident_binding.py": "4047a8664bdb8ce55d39bd23500c85a5e5351a7048b3c2240c5ae7781b8034a0",
+    "qresident/artifacts/_h3_sm70_core_ed64146adbf9bc95.cpython-311-powerpc64le-linux-gnu.so": "2c972c773a5bb4564e7a55125200e6b105d738a31b60bb3466d8d11d53af4873",
+    "qresident/artifacts/_h3_sm70_core_8e2a5117de46ff27.cpython-311-powerpc64le-linux-gnu.so": "7e51eee5124577539e04c0066260d2b292138e4f3ab039086d3014964ea7df46"
+  },
+  "profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "schema": "h3-larry-qresident-pair2-bundle-v1"
+}

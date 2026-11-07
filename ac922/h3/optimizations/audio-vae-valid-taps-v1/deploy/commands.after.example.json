@@ -1,0 +1,106 @@
+{
+  "condition": [
+    "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "/home/debian/research/h3-fleet-20261102/control/run_condition.py",
+    "--root",
+    "/home/debian/research/h3-fleet-20261102",
+    "--job",
+    "{job}",
+    "--result-file",
+    "{result_file}"
+  ],
+  "decode": [
+    "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "/home/debian/research/h3-fleet-20261102/control/run_post.py",
+    "decode",
+    "--root",
+    "/home/debian/research/h3-fleet-20261102",
+    "--job",
+    "{job}",
+    "--result-file",
+    "{result_file}"
+  ],
+  "gpu2_services": [
+    {
+      "command": [
+        "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+        "/home/debian/research/h3-fleet-20261102/post/private_pool.py",
+        "--sock",
+        "/dev/shm/h3-fleet-lightvae.sock",
+        "--log-dir",
+        "/home/debian/research/h3-fleet-20261102/logs"
+      ],
+      "log": "gpu2-lightvae.log",
+      "name": "lightvae",
+      "socket": "/dev/shm/h3-fleet-lightvae.sock"
+    },
+    {
+      "command": [
+        "/home/debian/research/h3-service/optimizations/audio-vae-valid-taps-v1/bin/h3-audio-vae-serve-dynamic-valid-taps-v1",
+        "--audio-vae",
+        "/home/user1/ac922-h3-sdcpp-20261024/models/minimax_h3_audio_vae_fp32.safetensors",
+        "--latent-prefix",
+        "/dev/shm/nonexistent-boot-placeholder",
+        "--output-prefix",
+        "/dev/shm/nonexistent-boot-placeholder",
+        "--threads",
+        "4",
+        "--sock",
+        "/dev/shm/h3-fleet-audio.sock"
+      ],
+      "log": "gpu2-audio.log",
+      "name": "audio",
+      "socket": "/dev/shm/h3-fleet-audio.sock"
+    }
+  ],
+  "h3-post-v2": [
+    "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "/home/debian/research/h3-service/service/post_job.py",
+    "--job",
+    "{job}",
+    "--result-file",
+    "{result_file}",
+    "--root",
+    "/home/debian/research/h3-fleet-20261102"
+  ],
+  "h3-prepare-v2": [
+    "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "/home/debian/research/h3-service/service/prepare_job.py",
+    "--job",
+    "{job}",
+    "--result-file",
+    "{result_file}",
+    "--root",
+    "/home/debian/research/h3-fleet-20261102"
+  ],
+  "larry-reference-prepare-v1": [
+    "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "/home/debian/research/h3-service/service/prepare_reference_job.py",
+    "--job",
+    "{job}",
+    "--result-file",
+    "{result_file}"
+  ],
+  "larry-t2v-prepare-v1": [
+    "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "/home/debian/research/h3-service/service/prepare_t2v_job.py",
+    "--execute",
+    "--root",
+    "/home/debian/research/h3-fleet-20261102",
+    "--job",
+    "{job}",
+    "--result-file",
+    "{result_file}"
+  ],
+  "mux": [
+    "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "/home/debian/research/h3-fleet-20261102/control/run_post.py",
+    "mux",
+    "--root",
+    "/home/debian/research/h3-fleet-20261102",
+    "--job",
+    "{job}",
+    "--result-file",
+    "{result_file}"
+  ]
+}

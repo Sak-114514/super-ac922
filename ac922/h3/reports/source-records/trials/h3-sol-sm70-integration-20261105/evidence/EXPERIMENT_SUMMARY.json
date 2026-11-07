@@ -1,0 +1,60 @@
+{
+  "source": "actual guarded GPU2 events; synthetic inputs",
+  "smoke": {
+    "all_selected_vs_fp64": {
+      "finite": true,
+      "bitwise": false,
+      "max_abs": 0.00045680999755859375,
+      "relative_l2": 0.0002659899473655969
+    },
+    "global_range_stitch_bitwise": true,
+    "with_risk_bitwise": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "cases": [
+    {
+      "tokens": 20502,
+      "same_input_hashes_in_unit_comparison": true,
+      "prepare_bitwise": true,
+      "route_bitwise": true,
+      "prepare_original_ms": 3.9792640209198,
+      "prepare_moments_ms": 2.119152069091797,
+      "prepare_speedup": 1.8777623743751384,
+      "density": 0.16621712300374192,
+      "window_dense_ms": 43.06278419494629,
+      "window_sol_ms": 42.09815979003906,
+      "full_dense_ms": 214.60022735595703,
+      "full_sol_ms": 214.6170883178711,
+      "full_reduction_fraction": -7.856917078696846e-05,
+      "middle_relative_l2": 0.7492789626121521,
+      "last_timed_tail_relative_l2": 0.7499389052391052,
+      "peak_allocated_bytes": 2110184960,
+      "peak_reserved_bytes": 2222981120
+    },
+    {
+      "tokens": 44860,
+      "same_input_hashes_in_unit_comparison": true,
+      "prepare_bitwise": true,
+      "route_bitwise": true,
+      "prepare_original_ms": 14.255616188049316,
+      "prepare_moments_ms": 4.608992099761963,
+      "prepare_speedup": 3.0930007861774302,
+      "density": 0.16219620025193274,
+      "window_dense_ms": 90.8226547241211,
+      "window_sol_ms": 89.45817565917969,
+      "full_dense_ms": 1026.8129272460938,
+      "full_sol_ms": 972.2526550292969,
+      "full_reduction_fraction": 0.05313555251308255,
+      "middle_relative_l2": 0.7497144937515259,
+      "last_timed_tail_relative_l2": 0.7498296499252319,
+      "peak_allocated_bytes": 4234320384,
+      "peak_reserved_bytes": 6088032256
+    }
+  ],
+  "decision": "retain bitwise preprocessing optimization; do not promote current sparse attention configuration"
+}

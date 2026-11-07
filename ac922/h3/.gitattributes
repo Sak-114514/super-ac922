@@ -1,0 +1,7 @@
+# Frozen source/patch receipts are byte-addressed. Do not normalize their EOLs.
+dependencies/** -text
+kernel_source/** -text
+optimizations/** -text
+releases/** -text
+trials/** -text
+provenance/production-release-manifests/** -text

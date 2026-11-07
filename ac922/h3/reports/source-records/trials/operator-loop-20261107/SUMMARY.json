@@ -1,0 +1,48 @@
+{
+  "LightVAE_full_decode": {
+    "baseline_s": 15.051845703125,
+    "candidate_s": 14.8334443359375,
+    "rawRGB": "bitwise",
+    "actual_worker_YUV": "bitwise"
+  },
+  "Silu_MLP_production": {
+    "baseline_ms": 287.1133117675781,
+    "candidate_ms": 282.3848419189453,
+    "FP32_output": "bitwise"
+  },
+  "Norm_production_complete_layer": {
+    "baseline_ms": 1459.4405517578125,
+    "candidate_ms": 1445.547607421875,
+    "FP32_output": "bitwise",
+    "native_kernels": 116,
+    "fused_rows": 89720
+  },
+  "Audio_T207": {
+    "baseline_s": 2.430272229,
+    "candidate_s": 2.318817779,
+    "FP32_wave": "bitwise_to_baseline_and_archive"
+  },
+  "Audio_T405": {
+    "baseline_s": 4.204985919,
+    "candidate_s": 4.041427572,
+    "FP32_wave": "bitwise_to_baseline_and_archive"
+  },
+  "policy_profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "GPU_benchmark_profile": "larry-ref768",
+  "new_full_sampler_run": false,
+  "CPU_tests": {
+    "service": 97,
+    "service_skipped": 1,
+    "Silu": 11,
+    "Norm": 13,
+    "LightVAE": 4,
+    "failures": 0
+  },
+  "latest_full_sampling_reference_s": 459.553851785,
+  "remaining": "Preprocessing new-request model/process loading is source-confirmed, resident encoder has fixed refs and no encode parity; not changed this round."
+}

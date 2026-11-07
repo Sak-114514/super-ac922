@@ -1,0 +1,42 @@
+{
+  "dtype": "float32",
+  "shape": [
+    84,
+    48,
+    37,
+    24,
+    1
+  ],
+  "bytes": 14321664,
+  "sha256": "8d453e041868b122a61b776d050a279cc201285c9e882e5f9c7e25df6f5d21fb",
+  "kind": "h3_native1344_full_layer_video_vae_latent",
+  "denormalized_from_source_vae_once": true,
+  "source_handoff_manifest": "/home/debian/research/post/prepared/768-landscape-m3-resident-m3-20261102-141840-07cf02/handoff/manifest.json",
+  "source_handoff_manifest_sha256": "0291667fe1bb8249070b04c7ca2ae9d0380f189c51652aa947374473b374d850",
+  "source_handoff_status": "CPU_NATIVE1344_FULL_LAYER_VAE_INPUT_BRIDGE_READY_QUALITY_UNVERIFIED",
+  "approximate": false,
+  "quality_verified": false,
+  "full_layer_sampler": true,
+  "native1344_contract": {
+    "full_layer_sampler": true,
+    "approximate": false,
+    "quality_verified": false,
+    "model_calls": 6,
+    "layers_per_step": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "source_resolution": [
+      1344,
+      768
+    ],
+    "source_frames": 124,
+    "fps": 24,
+    "seed_semantics": "independent encoder-v3 PhiloxRNG seed-42 draw for 1344x768",
+    "independent_960x544x243f_philox_seed42": true
+  }
+}

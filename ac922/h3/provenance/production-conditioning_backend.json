@@ -1,0 +1,11 @@
+{
+  "schema": "h3-conditioning-backend-v1",
+  "enabled": true,
+  "release": "conditioning-resident-v1",
+  "manifest_sha256": "c8234da2eeaba1331c93a5a6179602ce0a38fd9b1eaeeca5abfbdcdcc58f68fe",
+  "sockets": {
+    "encoder": "/dev/shm/h3-conditioning-encoder.sock",
+    "python": "/dev/shm/h3-conditioning-python.sock"
+  },
+  "timeout_s": 900
+}

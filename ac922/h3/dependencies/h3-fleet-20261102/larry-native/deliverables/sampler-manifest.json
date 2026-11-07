@@ -1,0 +1,1271 @@
+{
+  "schema": "h3-seed42-native1344x768x124f-6step-resident-sampler-v1",
+  "status": "REAL_6STEP_SAMPLER_6_CALLS_COMPLETE_QUALITY_UNVERIFIED",
+  "scope": "one complete 6-NFE resident H3 DiT+FinalLayer+Euler path; no VAE/video decode",
+  "generation_parameters": {
+    "lane_default_steps": 6,
+    "requested_overrides": {
+      "steps": 6
+    },
+    "steps_source": "request",
+    "condition_fingerprint": "e87dadd4aa6fd8126501ed9ae34b4f33f5f855a30199e2ae3f131b7501d85912",
+    "effective": {
+      "steps": 6,
+      "video_shift": 12.0,
+      "audio_shift": 3.0,
+      "profile": "larry-ref768",
+      "cfg": 1.0,
+      "seed": 42,
+      "width": 1344,
+      "height": 768,
+      "frames": 124,
+      "fps": 24,
+      "reference_count": 4,
+      "chunk_tokens": 1024,
+      "query_tile": 128
+    },
+    "base_model": {
+      "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+      "sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+    },
+    "lora": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+      "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+      "strength": 1.0,
+      "declared_steps_from_filename": null,
+      "steps_differ_from_declaration": null
+    }
+  },
+  "implementation": {
+    "i2v_native1344_probe_4step124f_resident.py": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/i2v_native1344_probe_4step124f_resident.py",
+      "sha256": "a7972454701d11b926a1e3b067cb1b4ace460e85d410c8bdfffbc209f6348960"
+    },
+    "real_h3_8step_50layer_gpu_probe_residentdesc_layertrace.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/diagnostics/h3-8step-50layer-v1/real_h3_8step_50layer_gpu_probe_residentdesc_layertrace.py",
+      "sha256": "50f08b465ed9039b6108657184c21640341a8efb4c94a471bdb0d7c28c940e92"
+    },
+    "h3_8step_50layer.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/diagnostics/h3-8step-50layer-v1/h3_8step_50layer.py",
+      "sha256": "e30f2594a72e40c7d6d49cf5dadeee960f07ab361d5c60f231cb6037ef474e89"
+    },
+    "h3_block0.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/h3_block0.py",
+      "sha256": "e54452e37056eeaef410133a31286fafb40ae85e2fad8548de70fd35459ccfbc"
+    },
+    "h3_input_sequence.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/h3_input_sequence.py",
+      "sha256": "037fc5c2c6fd548f20d0317151c6cce897de0a6c43a33a8b50a23eb0a883de4a"
+    },
+    "h3_sampler.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/h3_sampler.py",
+      "sha256": "5a472e6e52f66262f89a2d5ac180d06c3dfdcf2ad49c23d2e435c74a35013352"
+    },
+    "h3_io_ops.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/h3_io_ops.py",
+      "sha256": "44e309bf710efb81bb0f73e6b7afd3bc639d40bc11c26115f53521cae8388ad2"
+    },
+    "ddr_residency_cpu.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/diagnostics/h3-8step-50layer-v1/ddr_residency_cpu.py",
+      "sha256": "81329054cedf9bc6c73891fbbdf0ac761adc6cc609195c9872fb36a2f484ee89"
+    },
+    "h3_8step_resident_sampler.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/diagnostics/h3-8step-resident-sampler-v1/h3_8step_resident_sampler.py",
+      "sha256": "b72e031b6a68c381ee8478f107421bbc3a74cceaa963c9b1f63cb15fe47fd4d0"
+    },
+    "h3_8step_final_layer_chunked.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/diagnostics/h3-8step-resident-sampler-v1/h3_8step_final_layer_chunked.py",
+      "sha256": "c0e890a13bded227627f0fc1405a3ef82e2e7649dbc689eada9875f52943e669"
+    },
+    "h3_8step_sampler_bridge.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/h3-8step-port-cpu/h3_8step_sampler_bridge.py",
+      "sha256": "e783a4900a5dcde0af2fc489077bebda266c66102d663f0cf259a338a6c22450"
+    },
+    "h3_fourstep_schedule_gate.py": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/h3_fourstep_schedule_gate.py",
+      "sha256": "bcd728130c3908ebbce2b947d66cf10b8363dc1db0993c4844c7613dd644d942"
+    },
+    "h3_fourstep_sampler_bridge_gate.py": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/h3_fourstep_sampler_bridge_gate.py",
+      "sha256": "72b11cd73eab1219585953867e7efa65c5aaddd23f416f2755ab564419db1ea3"
+    },
+    "h3_fourstep_resident_sampler_gate.py": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/h3_fourstep_resident_sampler_gate.py",
+      "sha256": "ce6b65e68987d635d45fe4dc3fabe5cb1ffe5d87cb7eedcd6df74886d3e4a9d1"
+    },
+    "folding.py": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/folding.py",
+      "sha256": "b2d6c8a2413902cccb717dd8f45516fc28e6ad30e5afc0eb72fe253b65405d33"
+    },
+    "runtime_larry.py": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/runtime_larry.py",
+      "sha256": "fb20a594548f42c8c1574267a1155d103f5b87ebe982704abe75eaea91370bd7"
+    },
+    "author_contract.py": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/author_contract.py",
+      "sha256": "8ee1b3123e291b6a650323e53cd79ce795fd96cfd9a2b6b2c789aa7da900486f"
+    },
+    "AUTHOR_SCHEDULE_FROZEN.json": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/AUTHOR_SCHEDULE_FROZEN.json",
+      "sha256": "fa12d72abb36e00215de56faaaf2e7c206fc3a10a523a6c33fda227ac215d2a8"
+    },
+    "effective_adaln.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/diagnostics/sm70-h3-nextbatch-adaln-v1/effective_adaln.py",
+      "sha256": "125e140d6b7da232edf596ffe2a96b6d748087dedcaabba49bb05b2c4fe068d9"
+    },
+    "effective_adaln_integration.py": {
+      "path": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-runtime/diagnostics/sm70-h3-nextbatch-adaln-v1/effective_adaln_integration.py",
+      "sha256": "2c394abffeccf0b051429bed92bf9b8ec8085c200b51d781df3989f406df39d3"
+    }
+  },
+  "schedule": {
+    "name": "Larry v4-600 author SimpleScheduler 6-NFE; pinned ModelSamplingAV shifts 12/3; terminal zero is boundary only",
+    "frozen_author_schedule": true,
+    "schedule_source": "/home/debian/research/h3-fleet-20261102/larry-native/AUTHOR_SCHEDULE_FROZEN.json",
+    "contexts": [
+      {
+        "step": 1,
+        "sigma_video": 1.0,
+        "sigma_audio": 1.0,
+        "video_t": 0.0,
+        "audio_t": 0.0,
+        "audio_preprojection_scale": 1.0,
+        "audio_carrier_scale": 4.0
+      },
+      {
+        "step": 2,
+        "sigma_video": 0.9836838841438293,
+        "sigma_audio": 0.9377808570861816,
+        "video_t": 0.016316115856170654,
+        "audio_t": 0.06221914291381836,
+        "audio_preprojection_scale": 0.9533355832099915,
+        "audio_carrier_scale": 4.0
+      },
+      {
+        "step": 3,
+        "sigma_video": 0.9600575566291809,
+        "sigma_audio": 0.8573262691497803,
+        "video_t": 0.03994244337081909,
+        "audio_t": 0.14267373085021973,
+        "audio_preprojection_scale": 0.8929946422576904,
+        "audio_carrier_scale": 4.0
+      },
+      {
+        "step": 4,
+        "sigma_video": 0.9230769276618958,
+        "sigma_audio": 0.7499999403953552,
+        "video_t": 0.07692307233810425,
+        "audio_t": 0.2500000596046448,
+        "audio_preprojection_scale": 0.8124999403953552,
+        "audio_carrier_scale": 4.0
+      },
+      {
+        "step": 5,
+        "sigma_video": 0.8575096726417542,
+        "sigma_audio": 0.6007195711135864,
+        "video_t": 0.14249032735824585,
+        "audio_t": 0.3992804288864136,
+        "audio_preprojection_scale": 0.7005397081375122,
+        "audio_carrier_scale": 4.0
+      },
+      {
+        "step": 6,
+        "sigma_video": 0.7063800096511841,
+        "sigma_audio": 0.37556222081184387,
+        "video_t": 0.2936199903488159,
+        "audio_t": 0.6244378089904785,
+        "audio_preprojection_scale": 0.5316716432571411,
+        "audio_carrier_scale": 4.0
+      }
+    ],
+    "video_sigma_boundaries": [
+      1.0,
+      0.9836838841438293,
+      0.9600575566291809,
+      0.9230769276618958,
+      0.8575096726417542,
+      0.7063800096511841,
+      0.0
+    ],
+    "model_calls": 6
+  },
+  "source": {
+    "sampler_manifest_sha256": "707f718fcd7a746502dd7fa349a2da6eedfda2377781657a6d5fe576994f9c65",
+    "packed_x_t_sha256": "d44e494d3793775c79e3fc3543ab2773c17a770848cd7c230244fcb669170e3d",
+    "condition_sha256": "7c1e971bd6d5f1663b353e8d4929b2d9f487346f349a7a72bb684cf15f96a958",
+    "text_tags_sha256": "665b3d738cb0d5e663c1ee1bd7f13d22bd00a9b0bac39ae1bd847fa35623e662",
+    "refiner_manifest_sha256": "bfa7e2ebe50993f2d99d5156287fe20279a68ef31edafaca9b350dc22eee55de",
+    "refined_context_sha256": "a699c3e57b6bbc52f7352e39c2b79068de83c7537b2f4c15427f2a7cb90d8716",
+    "seed": 42,
+    "condition_fingerprint": "e87dadd4aa6fd8126501ed9ae34b4f33f5f855a30199e2ae3f131b7501d85912",
+    "resolution": [
+      1344,
+      768
+    ],
+    "frames": 124,
+    "fps": 24,
+    "original_capture_shifts": {
+      "video": null,
+      "audio": null
+    },
+    "refiner_comparison_scope": "TokenRefiner only; no 50-layer GGML hidden oracle",
+    "refiner_provenance": {
+      "profile": "larry-ref768",
+      "geometry": {
+        "width": 1344,
+        "height": 768,
+        "latent_w": 84,
+        "latent_h": 48,
+        "latent_t": 37,
+        "frames": 124,
+        "fps": 24,
+        "seed": 42,
+        "pixels": 1032192
+      },
+      "text_tokens": 4679,
+      "condition_references": 4,
+      "condition_tokens": 3385,
+      "condition_time_step": 0.999,
+      "sampler_manifest_sha256": "707f718fcd7a746502dd7fa349a2da6eedfda2377781657a6d5fe576994f9c65",
+      "packed_input_sha256": "d44e494d3793775c79e3fc3543ab2773c17a770848cd7c230244fcb669170e3d",
+      "condition_sha256": "7c1e971bd6d5f1663b353e8d4929b2d9f487346f349a7a72bb684cf15f96a958",
+      "text_tags_sha256": "665b3d738cb0d5e663c1ee1bd7f13d22bd00a9b0bac39ae1bd847fa35623e662",
+      "prompt_sha256": "c20a12c61d3ffd9ce70ada5648414d053c7629615626fba85792bf5129f769e4",
+      "condition_fingerprint": "e87dadd4aa6fd8126501ed9ae34b4f33f5f855a30199e2ae3f131b7501d85912",
+      "refiner_manifest_sha256": "bfa7e2ebe50993f2d99d5156287fe20279a68ef31edafaca9b350dc22eee55de",
+      "refined_context_sha256": "a699c3e57b6bbc52f7352e39c2b79068de83c7537b2f4c15427f2a7cb90d8716",
+      "reference_latents_sha256": {
+        "ref-latent-00.f32": "466159ee62f4b49fb3d7fd0d8c6f0d678a44b01ad2ec721d0643052f2af61c4e",
+        "ref-latent-01.f32": "4ac6d579617a45b1e1966128f479ec781996a839dfe70685bd8cac724f38973b",
+        "ref-latent-02.f32": "e976eb9ce3e17ca5e1ddf2ec4d1226d1bd4eec03a4dc71dbd0f235bb41963d86",
+        "ref-latent-03.f32": "7e6773a8f3278aa62f32a75f3028d9629c618e036d64f151a689dbcccb69067d"
+      },
+      "reference_sources": [
+        {
+          "source_image": "/home/debian/h3-i2v-entry-20261030/refs/brand-logo-black-bg.png",
+          "source_sha256": "47ecfea1710b610063b9c663e72fa0caaa191bba9157581f3cb2f887e785c26d",
+          "pixel_size": [
+            608,
+            608
+          ],
+          "latent_size": [
+            38,
+            38
+          ]
+        },
+        {
+          "source_image": "/home/debian/h3-i2v-entry-20261030/refs/style-stage.jpg",
+          "source_sha256": "4cc94bf7c8f6725d5eaee2f8f75a5248bc83e6350a98f663a82a5e8449aebfbd",
+          "pixel_size": [
+            1344,
+            768
+          ],
+          "latent_size": [
+            84,
+            48
+          ]
+        },
+        {
+          "source_image": "/home/debian/h3-i2v-entry-20261030/refs/cat-ref.png",
+          "source_sha256": "7a81566fe3278cbf0fe5a97c48a7ef7f8002a8f3302f705ae637d104071ac784",
+          "pixel_size": [
+            1344,
+            768
+          ],
+          "latent_size": [
+            84,
+            48
+          ]
+        },
+        {
+          "source_image": "/home/debian/h3-i2v-entry-20261030/refs/dog-ref.png",
+          "source_sha256": "96b85ccb1d17598b6b316ace3acd94c250099899bc1dda2ff95812e3cf6ed620",
+          "pixel_size": [
+            1344,
+            768
+          ],
+          "latent_size": [
+            84,
+            48
+          ]
+        }
+      ]
+    },
+    "runtime_job_tensors": {
+      "context": {
+        "shape": [
+          1,
+          4679,
+          5376
+        ],
+        "dtype": "torch.float32",
+        "bytes": 100617216
+      },
+      "text_tags": {
+        "shape": [
+          4679
+        ],
+        "dtype": "torch.int32",
+        "bytes": 18716
+      },
+      "initial_sampler_state": {
+        "shape": [
+          1,
+          25,
+          37,
+          48,
+          84
+        ],
+        "dtype": "torch.float32",
+        "bytes": 14918400
+      },
+      "ref_latent_0_cpu": {
+        "shape": [
+          1,
+          24,
+          1,
+          38,
+          38
+        ],
+        "dtype": "torch.float32",
+        "bytes": 138624
+      },
+      "ref_latent_1_cpu": {
+        "shape": [
+          1,
+          24,
+          1,
+          48,
+          84
+        ],
+        "dtype": "torch.float32",
+        "bytes": 387072
+      },
+      "ref_latent_2_cpu": {
+        "shape": [
+          1,
+          24,
+          1,
+          48,
+          84
+        ],
+        "dtype": "torch.float32",
+        "bytes": 387072
+      },
+      "ref_latent_3_cpu": {
+        "shape": [
+          1,
+          24,
+          1,
+          48,
+          84
+        ],
+        "dtype": "torch.float32",
+        "bytes": 387072
+      }
+    },
+    "i2v_reference_count": 4,
+    "i2v_condition_tokens": 3385,
+    "text_tokens": 4679,
+    "native_target_resolution": [
+      1344,
+      768
+    ],
+    "input_noise_is_shape_specific": true,
+    "input_noise_seed": 42,
+    "downstream_crop_top_bottom_8rows_to_1280x720": false
+  },
+  "i2v": {
+    "mode": "encoder-v3 MiniMaxH3ReferenceKind::IMAGE Ref2VA condition tokens",
+    "reference_count": 4,
+    "condition_tokens": 3385,
+    "condition_time_step": 0.999,
+    "condition_latent_layout": "[w,h,t=1,c] GGML-contiguous F32, visual-noised",
+    "visual_noise": "latent*0.999 + PhiloxRNG(seed=42)*0.001 (encoder-v3 add_visual_noise)",
+    "sequence_tokens": 45774,
+    "reference_sources": [
+      {
+        "source_image": "/home/debian/h3-i2v-entry-20261030/refs/brand-logo-black-bg.png",
+        "source_sha256": "47ecfea1710b610063b9c663e72fa0caaa191bba9157581f3cb2f887e785c26d",
+        "pixel_size": [
+          608,
+          608
+        ],
+        "latent_size": [
+          38,
+          38
+        ]
+      },
+      {
+        "source_image": "/home/debian/h3-i2v-entry-20261030/refs/style-stage.jpg",
+        "source_sha256": "4cc94bf7c8f6725d5eaee2f8f75a5248bc83e6350a98f663a82a5e8449aebfbd",
+        "pixel_size": [
+          1344,
+          768
+        ],
+        "latent_size": [
+          84,
+          48
+        ]
+      },
+      {
+        "source_image": "/home/debian/h3-i2v-entry-20261030/refs/cat-ref.png",
+        "source_sha256": "7a81566fe3278cbf0fe5a97c48a7ef7f8002a8f3302f705ae637d104071ac784",
+        "pixel_size": [
+          1344,
+          768
+        ],
+        "latent_size": [
+          84,
+          48
+        ]
+      },
+      {
+        "source_image": "/home/debian/h3-i2v-entry-20261030/refs/dog-ref.png",
+        "source_sha256": "96b85ccb1d17598b6b316ace3acd94c250099899bc1dda2ff95812e3cf6ed620",
+        "pixel_size": [
+          1344,
+          768
+        ],
+        "latent_size": [
+          84,
+          48
+        ]
+      }
+    ],
+    "text_tokens": 4679
+  },
+  "weights": {
+    "q4_base_path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+    "q4_base_bytes": 11420663904,
+    "q4_base_expected_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+    "q4_base_sha_recomputed": false,
+    "q4_map_sha256": "7274d63f97e08c2bd7906d2eef6a7219178413fc8ca6c1a53aec385fc6fdd27a",
+    "adapter_path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+    "adapter_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "adapter_file_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "adapter_loader": "/home/debian/research/h3-fleet-20261102/larry-native/folding.py",
+    "adapter_peft": {
+      "family": "Larry v4-600 EMA",
+      "rank": 64,
+      "alpha": null,
+      "effective_scale": 1.0,
+      "safetensors_application": "W_eff = W + lora_B @ lora_A",
+      "strength": 1.0,
+      "static_modules_per_transformer_block": 4,
+      "dynamic_adaln_pairs": 51
+    },
+    "adapter_scale": 1.0,
+    "main_transformer_layers": 50,
+    "resident_q4_bytes": 10838016000,
+    "resident_main_lora_bytes": 665190400,
+    "resident_dynamic_adaln_factor_bytes": 159559680,
+    "resident_dynamic_adaln_pairs": 51,
+    "resident_larry_silu_grid": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-assets/h3_silu_temb_grid.safetensors",
+      "sha256": "30eb3c2cc7fb6b470d9717ff840d359313ac27cd64b705e32da1baa10f72d6a8",
+      "file_bytes": 5510600,
+      "tensor_bytes": 5510400,
+      "shape": [
+        1025,
+        2688
+      ],
+      "dtype": "torch.bfloat16"
+    },
+    "resident_small_tensor_bytes": 477820156,
+    "owner_key_count": 200,
+    "owner_keys_unique": true,
+    "final_layer_lora_loaded": true,
+    "q4_decoder": {
+      "path": "direct resident Q4_K to FP16 CUDA; separate torch.mm",
+      "library": "/home/debian/research/h3-fleet-20261102/larry-native/candidate/lib/libh3_q4k_direct_f16_sm70.so",
+      "library_sha256": "37c57b650864da185457a063cf3b6d4b096d36d0a6db7f9cc025289db9a5ddac",
+      "decode_calls": 1200,
+      "decoded_rows": 18278400,
+      "decoded_elements": 115605504000,
+      "first_step_first_layer_small_row_checks": [
+        {
+          "name": "attn.qkv_proj",
+          "owner_key": 140733264779584,
+          "row_range": [
+            0,
+            21504
+          ],
+          "rows_compared": 64,
+          "K": 5376,
+          "fp16_bitwise_equal": true
+        },
+        {
+          "name": "attn.out_proj",
+          "owner_key": 140733264779648,
+          "row_range": [
+            0,
+            5376
+          ],
+          "rows_compared": 64,
+          "K": 7168,
+          "fp16_bitwise_equal": true
+        },
+        {
+          "name": "mlp.fc1",
+          "owner_key": 140733264779664,
+          "row_range": [
+            0,
+            28672
+          ],
+          "rows_compared": 64,
+          "K": 5376,
+          "fp16_bitwise_equal": true
+        },
+        {
+          "name": "mlp.fc2",
+          "owner_key": 140733264779696,
+          "row_range": [
+            0,
+            5376
+          ],
+          "rows_compared": 64,
+          "K": 14336,
+          "fp16_bitwise_equal": true
+        }
+      ],
+      "first_step_first_layer_checks_all_bitwise_equal": true,
+      "activations_quantized": false,
+      "dequant_gemm_fused": false
+    }
+  },
+  "effective_adaln": {
+    "preparation": {
+      "layers_seen": 50,
+      "cacheable_layers": 50,
+      "fallback_layers": 0,
+      "positive_zero_eligible_layers": 50,
+      "prepare_merge_attempts": 50,
+      "prepare_merge_calls": 50,
+      "source_pair_bytes_replaced": 174182400,
+      "effective_pair_bytes": 174182400,
+      "prepare_scratch_preflight_bytes_per_layer": 6967296,
+      "persistent_extra_bytes_after_replace": 0,
+      "minimum_free_before_layer_prepare_bytes": 4673896448,
+      "prepare_wall_seconds": 0.076053040997067,
+      "allocator_empty_cache_after_replacement": true,
+      "free_bytes_after_all_layer_preparations": 4675993600,
+      "all_50_layer_references_replaced_or_fallback_preserved": true
+    },
+    "runtime_counts": {
+      "resolve_calls": 300,
+      "cached_pair_uses": 300,
+      "fallback_merge_calls": 0,
+      "curve_linear_calls": 300,
+      "modulation_row_builds": 300,
+      "larry_delta_calls": 300,
+      "larry_delta_rows": 850,
+      "larry_delta_elements": 82252800,
+      "larry_final_delta_calls": 6,
+      "larry_final_delta_elements": 182784
+    },
+    "larry_dynamic_correction_enabled": true,
+    "larry_dynamic_correction_contract": {
+      "strength": 1.0,
+      "application": "(B * strength) @ (A @ author_silu_t_emb_row)",
+      "apply_silu": false,
+      "main_block_pairs": 50,
+      "final_layer_pairs": 1,
+      "factor_arena_bytes": 159559680,
+      "grid": {
+        "path": "/home/debian/research/h3-fleet-20261102/larry-assets/h3_silu_temb_grid.safetensors",
+        "sha256": "30eb3c2cc7fb6b470d9717ff840d359313ac27cd64b705e32da1baa10f72d6a8",
+        "file_bytes": 5510600,
+        "tensor_bytes": 5510400,
+        "shape": [
+          1025,
+          2688
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "applied_before_modulation_reshape": true,
+      "applied_before_final_layer_reshape": true
+    },
+    "merge_curve_adaln_replaced_at_real_step_loop_callsite": true,
+    "curve_projection_per_layer_per_step_retained": true,
+    "positive_zero_only_cache": true,
+    "nonzero_or_negative_zero_uses_original_merge_fallback": true,
+    "cached_source_pair_references_replaced_layers": 50,
+    "fallback_source_pair_references_retained_layers": 0,
+    "persistent_extra_after_source_reference_replacement_bytes": 0,
+    "transient_preparation_preflight_bytes_per_layer": 6967296,
+    "one_layer_gpu_component_evidence_only": true,
+    "full_sampler_ada_cache_gpu_result_not_measured": true
+  },
+  "execution": {
+    "seconds": 576.8150534590022,
+    "step_trace": "/home/debian/research/h3-fleet-20261102/larry-native/requests/larry-ref768-nfe6-seed42-20261103/sampling-fast003/step_trace.jsonl",
+    "step_trace_sha256": "8de503fe2f1e009ea7191a3862e3ac8c41d37402ddc6700c1b0bb2c74322522e",
+    "step_trace_bytes": 15629,
+    "steps": [
+      {
+        "event": "denoiser_call_complete",
+        "step": 1,
+        "sigma_video": 1.0,
+        "sigma_audio": 1.0,
+        "video_t": 0.0,
+        "audio_t": 0.0,
+        "audio_preprojection_scale": 1.0,
+        "seconds": 95.36277350399905,
+        "raw_sampler_state_sha256": "d44e494d3793775c79e3fc3543ab2773c17a770848cd7c230244fcb669170e3d",
+        "bridge_audio_scaled_input_sha256": "d44e494d3793775c79e3fc3543ab2773c17a770848cd7c230244fcb669170e3d",
+        "raw_velocity_sha256": "535cb6e444012ebb7dfd3d545dfdeb61b7b06309833c6b98d7fce0fccbe29420",
+        "tokens": 45774,
+        "layers": 50,
+        "all_layers_finite": true,
+        "curve_rows": [
+          {
+            "time": 0.0,
+            "position": 0.0,
+            "lower": 0,
+            "upper": 1,
+            "fraction": 0.0
+          },
+          {
+            "time": 0.999,
+            "position": 1022.976,
+            "lower": 1022,
+            "upper": 1023,
+            "fraction": 0.9759999999999991
+          }
+        ],
+        "final_layer_chunking": {
+          "output_bytes": 14374656,
+          "peak_chunk_workspace_bytes": 176553984,
+          "chunk_tokens": 1024,
+          "video_rows": 37296,
+          "audio_rows": 414
+        },
+        "layer_seconds_sum": 91.13572871299039,
+        "effective_adaln_counts_this_step": {
+          "resolve_calls": 50,
+          "cached_pair_uses": 50,
+          "fallback_merge_calls": 0,
+          "curve_linear_calls": 50,
+          "modulation_row_builds": 50,
+          "larry_delta_calls": 50,
+          "larry_delta_rows": 100,
+          "larry_delta_elements": 9676800,
+          "larry_final_delta_calls": 1,
+          "larry_final_delta_elements": 21504
+        },
+        "minimum_free_bytes_observed": 987103232,
+        "host_ddr_bound_before_step_mib": 26776.5625
+      },
+      {
+        "event": "denoiser_call_complete",
+        "step": 2,
+        "sigma_video": 0.9836838841438293,
+        "sigma_audio": 0.9377808570861816,
+        "video_t": 0.016316115856170654,
+        "audio_t": 0.06221914291381836,
+        "audio_preprojection_scale": 0.9533355832099915,
+        "seconds": 95.85498614300013,
+        "raw_sampler_state_sha256": "2a1866d94e054b3d011349663289051c33e5430b72669a42c7654b7ab1a33867",
+        "bridge_audio_scaled_input_sha256": "687dc71b5092142c94b47f1ab52c3b1410c649fcdae952bb2769a28f1af0391f",
+        "raw_velocity_sha256": "4e900bf247d77b040ba4c9117ef2139581b4d6aab7d327a8c3cbc4e1b7884ae1",
+        "tokens": 45774,
+        "layers": 50,
+        "all_layers_finite": true,
+        "curve_rows": [
+          {
+            "time": 0.016316115856170654,
+            "position": 16.70770263671875,
+            "lower": 16,
+            "upper": 17,
+            "fraction": 0.70770263671875
+          },
+          {
+            "time": 0.06221914291381836,
+            "position": 63.71240234375,
+            "lower": 63,
+            "upper": 64,
+            "fraction": 0.71240234375
+          },
+          {
+            "time": 0.999,
+            "position": 1022.976,
+            "lower": 1022,
+            "upper": 1023,
+            "fraction": 0.9759999999999991
+          }
+        ],
+        "final_layer_chunking": {
+          "output_bytes": 14374656,
+          "peak_chunk_workspace_bytes": 176553984,
+          "chunk_tokens": 1024,
+          "video_rows": 37296,
+          "audio_rows": 414
+        },
+        "layer_seconds_sum": 91.56850162300543,
+        "effective_adaln_counts_this_step": {
+          "resolve_calls": 50,
+          "cached_pair_uses": 50,
+          "fallback_merge_calls": 0,
+          "curve_linear_calls": 50,
+          "modulation_row_builds": 50,
+          "larry_delta_calls": 50,
+          "larry_delta_rows": 150,
+          "larry_delta_elements": 14515200,
+          "larry_final_delta_calls": 1,
+          "larry_final_delta_elements": 32256
+        },
+        "minimum_free_bytes_observed": 928382976,
+        "host_ddr_bound_before_step_mib": 26632.375
+      },
+      {
+        "event": "denoiser_call_complete",
+        "step": 3,
+        "sigma_video": 0.9600575566291809,
+        "sigma_audio": 0.8573262691497803,
+        "video_t": 0.03994244337081909,
+        "audio_t": 0.14267373085021973,
+        "audio_preprojection_scale": 0.8929946422576904,
+        "seconds": 95.8849332130012,
+        "raw_sampler_state_sha256": "155129750c84dc89799f79cab8612ba181bd0c276c2b0cabb3621861a923bf78",
+        "bridge_audio_scaled_input_sha256": "128f97684f6d917386bfae89c7816e5c0ca8fca1925d2342a177f0027f58aad8",
+        "raw_velocity_sha256": "2212e40108def993a4c94cf851473f83e7b635689f5a03c7e4d9be4a1e19575d",
+        "tokens": 45774,
+        "layers": 50,
+        "all_layers_finite": true,
+        "curve_rows": [
+          {
+            "time": 0.03994244337081909,
+            "position": 40.90106201171875,
+            "lower": 40,
+            "upper": 41,
+            "fraction": 0.90106201171875
+          },
+          {
+            "time": 0.14267373085021973,
+            "position": 146.097900390625,
+            "lower": 146,
+            "upper": 147,
+            "fraction": 0.097900390625
+          },
+          {
+            "time": 0.999,
+            "position": 1022.976,
+            "lower": 1022,
+            "upper": 1023,
+            "fraction": 0.9759999999999991
+          }
+        ],
+        "final_layer_chunking": {
+          "output_bytes": 14374656,
+          "peak_chunk_workspace_bytes": 176553984,
+          "chunk_tokens": 1024,
+          "video_rows": 37296,
+          "audio_rows": 414
+        },
+        "layer_seconds_sum": 91.71730865499194,
+        "effective_adaln_counts_this_step": {
+          "resolve_calls": 50,
+          "cached_pair_uses": 50,
+          "fallback_merge_calls": 0,
+          "curve_linear_calls": 50,
+          "modulation_row_builds": 50,
+          "larry_delta_calls": 50,
+          "larry_delta_rows": 150,
+          "larry_delta_elements": 14515200,
+          "larry_final_delta_calls": 1,
+          "larry_final_delta_elements": 32256
+        },
+        "minimum_free_bytes_observed": 907411456,
+        "host_ddr_bound_before_step_mib": 26611.8125
+      },
+      {
+        "event": "denoiser_call_complete",
+        "step": 4,
+        "sigma_video": 0.9230769276618958,
+        "sigma_audio": 0.7499999403953552,
+        "video_t": 0.07692307233810425,
+        "audio_t": 0.2500000596046448,
+        "audio_preprojection_scale": 0.8124999403953552,
+        "seconds": 96.02339226600088,
+        "raw_sampler_state_sha256": "97fe7da9b0a335f0774eb4cf2ecb53afce1b45262954dc512247c5528463892f",
+        "bridge_audio_scaled_input_sha256": "30b6fb93c84dc50d5a7ac7ccc701604635530cfa28fc6af7d954cedbdbdd32c8",
+        "raw_velocity_sha256": "58b5094a6b30e321a9e980c8a2fb0799b34ebb25a395e679a52d115b89d41112",
+        "tokens": 45774,
+        "layers": 50,
+        "all_layers_finite": true,
+        "curve_rows": [
+          {
+            "time": 0.07692307233810425,
+            "position": 78.76922607421875,
+            "lower": 78,
+            "upper": 79,
+            "fraction": 0.76922607421875
+          },
+          {
+            "time": 0.2500000596046448,
+            "position": 256.00006103515625,
+            "lower": 256,
+            "upper": 257,
+            "fraction": 6.103515625e-05
+          },
+          {
+            "time": 0.999,
+            "position": 1022.976,
+            "lower": 1022,
+            "upper": 1023,
+            "fraction": 0.9759999999999991
+          }
+        ],
+        "final_layer_chunking": {
+          "output_bytes": 14374656,
+          "peak_chunk_workspace_bytes": 176553984,
+          "chunk_tokens": 1024,
+          "video_rows": 37296,
+          "audio_rows": 414
+        },
+        "layer_seconds_sum": 91.86473522198867,
+        "effective_adaln_counts_this_step": {
+          "resolve_calls": 50,
+          "cached_pair_uses": 50,
+          "fallback_merge_calls": 0,
+          "curve_linear_calls": 50,
+          "modulation_row_builds": 50,
+          "larry_delta_calls": 50,
+          "larry_delta_rows": 150,
+          "larry_delta_elements": 14515200,
+          "larry_final_delta_calls": 1,
+          "larry_final_delta_elements": 32256
+        },
+        "minimum_free_bytes_observed": 907411456,
+        "host_ddr_bound_before_step_mib": 26561.8125
+      },
+      {
+        "event": "denoiser_call_complete",
+        "step": 5,
+        "sigma_video": 0.8575096726417542,
+        "sigma_audio": 0.6007195711135864,
+        "video_t": 0.14249032735824585,
+        "audio_t": 0.3992804288864136,
+        "audio_preprojection_scale": 0.7005397081375122,
+        "seconds": 96.19355277199793,
+        "raw_sampler_state_sha256": "d99327ae7d72ef3a96e085871be683c1e4670aa03c934c4a5996a09d6a17160e",
+        "bridge_audio_scaled_input_sha256": "d18f6ceebe9e2f7d7dec48e34c681bd716c75afa483737c832409a5deb32a3e5",
+        "raw_velocity_sha256": "ce074787d6feb738b51a03f60836094aecea5cb23110ec048dea8497c0a4559c",
+        "tokens": 45774,
+        "layers": 50,
+        "all_layers_finite": true,
+        "curve_rows": [
+          {
+            "time": 0.14249032735824585,
+            "position": 145.91009521484375,
+            "lower": 145,
+            "upper": 146,
+            "fraction": 0.91009521484375
+          },
+          {
+            "time": 0.3992804288864136,
+            "position": 408.8631591796875,
+            "lower": 408,
+            "upper": 409,
+            "fraction": 0.8631591796875
+          },
+          {
+            "time": 0.999,
+            "position": 1022.976,
+            "lower": 1022,
+            "upper": 1023,
+            "fraction": 0.9759999999999991
+          }
+        ],
+        "final_layer_chunking": {
+          "output_bytes": 14374656,
+          "peak_chunk_workspace_bytes": 176553984,
+          "chunk_tokens": 1024,
+          "video_rows": 37296,
+          "audio_rows": 414
+        },
+        "layer_seconds_sum": 91.94303168799524,
+        "effective_adaln_counts_this_step": {
+          "resolve_calls": 50,
+          "cached_pair_uses": 50,
+          "fallback_merge_calls": 0,
+          "curve_linear_calls": 50,
+          "modulation_row_builds": 50,
+          "larry_delta_calls": 50,
+          "larry_delta_rows": 150,
+          "larry_delta_elements": 14515200,
+          "larry_final_delta_calls": 1,
+          "larry_final_delta_elements": 32256
+        },
+        "minimum_free_bytes_observed": 886439936,
+        "host_ddr_bound_before_step_mib": 26548.9375
+      },
+      {
+        "event": "denoiser_call_complete",
+        "step": 6,
+        "sigma_video": 0.7063800096511841,
+        "sigma_audio": 0.37556222081184387,
+        "video_t": 0.2936199903488159,
+        "audio_t": 0.6244378089904785,
+        "audio_preprojection_scale": 0.5316716432571411,
+        "seconds": 96.14890191700033,
+        "raw_sampler_state_sha256": "7d1359d2880994aa90c87a5e08cc49b6d0a458f07706265aee87f984b084511e",
+        "bridge_audio_scaled_input_sha256": "c637ef45ec59b6c267d6832e752d63f4dcc7cf912b01fb84b9a65cd36cf83889",
+        "raw_velocity_sha256": "3528b3494500862a703869ca32247156c85b8becbebf3b0b704428081a5a70a3",
+        "tokens": 45774,
+        "layers": 50,
+        "all_layers_finite": true,
+        "curve_rows": [
+          {
+            "time": 0.2936199903488159,
+            "position": 300.6668701171875,
+            "lower": 300,
+            "upper": 301,
+            "fraction": 0.6668701171875
+          },
+          {
+            "time": 0.6244378089904785,
+            "position": 639.42431640625,
+            "lower": 639,
+            "upper": 640,
+            "fraction": 0.42431640625
+          },
+          {
+            "time": 0.999,
+            "position": 1022.976,
+            "lower": 1022,
+            "upper": 1023,
+            "fraction": 0.9759999999999991
+          }
+        ],
+        "final_layer_chunking": {
+          "output_bytes": 14374656,
+          "peak_chunk_workspace_bytes": 176553984,
+          "chunk_tokens": 1024,
+          "video_rows": 37296,
+          "audio_rows": 414
+        },
+        "layer_seconds_sum": 91.77022630700594,
+        "effective_adaln_counts_this_step": {
+          "resolve_calls": 50,
+          "cached_pair_uses": 50,
+          "fallback_merge_calls": 0,
+          "curve_linear_calls": 50,
+          "modulation_row_builds": 50,
+          "larry_delta_calls": 50,
+          "larry_delta_rows": 150,
+          "larry_delta_elements": 14515200,
+          "larry_final_delta_calls": 1,
+          "larry_final_delta_elements": 32256
+        },
+        "minimum_free_bytes_observed": 886439936,
+        "host_ddr_bound_before_step_mib": 26539.0
+      }
+    ],
+    "euler_updates": [
+      {
+        "event": "euler_update_complete",
+        "step": 1,
+        "sigma_video": 1.0,
+        "sigma_video_next": 0.9836838841438293,
+        "state_after_euler_sha256": "2a1866d94e054b3d011349663289051c33e5430b72669a42c7654b7ab1a33867",
+        "finite": true,
+        "host_ddr_bound_after_euler_mib": 26632.375
+      },
+      {
+        "event": "euler_update_complete",
+        "step": 2,
+        "sigma_video": 0.9836838841438293,
+        "sigma_video_next": 0.9600575566291809,
+        "state_after_euler_sha256": "155129750c84dc89799f79cab8612ba181bd0c276c2b0cabb3621861a923bf78",
+        "finite": true,
+        "host_ddr_bound_after_euler_mib": 26611.8125
+      },
+      {
+        "event": "euler_update_complete",
+        "step": 3,
+        "sigma_video": 0.9600575566291809,
+        "sigma_video_next": 0.9230769276618958,
+        "state_after_euler_sha256": "97fe7da9b0a335f0774eb4cf2ecb53afce1b45262954dc512247c5528463892f",
+        "finite": true,
+        "host_ddr_bound_after_euler_mib": 26561.8125
+      },
+      {
+        "event": "euler_update_complete",
+        "step": 4,
+        "sigma_video": 0.9230769276618958,
+        "sigma_video_next": 0.8575096726417542,
+        "state_after_euler_sha256": "d99327ae7d72ef3a96e085871be683c1e4670aa03c934c4a5996a09d6a17160e",
+        "finite": true,
+        "host_ddr_bound_after_euler_mib": 26548.9375
+      },
+      {
+        "event": "euler_update_complete",
+        "step": 5,
+        "sigma_video": 0.8575096726417542,
+        "sigma_video_next": 0.7063800096511841,
+        "state_after_euler_sha256": "7d1359d2880994aa90c87a5e08cc49b6d0a458f07706265aee87f984b084511e",
+        "finite": true,
+        "host_ddr_bound_after_euler_mib": 26539.0
+      },
+      {
+        "event": "euler_update_complete",
+        "step": 6,
+        "sigma_video": 0.7063800096511841,
+        "sigma_video_next": 0.0,
+        "state_after_euler_sha256": "f66624f4b115df27b2293b6c7a0e8afdd898712ea31286a695399684a0553d7e",
+        "finite": true,
+        "host_ddr_bound_after_euler_mib": 26514.0625
+      }
+    ],
+    "chunk_tokens": 1024,
+    "decode_rows": 512,
+    "query_tile": 128,
+    "attention_cache_layout": "bthd",
+    "q4_weights_remain_packed_in_resident_arena": true,
+    "adapter_remains_resident_across_all_steps": true,
+    "fresh_patch_embedding_rope_adaln_each_step": true,
+    "previous_hidden_reused": false,
+    "audio_model_input_built_once_from_raw_state_per_call": true,
+    "bridge_audio_scaled_copy_used_only_for_carrier_conversion": true,
+    "audio_velocity_conversion_count": 1,
+    "terminal_audio_process_latent_out_count": 1,
+    "min_free_gpu_bytes_observed": 886439936
+  },
+  "memory": {
+    "gpu_free_before_bytes": 4420141056,
+    "gpu_free_after_resident_bytes": 4675993600,
+    "gpu_free_after_static_inputs_bytes": 4420141056,
+    "gpu_minimum_free_bytes": 886439936,
+    "gpu_free_after_sampler_bytes": 3298164736,
+    "resident_preflight_mib": 448,
+    "gpu_min_free_mib": 256,
+    "input_assembly_peak_estimate_bytes": 2232830312,
+    "host_ddr_before_mapping": {
+      "nodes": [
+        0,
+        8
+      ],
+      "available_bound_mib": 27165.5,
+      "floor_mib": 8192,
+      "mode": "free_plus_clean_active_inactive_file_cache",
+      "meminfo_kib": [
+        {
+          "MemTotal": 16520640,
+          "MemFree": 1070400,
+          "Inactive(file)": 1797568,
+          "Dirty": 4992,
+          "Writeback": 0,
+          "FilePages": 11777344,
+          "Shmem": 220224
+        },
+        {
+          "MemTotal": 16584000,
+          "MemFree": 12154944,
+          "Inactive(file)": 70976,
+          "Dirty": 64,
+          "Writeback": 0,
+          "FilePages": 3422848,
+          "Shmem": 35072
+        }
+      ],
+      "hbm_nodes_counted": false,
+      "conservative_available_bound_mib": 16815.375
+    },
+    "host_ddr_after_mapping": {
+      "nodes": [
+        0,
+        8
+      ],
+      "available_bound_mib": 27165.5,
+      "floor_mib": 8192,
+      "mode": "free_plus_clean_active_inactive_file_cache",
+      "meminfo_kib": [
+        {
+          "MemTotal": 16520640,
+          "MemFree": 1070400,
+          "Inactive(file)": 1797568,
+          "Dirty": 4992,
+          "Writeback": 0,
+          "FilePages": 11777344,
+          "Shmem": 220224
+        },
+        {
+          "MemTotal": 16584000,
+          "MemFree": 12154944,
+          "Inactive(file)": 70976,
+          "Dirty": 64,
+          "Writeback": 0,
+          "FilePages": 3422848,
+          "Shmem": 35072
+        }
+      ],
+      "hbm_nodes_counted": false,
+      "conservative_available_bound_mib": 16815.375
+    },
+    "host_ddr_after_q4_mmap_close": {
+      "nodes": [
+        0,
+        8
+      ],
+      "available_bound_mib": 26729.875,
+      "floor_mib": 8192,
+      "mode": "free_plus_clean_active_inactive_file_cache",
+      "meminfo_kib": [
+        {
+          "MemTotal": 16520640,
+          "MemFree": 265152,
+          "Inactive(file)": 3267008,
+          "Dirty": 1984,
+          "Writeback": 0,
+          "FilePages": 12157824,
+          "Shmem": 229504
+        },
+        {
+          "MemTotal": 16584000,
+          "MemFree": 12154624,
+          "Inactive(file)": 54400,
+          "Dirty": 64,
+          "Writeback": 0,
+          "FilePages": 3422656,
+          "Shmem": 35072
+        }
+      ],
+      "hbm_nodes_counted": false,
+      "conservative_available_bound_mib": 16028.6875
+    },
+    "host_ddr_pre_job": {
+      "nodes": [
+        0,
+        8
+      ],
+      "available_bound_mib": 26762.5625,
+      "floor_mib": 8192,
+      "mode": "free_plus_clean_active_inactive_file_cache",
+      "meminfo_kib": [
+        {
+          "MemTotal": 16520640,
+          "MemFree": 301120,
+          "Inactive(file)": 3260864,
+          "Dirty": 6016,
+          "Writeback": 0,
+          "FilePages": 12153792,
+          "Shmem": 229632
+        },
+        {
+          "MemTotal": 16584000,
+          "MemFree": 12155008,
+          "Inactive(file)": 53888,
+          "Dirty": 64,
+          "Writeback": 0,
+          "FilePages": 3422656,
+          "Shmem": 35072
+        }
+      ],
+      "hbm_nodes_counted": false,
+      "conservative_available_bound_mib": 16064.1875
+    },
+    "host_ddr_after_sampler": {
+      "nodes": [
+        0,
+        8
+      ],
+      "available_bound_mib": 26505.875,
+      "floor_mib": 8192,
+      "mode": "free_plus_clean_active_inactive_file_cache",
+      "meminfo_kib": [
+        {
+          "MemTotal": 16520640,
+          "MemFree": 171968,
+          "Inactive(file)": 3043200,
+          "Dirty": 19008,
+          "Writeback": 0,
+          "FilePages": 12031936,
+          "Shmem": 229696
+        },
+        {
+          "MemTotal": 16584000,
+          "MemFree": 12155648,
+          "Inactive(file)": 53888,
+          "Dirty": 64,
+          "Writeback": 0,
+          "FilePages": 3422592,
+          "Shmem": 35072
+        }
+      ],
+      "hbm_nodes_counted": false,
+      "conservative_available_bound_mib": 15938.6875
+    },
+    "host_ddr_floor_mib": 8192
+  },
+  "outputs": {
+    "video_latent": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/requests/larry-ref768-nfe6-seed42-20261103/sampling-fast003/video_latent.f32",
+      "shape": [
+        1,
+        24,
+        37,
+        48,
+        84
+      ],
+      "dtype": "float32-le",
+      "bytes": 14321664,
+      "sha256": "d76ff6d6a591e6ddbc9ddbd9d64fafbe0ae9b079bb957d0b2f0cf351cf6c55f3",
+      "finite": true,
+      "max_host_chunk_bytes": 14321664,
+      "rows_per_chunk": 512
+    },
+    "audio_latent": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/requests/larry-ref768-nfe6-seed42-20261103/sampling-fast003/audio_latent.f32",
+      "shape": [
+        1,
+        32,
+        2,
+        207
+      ],
+      "dtype": "float32-le",
+      "bytes": 52992,
+      "sha256": "f0b30ca700c96e485d666df1feaebafd6031d87cda23a499a54ce698d210f072",
+      "finite": true,
+      "max_host_chunk_bytes": 52992,
+      "rows_per_chunk": 512
+    },
+    "packed_final_latent": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/requests/larry-ref768-nfe6-seed42-20261103/sampling-fast003/packed_final_latent.f32",
+      "shape": [
+        1,
+        25,
+        37,
+        48,
+        84
+      ],
+      "dtype": "float32-le",
+      "bytes": 14918400,
+      "sha256": "2ed35abbd88d63a71e925f9e42e1674d873c8c3c2a32db57701e4feeb6f3d9e1",
+      "finite": true,
+      "max_host_chunk_bytes": 14918400,
+      "rows_per_chunk": 512
+    }
+  },
+  "resident_service": {
+    "schema": "h3-native1344-4step124f-resident-service-job-v1",
+    "served_from_resident_arena": true,
+    "hot_input_reupload": true,
+    "load_time_memory_keys_are_cold_load_values": true,
+    "runtime_counters_cumulative_across_jobs": true,
+    "first_step_first_layer_checks_cumulative_across_jobs": true,
+    "job_output_dir": "/home/debian/research/h3-fleet-20261102/larry-native/requests/larry-ref768-nfe6-seed42-20261103/sampling-fast003"
+  },
+  "verification": {
+    "gpu_execution": true,
+    "model_calls_match_request": true,
+    "all_50_layers_per_step": true,
+    "step_states_finite": true,
+    "full_4step_GGML_oracle_available": false,
+    "decoded_video_quality": false,
+    "audio_quality": false,
+    "vae_executed": false,
+    "240_second_target_verified": false
+  }
+}

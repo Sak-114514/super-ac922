@@ -1,0 +1,409 @@
+{
+  "guard": {
+    "pid": 37350,
+    "command": [
+      "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/run_encoder_replay.py",
+      "--guard-dir",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3-guard"
+    ],
+    "gpu_uuid": "GPU-e6529eb8-aa1f-1d02-5d63-dfb7995bf1eb",
+    "timeout_s": 900,
+    "daemon": false,
+    "no_kill_on_job_fault": false,
+    "drain_grace_s": 900,
+    "guard_argv": [
+      "--gpu",
+      "2",
+      "--out",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3-guard",
+      "--timeout",
+      "900",
+      "--orphan-tolerance-mib",
+      "1024",
+      "--ddr-launch-window-s",
+      "0",
+      "--watch-source",
+      "/home/debian/research/h3-service/optimizations/conditioning-resident-v1/native_encoder/h3_vision_dual_probe_server_dynamic.cpp",
+      "--",
+      "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/run_encoder_replay.py",
+      "--guard-dir",
+      "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3-guard"
+    ]
+  },
+  "runs": [
+    {
+      "label": "four-first",
+      "wall_s": 9.47098139100126,
+      "reply": {
+        "elapsed_ms": 9461,
+        "image_count": 4,
+        "ok": true,
+        "op": "encode_result",
+        "prompt_sha": "b0016ebcd6dc294934c324ad8b2f59712223e6627f445088f9f78b87cc6e5ec0",
+        "request_fingerprint": "prompt=b0016ebcd6dc294934c324ad8b2f59712223e6627f445088f9f78b87cc6e5ec0|count=4|image[0]=a07510801f8701c0e0ebe0f6c6bd96a82a359d1588237c893394f9d4f9875aca|sidecar[0]=e2a25b4be957f5b5fc8b6b571b08801847d7027518e9ab7ec51b852e797aff10|image[1]=679f35301dae2bcfa6c6c4ddc13ed12d26d17f30c1b91a5647815b04c2420211|sidecar[1]=479d02d98e3278c41949a03031520a8a8367829f59cbef14b0d331bbf1136368|image[2]=83ef951bdb72bdef0baad65baf9ba9a09bfa65e90f01b2cc5486f2f91d8dda57|sidecar[2]=721d3e3a9254836c9e56e77af6581572d6493178ce894d7511a52766b4a55780|image[3]=9ac8ca36b8cb341cb5264d2f0a76a3236a348e149d88da343914dd30c25876da|sidecar[3]=5aae34e8d27a8a4fa623c3fbce2c6c7c5ff893e1a560cdac113228afa4cd4acb",
+        "text_tag1": 372,
+        "tokens": 3765,
+        "v": 1,
+        "vision_tag0": 3393
+      },
+      "hashes": {
+        "tap.f32": "166b22036a8ec7d4ea5b229a27eca2767da9396896d06540f34b89a306282084",
+        "tags.i32": "8d1c53a0604516190487edd92cf06b35cf6100e24ccf63e2950d25a239b2d5ef",
+        "token-ids.i32": "eaa3356a5d45e2210d7f1bd76cd1a9695b1dbcf19382d1afc6d66cd4806d9550",
+        "qwen-positions.i32": "61eff2968cb7494a52958ae4c12aafab31a1f9d443d79f525155118fed65382f"
+      },
+      "archived_hashes": {
+        "tap.f32": "166b22036a8ec7d4ea5b229a27eca2767da9396896d06540f34b89a306282084",
+        "tags.i32": "8d1c53a0604516190487edd92cf06b35cf6100e24ccf63e2950d25a239b2d5ef",
+        "token-ids.i32": "eaa3356a5d45e2210d7f1bd76cd1a9695b1dbcf19382d1afc6d66cd4806d9550",
+        "qwen-positions.i32": "61eff2968cb7494a52958ae4c12aafab31a1f9d443d79f525155118fed65382f"
+      },
+      "bitexact": true,
+      "mlp_wall_s": 0.7963296550005907,
+      "mlp": {
+        "ok": true,
+        "op": "mlp_result",
+        "out_dir": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-first/clip",
+        "manifest": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-first/clip/manifest.json",
+        "condition": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-first/clip/fa-0-condition.f32",
+        "condition_sha256": "93e3b4fe7cf86dc3f6b87341ac265425243d58b4b86ed7af3194bbbc85d8076f",
+        "tokens": 3765,
+        "v": 1
+      },
+      "condition_bitexact": true
+    },
+    {
+      "label": "zero",
+      "wall_s": 0.05462839000028907,
+      "reply": {
+        "elapsed_ms": 53,
+        "image_count": 0,
+        "ok": true,
+        "op": "encode_result",
+        "prompt_sha": "07e209ec61f4283baecea53f88bcd24664c8c0bb9f8ee42d2081edef34831fda",
+        "request_fingerprint": "prompt=07e209ec61f4283baecea53f88bcd24664c8c0bb9f8ee42d2081edef34831fda|count=0",
+        "text_tag1": 19,
+        "tokens": 19,
+        "v": 1,
+        "vision_tag0": 0
+      },
+      "hashes": {
+        "tap.f32": "10c478fcca19df7cd60e8b48e25a2c0aab36b0ff2958b084c8ea0312842f0bd0",
+        "tags.i32": "391f620aa9094768d1548a34893eb7a3e502ea194715066bf2a83daa628e7599",
+        "token-ids.i32": "68d9c489763e3309a9e82fe9d23c00475230826c66f160cdc6ec442dd2a9917f",
+        "qwen-positions.i32": "50c9f6a57affabb1391a53c40a63bfdae408c7de3e0a3b0ca1cf6596ba32c47e"
+      },
+      "cold_hashes": {
+        "tap.f32": "10c478fcca19df7cd60e8b48e25a2c0aab36b0ff2958b084c8ea0312842f0bd0",
+        "tags.i32": "391f620aa9094768d1548a34893eb7a3e502ea194715066bf2a83daa628e7599",
+        "token-ids.i32": "68d9c489763e3309a9e82fe9d23c00475230826c66f160cdc6ec442dd2a9917f",
+        "qwen-positions.i32": "50c9f6a57affabb1391a53c40a63bfdae408c7de3e0a3b0ca1cf6596ba32c47e"
+      },
+      "bitexact": true
+    },
+    {
+      "label": "four-warm",
+      "wall_s": 9.384550594997563,
+      "reply": {
+        "elapsed_ms": 9374,
+        "image_count": 4,
+        "ok": true,
+        "op": "encode_result",
+        "prompt_sha": "b0016ebcd6dc294934c324ad8b2f59712223e6627f445088f9f78b87cc6e5ec0",
+        "request_fingerprint": "prompt=b0016ebcd6dc294934c324ad8b2f59712223e6627f445088f9f78b87cc6e5ec0|count=4|image[0]=a07510801f8701c0e0ebe0f6c6bd96a82a359d1588237c893394f9d4f9875aca|sidecar[0]=e2a25b4be957f5b5fc8b6b571b08801847d7027518e9ab7ec51b852e797aff10|image[1]=679f35301dae2bcfa6c6c4ddc13ed12d26d17f30c1b91a5647815b04c2420211|sidecar[1]=479d02d98e3278c41949a03031520a8a8367829f59cbef14b0d331bbf1136368|image[2]=83ef951bdb72bdef0baad65baf9ba9a09bfa65e90f01b2cc5486f2f91d8dda57|sidecar[2]=721d3e3a9254836c9e56e77af6581572d6493178ce894d7511a52766b4a55780|image[3]=9ac8ca36b8cb341cb5264d2f0a76a3236a348e149d88da343914dd30c25876da|sidecar[3]=5aae34e8d27a8a4fa623c3fbce2c6c7c5ff893e1a560cdac113228afa4cd4acb",
+        "text_tag1": 372,
+        "tokens": 3765,
+        "v": 1,
+        "vision_tag0": 3393
+      },
+      "hashes": {
+        "tap.f32": "166b22036a8ec7d4ea5b229a27eca2767da9396896d06540f34b89a306282084",
+        "tags.i32": "8d1c53a0604516190487edd92cf06b35cf6100e24ccf63e2950d25a239b2d5ef",
+        "token-ids.i32": "eaa3356a5d45e2210d7f1bd76cd1a9695b1dbcf19382d1afc6d66cd4806d9550",
+        "qwen-positions.i32": "61eff2968cb7494a52958ae4c12aafab31a1f9d443d79f525155118fed65382f"
+      },
+      "archived_hashes": {
+        "tap.f32": "166b22036a8ec7d4ea5b229a27eca2767da9396896d06540f34b89a306282084",
+        "tags.i32": "8d1c53a0604516190487edd92cf06b35cf6100e24ccf63e2950d25a239b2d5ef",
+        "token-ids.i32": "eaa3356a5d45e2210d7f1bd76cd1a9695b1dbcf19382d1afc6d66cd4806d9550",
+        "qwen-positions.i32": "61eff2968cb7494a52958ae4c12aafab31a1f9d443d79f525155118fed65382f"
+      },
+      "bitexact": true,
+      "mlp_wall_s": 0.7074747059996298,
+      "mlp": {
+        "ok": true,
+        "op": "mlp_result",
+        "out_dir": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-warm/clip",
+        "manifest": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-warm/clip/manifest.json",
+        "condition": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-warm/clip/fa-0-condition.f32",
+        "condition_sha256": "93e3b4fe7cf86dc3f6b87341ac265425243d58b4b86ed7af3194bbbc85d8076f",
+        "tokens": 3765,
+        "v": 1
+      },
+      "condition_bitexact": true
+    }
+  ],
+  "cold_zero_wall_s": 2.0172457410008064,
+  "python_boot": {
+    "v": 1,
+    "op": "stats_result",
+    "ok": true,
+    "jobs_done": 0,
+    "jobs_failed": 0,
+    "busy": "",
+    "load_s": {
+      "head_s": 3.77,
+      "total_s": 3.77
+    },
+    "ready": true,
+    "accepting_jobs": true,
+    "stage": "ready",
+    "family_stage": "ready",
+    "mlp_ready": true,
+    "gpu_ready": true,
+    "device_mode": "cuda",
+    "head_sha": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "head_sha256": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "adapter_sha": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "adapter_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "flash_extension_sha256": "a15c71e254a9875e31658aca9f8fbabe3d2035f47fe8a188c45609f436ad1b4d",
+    "loaded_families": [
+      "fl2va",
+      "ref2va"
+    ],
+    "families_loaded": [
+      "fl2va",
+      "ref2va"
+    ],
+    "families": {
+      "fl2va": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "error": null,
+        "profile_id": "larry-t2v544",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+        "gguf": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+        "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+        "load_s": 0.35
+      },
+      "ref2va": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "error": null,
+        "profile_id": "larry-ref768",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+        "gguf": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+        "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+        "load_s": 0.88
+      }
+    },
+    "profiles": {
+      "larry-ref544": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-ref768": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-t2v544": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      },
+      "larry-t2v768": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      }
+    }
+  },
+  "native_boot": {
+    "busy": "",
+    "jobs_done": 0,
+    "jobs_failed": 0,
+    "loaded_params": 713,
+    "model_paths": {
+      "llm": "/home/debian/h3-clipproj-interop-20261028/Qwen3-VL-4B-Instruct-UD-Q4_K_XL.gguf",
+      "vision": "/home/debian/h3-4b-visiontower-20261030/qwen3vl_4b_visiontower_bf16.gguf"
+    },
+    "ok": true,
+    "op": "stats_result",
+    "parameter_tensor_count": 713,
+    "request_image_count": 0,
+    "residency": "resident",
+    "stage": "ready",
+    "tap_layer": 24,
+    "v": 1,
+    "weights_loaded": true
+  },
+  "latest_native_run": {
+    "label": "four-warm",
+    "wall_s": 9.384550594997563,
+    "reply": {
+      "elapsed_ms": 9374,
+      "image_count": 4,
+      "ok": true,
+      "op": "encode_result",
+      "prompt_sha": "b0016ebcd6dc294934c324ad8b2f59712223e6627f445088f9f78b87cc6e5ec0",
+      "request_fingerprint": "prompt=b0016ebcd6dc294934c324ad8b2f59712223e6627f445088f9f78b87cc6e5ec0|count=4|image[0]=a07510801f8701c0e0ebe0f6c6bd96a82a359d1588237c893394f9d4f9875aca|sidecar[0]=e2a25b4be957f5b5fc8b6b571b08801847d7027518e9ab7ec51b852e797aff10|image[1]=679f35301dae2bcfa6c6c4ddc13ed12d26d17f30c1b91a5647815b04c2420211|sidecar[1]=479d02d98e3278c41949a03031520a8a8367829f59cbef14b0d331bbf1136368|image[2]=83ef951bdb72bdef0baad65baf9ba9a09bfa65e90f01b2cc5486f2f91d8dda57|sidecar[2]=721d3e3a9254836c9e56e77af6581572d6493178ce894d7511a52766b4a55780|image[3]=9ac8ca36b8cb341cb5264d2f0a76a3236a348e149d88da343914dd30c25876da|sidecar[3]=5aae34e8d27a8a4fa623c3fbce2c6c7c5ff893e1a560cdac113228afa4cd4acb",
+      "text_tag1": 372,
+      "tokens": 3765,
+      "v": 1,
+      "vision_tag0": 3393
+    },
+    "hashes": {
+      "tap.f32": "166b22036a8ec7d4ea5b229a27eca2767da9396896d06540f34b89a306282084",
+      "tags.i32": "8d1c53a0604516190487edd92cf06b35cf6100e24ccf63e2950d25a239b2d5ef",
+      "token-ids.i32": "eaa3356a5d45e2210d7f1bd76cd1a9695b1dbcf19382d1afc6d66cd4806d9550",
+      "qwen-positions.i32": "61eff2968cb7494a52958ae4c12aafab31a1f9d443d79f525155118fed65382f"
+    },
+    "archived_hashes": {
+      "tap.f32": "166b22036a8ec7d4ea5b229a27eca2767da9396896d06540f34b89a306282084",
+      "tags.i32": "8d1c53a0604516190487edd92cf06b35cf6100e24ccf63e2950d25a239b2d5ef",
+      "token-ids.i32": "eaa3356a5d45e2210d7f1bd76cd1a9695b1dbcf19382d1afc6d66cd4806d9550",
+      "qwen-positions.i32": "61eff2968cb7494a52958ae4c12aafab31a1f9d443d79f525155118fed65382f"
+    },
+    "bitexact": true,
+    "mlp_wall_s": 0.7074747059996298,
+    "mlp": {
+      "ok": true,
+      "op": "mlp_result",
+      "out_dir": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-warm/clip",
+      "manifest": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-warm/clip/manifest.json",
+      "condition": "/home/debian/research/h3-service/trials/production-tightening-20261107/encoder-replay-v3/four-warm/clip/fa-0-condition.f32",
+      "condition_sha256": "93e3b4fe7cf86dc3f6b87341ac265425243d58b4b86ed7af3194bbbc85d8076f",
+      "tokens": 3765,
+      "v": 1
+    },
+    "condition_bitexact": true
+  },
+  "native_stats": {
+    "busy": "",
+    "jobs_done": 3,
+    "jobs_failed": 0,
+    "loaded_params": 713,
+    "model_paths": {
+      "llm": "/home/debian/h3-clipproj-interop-20261028/Qwen3-VL-4B-Instruct-UD-Q4_K_XL.gguf",
+      "vision": "/home/debian/h3-4b-visiontower-20261030/qwen3vl_4b_visiontower_bf16.gguf"
+    },
+    "ok": true,
+    "op": "stats_result",
+    "parameter_tensor_count": 713,
+    "request_image_count": 4,
+    "residency": "resident",
+    "stage": "ready",
+    "tap_layer": 24,
+    "v": 1,
+    "weights_loaded": true
+  },
+  "python_stats": {
+    "v": 1,
+    "op": "stats_result",
+    "ok": true,
+    "jobs_done": 2,
+    "jobs_failed": 0,
+    "busy": "",
+    "load_s": {
+      "head_s": 3.77,
+      "total_s": 3.77
+    },
+    "ready": true,
+    "accepting_jobs": true,
+    "stage": "ready",
+    "family_stage": "ready",
+    "mlp_ready": true,
+    "gpu_ready": true,
+    "device_mode": "cuda",
+    "head_sha": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "head_sha256": "902a9b96ed041aedf7463251c59d917fba94963b944dd3196c00b23ff0f2b6b0",
+    "adapter_sha": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "adapter_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "flash_extension_sha256": "a15c71e254a9875e31658aca9f8fbabe3d2035f47fe8a188c45609f436ad1b4d",
+    "loaded_families": [
+      "fl2va",
+      "ref2va"
+    ],
+    "families_loaded": [
+      "fl2va",
+      "ref2va"
+    ],
+    "families": {
+      "fl2va": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "error": null,
+        "profile_id": "larry-t2v544",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+        "gguf": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+        "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+        "load_s": 0.35
+      },
+      "ref2va": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "error": null,
+        "profile_id": "larry-ref768",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+        "gguf": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+        "q4_map": "/home/debian/h3-clipproj-interop-20261028/lightx2v-q4-prep/gguf-map-v2-qtype-aware.json",
+        "load_s": 0.88
+      }
+    },
+    "profiles": {
+      "larry-ref544": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-ref768": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "Ref2VA",
+        "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+      },
+      "larry-t2v544": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      },
+      "larry-t2v768": {
+        "ready": true,
+        "loaded": true,
+        "status": "ready",
+        "base_family": "FL2VA",
+        "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+      }
+    }
+  },
+  "status": "PASS",
+  "actor_exitcodes": [
+    0,
+    0
+  ]
+}

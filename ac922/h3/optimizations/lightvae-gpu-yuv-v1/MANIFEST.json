@@ -1,0 +1,14 @@
+{
+  "release": "lightvae-gpu-yuv-v1",
+  "files": {
+    "_h3_vae_yuv_pack_sm70_trial.so": "27ae2b905c6110a74a55c713d028e21cd7bc9f08d1f18c35058e92f08c8f2075",
+    "baseline/lightvae_worker.py": "0279aa20330ea69c42e5fa6f3ac7691af546749138fb53e522956dadbb18b395",
+    "baseline/private_pool.py": "11e09e7b0ffa87bad5e951a0cd611f50fea0fd6294c38ecdb56f47750971bce4",
+    "deploy.py": "ac88a34500b3597630932d67a82cef6e401ad97739110e7c4800cc98cc8cb3cc",
+    "lightvae_fastpath.py": "d621fb35339cc143a2f2bf3a43b3348419b52eefca98a18293d044ce3b373255",
+    "lightvae_worker.py": "edc1c1fd624b8ea194596d249f5676ce6573ec69794abbf486abdfc90c62b2f1",
+    "parity_worker.py": "e002fef8fda67108708d3204589660736c6799d38ad3a0f56058d25d718031e0",
+    "private_pool.py": "93aeaa57de5c82cb0ec84f88e6fbda0a49630fe4cf2bf6cf072f10c03c331248",
+    "verify_worker.py": "ef2c5ff7aecf0259cecd7c78025a625a27d59a4bbb5065e6225f0fe3147b144b"
+  }
+}

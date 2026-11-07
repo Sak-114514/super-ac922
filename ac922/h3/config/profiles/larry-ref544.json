@@ -1,0 +1,115 @@
+{
+  "id": "larry-ref544",
+  "name": "544p参考图 · Larry六步",
+  "lifecycle": "production",
+  "enabled": true,
+  "mode": "reference-video",
+  "release": "larry-ref544-v1",
+  "assets": {
+    "base": "h3-ref2va-q4",
+    "lora": "larry-v4-600",
+    "time_grid": "h3-time-grid"
+  },
+  "defaults": {
+    "steps": 6,
+    "cfg": 1.0,
+    "lora_strength": 1.0,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "frames": 124,
+    "fps": 24,
+    "width": 960,
+    "height": 544
+  },
+  "sampling": {
+    "name": "author TurboSampler",
+    "scheduler": "simple",
+    "allowed_steps": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "recommended_steps": [
+      6,
+      8
+    ]
+  },
+  "duration_seconds": {
+    "min": 5,
+    "max": 10
+  },
+  "duration_frames": {
+    "snap": "17k+5",
+    "minimum": 124,
+    "maximum": 243
+  },
+  "geometry": {
+    "alignment": 32,
+    "min_pixels": 417792,
+    "max_pixels": 522240,
+    "presets": {
+      "landscape": [
+        960,
+        544
+      ],
+      "portrait": [
+        544,
+        960
+      ]
+    }
+  },
+  "inputs": {
+    "reference_count": [
+      1,
+      4
+    ],
+    "endpoint_images": 0,
+    "prompt_author": "caller_multimodal_director",
+    "encoder_role": "4B text/vision embedding only"
+  },
+  "fast_path": {
+    "q4_resident": true,
+    "static_lora_fold": true,
+    "dynamic_adaln_pairs": 51,
+    "chunk_tokens": 1024,
+    "query_tile": 128
+  },
+  "acceptance": {
+    "status": "user_accepted",
+    "evidence": "trials/larry-ref544-20261103/RESULTS.json",
+    "tested_shapes": [
+      [
+        960,
+        544
+      ],
+      [
+        544,
+        960
+      ]
+    ],
+    "tested_reference_counts": [
+      4,
+      1
+    ],
+    "tested_steps": [
+      6
+    ],
+    "note": "twoactualvideos acceptedbyuser; retains explicit testedshapes/refcounts/steps"
+  },
+  "service_validation": {
+    "status": "real_unified_api_verified",
+    "evidence": "acceptance/20261104/FINAL_RESULTS.json",
+    "sampling_steps_gpu_tested": [
+      4,
+      6,
+      8
+    ],
+    "sampling_steps_note": "across thefivecases; not everyprofile/step combination",
+    "cases": [
+      "ref544-portrait-cat-window",
+      "ref544-landscape-cat10s"
+    ]
+  }
+}

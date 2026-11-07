@@ -1,0 +1,50 @@
+{
+  "status": "CPU_BUILD_PASS_NOT_GPU_VALIDATED",
+  "source": "/home/debian/research/h3-fleet-20261102/conditioning/vendor/sampler_input_ref2v_cpu.cpp",
+  "source_sha256": "eab5cb94760ee79aa311034274ab129cf729a7c152793f73fb5ead42ba207b38",
+  "binary": "bin-nfe-v2/h3-sampler-input-ref2v-nfe",
+  "binary_sha256": "a5db5e580da27d596b60817c6d041807e3b95ed7ade33f699fe71dd504524351",
+  "frozen_base_source": "ed86167f7790204c7c2098046d350518a224b481c882c81e7c5c9ccf41f4273a",
+  "ggml_archive_sha256": "507ae2361d9676772d9f8231220ee18290a42357d8c91ec7d22321191a5f0b37",
+  "commands": [
+    [
+      "/usr/bin/c++",
+      "-DGGML_MAX_NAME=160",
+      "-DGGML_USE_CPU",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/src",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/include",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/src/core",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/thirdparty",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/ggml/src/../include",
+      "-O2",
+      "-std=gnu++17",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-o",
+      "bin-nfe-v2/util.cpp.o",
+      "-c",
+      "/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/src/core/util.cpp"
+    ],
+    [
+      "/usr/bin/c++",
+      "-DGGML_MAX_NAME=160",
+      "-DGGML_USE_CPU",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/src",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/include",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/src/core",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/thirdparty",
+      "-I/home/user1/ac922-h3-clipproj-d-20261025/sources/encoder-v3/ggml/src/../include",
+      "-O2",
+      "-std=gnu++17",
+      "-Wl,--gc-sections",
+      "-fopenmp",
+      "-o",
+      "bin-nfe-v2/h3-sampler-input-ref2v-nfe",
+      "/home/debian/research/h3-fleet-20261102/conditioning/vendor/sampler_input_ref2v_cpu.cpp",
+      "/home/debian/h3-clipproj-interop-20261028/block0-capture/build-sampler-input-cpu-v9/util.cpp.o",
+      "/home/user1/ac922-h3-sdcpp-20261024/build-case-sm70/ggml/src/libggml-base.a"
+    ]
+  ]
+}

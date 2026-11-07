@@ -1,0 +1,91 @@
+{
+  "ref544": {
+    "enabled": true,
+    "mode": "ref2v",
+    "base": {
+      "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+      "sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+    },
+    "frames": 124,
+    "fps": 24,
+    "cfg": 1.0,
+    "lora_scale": 0.0625,
+    "max_references": 4,
+    "resize": "match",
+    "variable_steps": true,
+    "width": 960,
+    "height": 544,
+    "min_pixels": 417792,
+    "max_pixels": 522240,
+    "default_steps": 4,
+    "trained_steps": 4,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "lora": {
+      "path": "/home/debian/research/prod-launch-phase2-20261101/lane-544p124f-v01/weights/minimax_h3_ref2v_turbo_4step_v0.1_bf16.safetensors",
+      "sha256": "9e642fc8749c74f8da5e2382877ab5c7aa37b9a73b7fd0d6d457bd1b3cb1ae99"
+    }
+  },
+  "ref768": {
+    "enabled": true,
+    "mode": "ref2v",
+    "base": {
+      "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+      "sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+    },
+    "frames": 124,
+    "fps": 24,
+    "cfg": 1.0,
+    "lora_scale": 0.0625,
+    "max_references": 4,
+    "resize": "match",
+    "variable_steps": true,
+    "width": 1344,
+    "height": 768,
+    "min_pixels": 825754,
+    "max_pixels": 1032192,
+    "default_steps": 8,
+    "trained_steps": 8,
+    "video_shift": 6.0,
+    "audio_shift": 3.0,
+    "shift_note": "local selected6/3; publisher notice12/3 vs integration6/3 recorded separately",
+    "lora": {
+      "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2v_turbo_8step_v1.0_768p_bf16.safetensors",
+      "sha256": "9bac880b1a5d7ac052171cf6cce769f0cceaaa42ffa51de4b8e41143a2bdd2d2"
+    }
+  },
+  "fasth3-t2v": {
+    "enabled": true,
+    "mode": "t2v",
+    "width": 1344,
+    "height": 768,
+    "min_pixels": 825754,
+    "max_pixels": 1032192,
+    "default_steps": 4,
+    "trained_steps": 4,
+    "frames": 124,
+    "fps": 24,
+    "cfg": 1.0,
+    "lora_scale": 1.0,
+    "max_references": 0,
+    "variable_steps": false,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "schedule": "FastH3 artifact-specific",
+    "base": {
+      "path": "/home/debian/research/h3-fleet-20261102/fasth3/assets/minimax_h3_fl2va_pruned-Q4_K_M.gguf",
+      "sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10"
+    },
+    "lora": {
+      "path": "/home/debian/research/20261028/h3-three-gpu-replica/official-fasth3-4step-20261031/weights/dense-datafree/adapter_model.safetensors",
+      "sha256": "4ce198c83132251b7fd0de2503823aa49c53983f068318f66cb19eaefb7fcc12"
+    },
+    "fixed_seed": 42,
+    "supported_canvases": [
+      [
+        1344,
+        768
+      ]
+    ]
+  }
+}

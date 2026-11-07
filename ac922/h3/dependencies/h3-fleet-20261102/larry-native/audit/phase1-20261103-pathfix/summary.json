@@ -1,0 +1,14 @@
+{
+  "status": "PREPARATION_CPU_PASS_NOT_GPU_VALIDATED",
+  "cpu_tests": 14,
+  "native_compat": "LARRY_NATIVE_COMPAT_CPU_PASS",
+  "cuda_initialized": false,
+  "production_files_modified": false,
+  "source_sha256": {
+    "test_author_contract.py": "215fb4cf68b6a1446330d6113886ccc380c2a242cc7a8ae3abbdeebb6d76d0e1",
+    "author_contract.py": "8ee1b3123e291b6a650323e53cd79ce795fd96cfd9a2b6b2c789aa7da900486f",
+    "test_folding.py": "374aeb9116b7ca97a68b87565cad11463590c34447266df43719681014b13a91",
+    "native_compat_cpu.py": "ef58836b660d0e733597b2660fa1cdcc50b77daa170ebb257fc0d7f7bfb86ad6",
+    "folding.py": "b2d6c8a2413902cccb717dd8f45516fc28e6ad30e5afc0eb72fe253b65405d33"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "larry-t2v768",
+  "name": "768p纯文生视频 · Larry六步",
+  "lifecycle": "production",
+  "enabled": true,
+  "mode": "text-video",
+  "release": "larry-t2v768-v1",
+  "assets": {
+    "base": "h3-fl2va-q4",
+    "lora": "larry-v4-600",
+    "time_grid": "h3-time-grid"
+  },
+  "defaults": {
+    "steps": 6,
+    "cfg": 1.0,
+    "lora_strength": 1.0,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "frames": 124,
+    "fps": 24,
+    "width": 1344,
+    "height": 768
+  },
+  "sampling": {
+    "name": "author TurboSampler",
+    "scheduler": "simple",
+    "allowed_steps": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "recommended_steps": [
+      6,
+      8
+    ]
+  },
+  "duration_frames": {
+    "fixed": 124
+  },
+  "geometry": {
+    "alignment": 32,
+    "min_pixels": 825754,
+    "max_pixels": 1032192,
+    "presets": {
+      "landscape": [
+        1344,
+        768
+      ],
+      "portrait": [
+        768,
+        1344
+      ]
+    }
+  },
+  "inputs": {
+    "reference_count": [
+      0,
+      0
+    ],
+    "endpoint_images": 0,
+    "prompt_author": "caller_multimodal_director",
+    "encoder_role": "4B text embedding only; no images"
+  },
+  "fast_path": {
+    "q4_resident": true,
+    "static_lora_fold": true,
+    "dynamic_adaln_pairs": 51,
+    "chunk_tokens": 1024,
+    "query_tile": 128
+  },
+  "acceptance": {
+    "status": "user_authorized_open_and_api_verified",
+    "portrait_real_gpu_tested": true,
+    "landscape_real_gpu_tested": false,
+    "landscape_opened_by_user_authorization": true,
+    "note": "sharedsameFL2VA/Larry; bothgeometries CPUcontracts; nocompulsoryrepeatofeachcombination"
+  },
+  "service_validation": {
+    "status": "real_unified_api_verified",
+    "evidence": "acceptance/20261104/FINAL_RESULTS.json",
+    "sampling_steps_gpu_tested": [
+      4,
+      6,
+      8
+    ],
+    "sampling_steps_note": "across thefivecases; not everyprofile/step combination",
+    "cases": [
+      "t2v768-portrait-chef"
+    ]
+  }
+}

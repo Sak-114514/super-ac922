@@ -1,0 +1,11 @@
+{
+  "schema": "h3-fastpath-release-v1",
+  "files": {
+    "h3_attention_query_cache.py": "e40ff594fce27e6c853cbba67ecd0826477a5cef75155d80d57ce1e619138467",
+    "h3_fp32_writeback.py": "bfd51b78ddc95e33024fddb4ce3617cd82d0936be5b906d891f97ebf9c883415",
+    "h3_mlp_chunk.py": "1827f11ded07a4fa8aee0996d0685aca89c4324f9e2d560b3c553563aed34e93",
+    "libh3_fp32_writeback_sm70.so": "ca8caa89a1a85b4edf3fc4e743369c90ae3719680eaf08ae5beac954fdbbbf84",
+    "trial_bundle.py": "cf1bd076595bb9f37cf20d79e9dcbc679ae7aa38d2591e903966656a1b31b3bd"
+  },
+  "validated_reference_job": "h3-20261104T121425-dab89aa6"
+}

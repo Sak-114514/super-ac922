@@ -1,0 +1,44 @@
+{
+  "schema": "h3-exact-norm-release-v2",
+  "release": "larry-norm-adaln-exact-v2",
+  "status": "ACTUAL_PRODUCTION_HOOK_QUALIFIED",
+  "policy_default_enabled": false,
+  "policy_example": {
+    "norm_adaln_exact": {
+      "enabled": false,
+      "release": "larry-norm-adaln-exact-v2",
+      "profiles": [
+        "larry-ref544",
+        "larry-ref768",
+        "larry-t2v544",
+        "larry-t2v768"
+      ]
+    }
+  },
+  "runtime_eligible_profiles": [
+    "larry-ref544",
+    "larry-ref768",
+    "larry-t2v544",
+    "larry-t2v768"
+  ],
+  "gpu_measured_profiles": [
+    "larry-ref768"
+  ],
+  "qualification": {
+    "status": "ACTUAL_PRODUCTION_HOST_BINDING_AND_REAL_DEVICE_BITS_PASS",
+    "device_fixture": "trials/production-tightening-20261107/fusion/device-result.json",
+    "hook_receipt": "trials/production-tightening-20261107/fusion/hook-result.json",
+    "gpu_execution": true,
+    "same_cuda_and_binary_as_v1": true,
+    "inherited_v1_complete_layer_measurement": "trials/operator-loop-20261107/SUMMARY.json",
+    "new_timing_claim": false,
+    "full_sampler": false,
+    "video": false
+  },
+  "steps_precision_lora_changed": false,
+  "files": {
+    "h3_norm_adaln_exact.py": "35c912fc057133a4e3875da944b6ba81ee119b250dc7a191818cb4f4907685f5",
+    "artifacts/BUILD.json": "ca416b682afde749e61b70e530b2a0f4ff98af5bec6348f021ee76f58010695a",
+    "artifacts/norm_exact_ext.cpython-311-powerpc64le-linux-gnu.so": "7afbf9e5db6e426879e156b387cdf7ba62724ca71237babf4ed72a91be340b39"
+  }
+}

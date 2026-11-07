@@ -1,0 +1,24 @@
+--- a/sources/fmha.h
++++ b/sources/fmha.h
+@@ -67,6 +67,12 @@
+ namespace cutlass {
+ namespace gemm {
+ namespace kernel {
++CUTLASS_DEVICE static float softmax_exp2_ftz_probe(float value) {
++  float result;
++  asm volatile("ex2.approx.ftz.f32 %0, %1;" : "=f"(result) : "f"(value));
++  return result;
++}
++
+ 
+ /////////////////////////////////////////////////////////////////////////////////////////////////
+ 
+@@ -1011,7 +1017,7 @@
+           lane_offset, [&](int accum_m) { mi_row = mi[accum_m]; },
+           [&](int accum_m, int accum_n, int idx) {
+             frag[idx] = (FullKeys || accum_n < max_col)
+-                            ? exp2f(frag[idx] - mi_row)
++                            ? softmax_exp2_ftz_probe(frag[idx] - mi_row)
+                             : accum_t(0.0);
+           },
+           [&](int accum_m) {});

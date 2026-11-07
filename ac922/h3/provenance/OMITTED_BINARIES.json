@@ -1,0 +1,67 @@
+[
+  {
+    "path": "optimizations/larry-combined-v2-fa-window-v1/libh3_fp32_writeback_sm70.so",
+    "bytes": 1102976,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-fp16-projection-v1/scale_fp16_inplace.sm70.cubin",
+    "bytes": 3112,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-qresident-pair2-v1/q4_pair2/build/libq4k_pair2_half2_sm70.so",
+    "bytes": 71872,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-qresident-pair2-v1/qresident/artifacts/_h3_qresident_fixed_qgroup_sm70.cpython-311-powerpc64le-linux-gnu.so",
+    "bytes": 666256,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-qresident-pair2-v1/qresident/artifacts/_h3_sm70_core_8e2a5117de46ff27.cpython-311-powerpc64le-linux-gnu.so",
+    "bytes": 666248,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-qresident-pair2-v1/qresident/artifacts/_h3_flashattn_qresident_fullv2.cpython-311-powerpc64le-linux-gnu.so",
+    "bytes": 798576,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-qresident-pair2-v1/qresident/artifacts/_h3_sm70_core_ed64146adbf9bc95.cpython-311-powerpc64le-linux-gnu.so",
+    "bytes": 666248,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-silu-scaled-mlp-v1/_h3_silu_scale_fp16_sm70_candidate.cpython-311-powerpc64le-linux-gnu.so",
+    "bytes": 403344,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-norm-adaln-exact-v1/artifacts/norm_exact_ext.cpython-311-powerpc64le-linux-gnu.so",
+    "bytes": 10681984,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/larry-norm-adaln-exact-v2/artifacts/norm_exact_ext.cpython-311-powerpc64le-linux-gnu.so",
+    "bytes": 10681984,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/lightvae-gpu-yuv-v1/_h3_vae_yuv_pack_sm70_trial.so",
+    "bytes": 335448,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/lightvae-swiglu-v1/_h3_vae_yuv_pack_sm70_trial.so",
+    "bytes": 335448,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  },
+  {
+    "path": "optimizations/conditioning-resident-v1/native_encoder/bin/h3_vision_dual_probe_server_dynamic",
+    "bytes": 232609224,
+    "reason": "compiled artifact excluded from source-only Git snapshot"
+  }
+]

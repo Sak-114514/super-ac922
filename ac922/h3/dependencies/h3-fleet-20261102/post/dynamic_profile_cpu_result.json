@@ -1,0 +1,9 @@
+{
+  "status": "CPU_PROFILE_CONTRACT_PASS",
+  "recipes": ["ref544", "ref768"],
+  "native_shapes": 6,
+  "wrong_lora_sha_rejected": true,
+  "canonical_recipe_sha256": "6e1a28252285f8e27fedcb19651d1bf4c2a5d5a8790f87aee358f99a6b7cb02f",
+  "gpu": "not used",
+  "sampler": "fixture manifest, not a generated sample"
+}

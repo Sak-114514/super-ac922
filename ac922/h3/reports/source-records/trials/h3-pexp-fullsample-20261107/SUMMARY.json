@@ -1,0 +1,20 @@
+{
+  "status": "FULL_SAMPLER_BITWISE_PASS_AND_PRODUCTION_ENABLED",
+  "sample_seconds": 459.553851785,
+  "baseline_seconds": 465.37435296600006,
+  "saved_seconds": 5.820501181000054,
+  "saved_percent": 1.2507137842693528,
+  "fa_seconds": 270.096418777,
+  "baseline_fa_seconds": 276.097538902,
+  "fa_reduction_percent": 2.1735507490814987,
+  "max_gpu_temperature_c": 56.0,
+  "min_free_gpu_mib": 730.625,
+  "all_six_states_bitwise": true,
+  "candidate_calls": 3300,
+  "final_latent_sha256": "fa240bf6ba5aa67bafd0785010dcdf058ee6054b55b2c1674b847961bc9cb004",
+  "deployment_files": {
+    "candidate_binding.py": "0759fa76e2536e6bcb645e041b2ffbf35baab55360ceda712ac9afe17434f6fd",
+    "MANIFEST.json": "d3c58a91187b69839597283d864c537ee9eb1cf5267417354a21afbb8bf05005",
+    "policy.json": "263643bca71af7db9858781ab5aa402903936580ac9a9fa01fc846d68f9f312c"
+  }
+}

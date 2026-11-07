@@ -1,0 +1,11 @@
+{
+  "trial": "h3-attn-qk-lifetime-20261106",
+  "module": "_h3_sm70_core_ed64146adbf9bc95",
+  "binary_sha256": "2c972c773a5bb4564e7a55125200e6b105d738a31b60bb3466d8d11d53af4873",
+  "files": {
+    "api_forward_q_only.cu": "186aa561c2eefd3c654f2da02b2b9b65cc191dc8f7bfc686a27bc844751f527b",
+    "default_fmha.h": "c7ce2bf57959ad0b483941aa9053b2d737d826f20c7150d5c0383fbf7efd8a23",
+    "fmha.h": "c5bc326e7c6f2054af0a6c54145d2e140175f0fa5ae88f9b9b0a900361aa4fe7",
+    "prefetch_mma.h": "ba81bcafcd2b5d840d7e27f2ac85eecfe3234ad25ebdb55c3643430eb55253bd"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "h3-projection-fp16-release-v1",
+  "files": {
+    "h3_attention_query_cache.py": "fd65a7ebdd27526949308d2dcb87835b5a4bb7808ffd8c7cabadaac5d3860ca1",
+    "h3_mlp_chunk.py": "1827f11ded07a4fa8aee0996d0685aca89c4324f9e2d560b3c553563aed34e93",
+    "projection_scale.py": "8b83a7d8b5d1f47699141c7303b2e89f17bdaaef1c95918e78393a6fe0a666d4",
+    "scale_fp16_inplace.sm70.cubin": "8cabf2898de1406ab284f77757ab06504f09c309224c52da8ee62309c37bcb85",
+    "trial_bundle.py": "f37736462e2539d9bf70e6664c47662c368dc50ff74d7ffedbb226df98c5694c"
+  }
+}

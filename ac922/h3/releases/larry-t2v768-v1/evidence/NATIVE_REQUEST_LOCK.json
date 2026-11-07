@@ -1,0 +1,65 @@
+{
+  "schema": "larry-native-request-lock-v1",
+  "status": "PREPARED_NOT_REGISTERED_NOT_GPU_VALIDATED",
+  "base": {
+    "path": "/home/debian/h3-fix2-weights-20261031/minimax_h3_ref2va_pruned-Q4_K_M.gguf",
+    "sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e"
+  },
+  "lora": {
+    "path": "/home/debian/research/h3-fleet-20261102/larry-assets/minimax_h3_turbo_v4_step600_ema.safetensors",
+    "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "bytes": 779849816,
+    "strength": 1.0,
+    "static_rank": 64,
+    "adaln_rank": 16
+  },
+  "request": {
+    "width": 1344,
+    "height": 768,
+    "frames": 124,
+    "steps": 6,
+    "scheduler": "simple",
+    "sampler": "MiniMaxH3TurboSampler",
+    "cfg": 1.0,
+    "strength": 1.0,
+    "seed": 42,
+    "fps": 24.0,
+    "references": [
+      "69c53761ec893dafef6919eaea022cd532fb7f27251fa24224bab9db238000a8",
+      "aa7bee53652cbc175322cc864d619deccecbd6c64a5271f7c87811f268e6dfcf",
+      "434739e231bd2a114ff646266f90b7d69671bd9999e3b7ca789b6fa631dd16fa",
+      "b3fe9944219f2d7c5f20dbf1cd0ee9cdd9314c4d203b297eb26a3f3448272e1b"
+    ]
+  },
+  "prompt_sha256": "c20a12c61d3ffd9ce70ada5648414d053c7629615626fba85792bf5129f769e4",
+  "director": "Codex multimodal assistant;4B encodes only",
+  "schedule": {
+    "producer": "pinned author TurboSampler + pinned Comfy Simple/ModelSamplingAV",
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "indexing": "1000-point shifted sigma buffer, same Simple integer index rule",
+    "recommended_steps": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "current_test_steps": 6,
+    "runtime_step_count": "request parameter; preserve native resolve_nfe support"
+  },
+  "native_policy": {
+    "resident_payload": "Q4 arena onGPU; release original CPU GGUF mapping after upload using existing path",
+    "static_fold": "existing direct-Q4-to-FP16/cache-miss fold point; reuse per-layer cache",
+    "dynamic_adaln": "51 separate rank16 updates; actual curve-table nearest row; include final layer",
+    "refiner": "use newLarry static mappings, bind refined cache to newLoRA hash; raw4B cache may reuse",
+    "tuning": "retain proven native lane values at integration, no geometry/tile sweep duringsemantic migration"
+  },
+  "guards": {
+    "max_temp_c": 65,
+    "min_gpu_free_mib": 256,
+    "min_physical_ddr_free_mib": 8192,
+    "power_limit_w": 300
+  },
+  "verification_scope": "CPU preparation only; no generation service or GPU job is enabled by this JSON"
+}

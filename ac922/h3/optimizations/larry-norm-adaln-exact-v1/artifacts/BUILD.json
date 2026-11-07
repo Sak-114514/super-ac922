@@ -1,0 +1,8 @@
+{
+  "status": "COMPILED_AND_COMPONENT_BITWISE_PASS",
+  "binary": "norm_exact_ext.cpython-311-powerpc64le-linux-gnu.so",
+  "sha256": "7afbf9e5db6e426879e156b387cdf7ba62724ca71237babf4ed72a91be340b39",
+  "toolchain": "CUDA12.4/PyTorch2.10/SM70",
+  "evidence": "trials/h3-nonattention-scan-20261107/norm_exact_next/segments-result.json",
+  "scope": "one actual norm2 chunk; not yet whole-layer qualification"
+}

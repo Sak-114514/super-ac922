@@ -1,0 +1,118 @@
+{
+  "schema": "h3-audio-vae-valid-taps-release-v1",
+  "release": "audio-vae-valid-taps-v1",
+  "release_state": "QUALIFIED_BINARY_COPY_ON_SERVER",
+  "scope": "AudioVAE ConvTranspose1D valid-tap specialization; independent versioned runner; no production changes made",
+  "source": {
+    "actual_original_path": "/home/user1/ac922-h3-sdcpp-20261024/sources/stable-diffusion-case/ggml/src/ggml-cuda/conv-transpose-1d.cu",
+    "baseline_sha256": "4512d31d80985a109c2c594009307d35afc183b2141f621b35ae1e4707690403",
+    "candidate_file": "source/conv-transpose-1d.valid-taps.cu",
+    "candidate_sha256": "3ee96edef362e10c670ff659fe71664e91af1eea0decdceff55d2b0e3d113da7",
+    "header_sha256": "7b0e3ae90967a5d20331a045786adbf6c9c32df3fece85ad5489a3b5309920a3",
+    "patch_file": "patches/tap-skip.patch",
+    "patch_sha256": "3c50c0243cf5187f85f8764815bd14fcc0163712ea2fe96f4b0ed22b96b8dc06"
+  },
+  "build": {
+    "receipt_file": "evidence/build-receipt.json",
+    "receipt_file_sha256": "2a9224d415c58a78aabb31fa96ec489808f78e5a443fc431eecb62a4e598eb01",
+    "receipt_internal_sha256": "c497c2a8b8b89321148e69f7a0a0269dbe43b992bc345b3a8df1ef320eb8ad0f",
+    "status": "PRIVATE_CPU_BUILD_AND_LINK_PASS",
+    "candidate_binary_sha256": "6a276c20500a95b7861fd1fd0922c053f01076e82628ea64d5f500d8fec94acb",
+    "candidate_archive_sha256": "d5e025be7809e4e7501c6c2106b5704ffe57aa6dec4199ecdd6f9bc883d56cdd",
+    "baseline_archive_sha256": "6984fbb47871d59c5fd5157b32647620827c672f03411211fddf5ec20494a1a9",
+    "max_jobs": 1,
+    "scope": "CPU-only compile/link; no runner execution"
+  },
+  "binary": {
+    "local_path": "bin/h3-audio-vae-serve-dynamic-valid-taps-v1",
+    "remote_path": "/home/debian/research/h3-service/optimizations/audio-vae-valid-taps-v1/bin/h3-audio-vae-serve-dynamic-valid-taps-v1",
+    "sha256": "6a276c20500a95b7861fd1fd0922c053f01076e82628ea64d5f500d8fec94acb",
+    "server_copy_expected": true,
+    "baseline_sha256": "ad62db845ad06e93ac4965c84126adf72b6c18cd7363c51ed023aa6c3f9450d7",
+    "baseline_remote_path": "/home/debian/research/h3-service/trials/h3-audio-tap-20261107/native/oldbin/h3-audio-vae-serve-dynamic"
+  },
+  "acceptance": {
+    "receipt_source_path": "/home/debian/research/h3-service/trials/h3-audio-tap-20261107/evidence/full-pair-v3/receipt.json",
+    "receipt_local_path": "evidence/full-pair-v3/receipt.json",
+    "receipt_local_copy_expected": true,
+    "gpu2_uuid": "GPU-e6529eb8-aa1f-1d02-5d63-dfb7995bf1eb",
+    "model_sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+    "required_receipt_status": "PASS",
+    "required_equal_waveforms": "baseline, candidate, archived reference SHA-256 identical for each input",
+    "cases": {
+      "207": {
+        "latent_prefix": "/home/debian/research/h3-service/data/jobs/h3-20261104T121425-dab89aa6/post/audio-latent",
+        "latent_sha256": "3fea3309ccd57e762a0d921d6f4dc0cd732d0e7d96e31e0ec6aa2c07a179bebd",
+        "archived_wave_sha256": "0d6c81e1a68e3b82aef180d9199ded0b72ae4698d75272020dc8052b93121342",
+        "output_shape": [
+          165600,
+          2,
+          1,
+          1
+        ],
+        "reported_baseline_seconds": 2.430272229,
+        "reported_candidate_seconds": 2.318817779,
+        "reported_reduction_percent": 4.586
+      },
+      "405": {
+        "latent_prefix": "/home/debian/research/h3-service/data/jobs/h3-20261104T015213-f995b491/post/audio-latent",
+        "latent_sha256": "f343cdc65ba9c746e5064c3ddbf5dfe6031cc2e1522d6b2850bf7d13e43478d4",
+        "archived_wave_sha256": "c3c0d74c469ff392f25b7444f53d4578a6fed235e1feb071c8e5490db40fd041",
+        "output_shape": [
+          324000,
+          2,
+          1,
+          1
+        ],
+        "reported_baseline_seconds": 4.204985919,
+        "reported_candidate_seconds": 4.041427572,
+        "reported_reduction_percent": 3.89
+      }
+    },
+    "receipt_sha256": "b1f6f3af71b055143c4dee6e069b87f441e6db4258b3fbb7de5eff300cc67597",
+    "guard_result_source_path": "/home/debian/research/h3-service/trials/h3-audio-tap-20261107/evidence/full-pair-v3-guard/guard-result.json",
+    "guard_result_local_path": "evidence/full-pair-v3-guard/guard-result.json",
+    "guard_result_sha256": "8925918706b68a6e1a9f491daf6ba671f5113c4dbf782a5f611f2c125d4963f6",
+    "orphan_tolerance_mib": 1280.0
+  },
+  "deployment": {
+    "commands_path": "/home/debian/research/h3-fleet-20261102/commands.json",
+    "commands_before_snapshot": "evidence/commands.before.json",
+    "commands_before_sha256": "97b294e83811ffe9fcbb6c35ad2ae0a7a1a89816c0fce1d5716acc4c3543f195",
+    "commands_after_example": "deploy/commands.after.example.json",
+    "commands_after_example_sha256": "a962ad5e3c831c162bfffdc0e4d2c04bbfc50fdd1562206cf668418c15450d8f",
+    "patch_file": "deploy/commands-field-patch.json",
+    "json_pointer": "/gpu2_services/1/command/0",
+    "old_audio_command0": "/home/debian/research/h3-service/native/audio/build/h3-audio-vae-serve-dynamic/h3-audio-vae-serve-dynamic",
+    "new_audio_command0": "/home/debian/research/h3-service/optimizations/audio-vae-valid-taps-v1/bin/h3-audio-vae-serve-dynamic-valid-taps-v1",
+    "only_json_path_change": "audio command[0]",
+    "production_modified": false,
+    "requires_guarded_gpu2_restart": true,
+    "shared_gpu2_restart_also_restarts_lightvae": true,
+    "patch_sha256": "442083af213f828fb57c01e9ef7d9ecbe94f045f9ca7a227d3a1cd265fa6d2ee"
+  },
+  "startup_persistence": {
+    "commands_regenerated": false,
+    "details": "service/operations.py install_gpu2_registry updates only h3-prepare-v2 and h3-post-v2 while preserving all other keys; ensure_gpu2 reuses a ready guardian; fleet operations delegates a missing GPU2 start to start_gpu2.sh; gpu2_supervisor.py reads existing commands.json at process start and launches gpu2_services.",
+    "effect": "Audio command persists on disk, but a live supervisor will keep the already launched runner until a controlled restart."
+  },
+  "files": {
+    "DEPLOYMENT.md": "746b5a98bee2b7ef855fbea1fc4e0a9d8a8ba47576f4075300b8019fbe8cca7a",
+    "README.md": "e44d5a718a462e334f6134646bc713702eae023860ba8980bed219520ca91de2",
+    "bin/README.md": "dc341200f9b6378c8e0397a744f99d79d2e1bfd6c0e4aadd3b52895a9efdf62a",
+    "deploy/commands-field-patch.json": "442083af213f828fb57c01e9ef7d9ecbe94f045f9ca7a227d3a1cd265fa6d2ee",
+    "deploy/commands.after.example.json": "a962ad5e3c831c162bfffdc0e4d2c04bbfc50fdd1562206cf668418c15450d8f",
+    "evidence/SOURCE_FROZEN.json": "8b4dad07953293a3e0a71f9f40382dde19c9c529febfa5d11d010e8e13d91090",
+    "evidence/build-receipt.json": "2a9224d415c58a78aabb31fa96ec489808f78e5a443fc431eecb62a4e598eb01",
+    "evidence/commands.before.json": "97b294e83811ffe9fcbb6c35ad2ae0a7a1a89816c0fce1d5716acc4c3543f195",
+    "evidence/full-pair-v3/README.md": "e93af81801c300d709425976c651b621a6ed551449c9d52bad7da3263627d84f",
+    "evidence/full-pair-v3/receipt.json": "b1f6f3af71b055143c4dee6e069b87f441e6db4258b3fbb7de5eff300cc67597",
+    "evidence/full-pair-v3-guard/guard-result.json": "8925918706b68a6e1a9f491daf6ba671f5113c4dbf782a5f611f2c125d4963f6",
+    "manifest_gate.py": "012dfad60bf8e9a91bbdac4f39fa16ac108e05924cbd6f03bf621908b9d742b9",
+    "patches/tap-skip.patch": "3c50c0243cf5187f85f8764815bd14fcc0163712ea2fe96f4b0ed22b96b8dc06",
+    "source/conv-transpose-1d.baseline.cu": "4512d31d80985a109c2c594009307d35afc183b2141f621b35ae1e4707690403",
+    "source/conv-transpose-1d.cuh": "7b0e3ae90967a5d20331a045786adbf6c9c32df3fece85ad5489a3b5309920a3",
+    "source/conv-transpose-1d.valid-taps.cu": "3ee96edef362e10c670ff659fe71664e91af1eea0decdceff55d2b0e3d113da7"
+  },
+  "gate_sha256": "012dfad60bf8e9a91bbdac4f39fa16ac108e05924cbd6f03bf621908b9d742b9"
+}

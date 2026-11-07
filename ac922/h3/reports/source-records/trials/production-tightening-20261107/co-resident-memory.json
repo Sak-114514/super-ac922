@@ -1,0 +1,40 @@
+{
+  "samples": 261,
+  "max_used_mib": 15140.0,
+  "min_free_mib": 987.0,
+  "max_temp_c": 53.0,
+  "ecc_values": [
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "power_limit_w": [
+    300.0
+  ],
+  "latest": {
+    "utc": "2026-11-07T09:26:37.617835+00:00",
+    "uuid": "GPU-e6529eb8-aa1f-1d02-5d63-dfb7995bf1eb",
+    "bdf": "00000004:06:00.0",
+    "temperature_C": 39.0,
+    "free_MiB": 7059.0,
+    "used_MiB": 9068.0,
+    "power_limit_W": 300.0,
+    "power_draw_W": 51.9,
+    "corrected_ECC": "0",
+    "uncorrected_ECC": "0",
+    "pids": [
+      38724,
+      38858,
+      38889,
+      38940
+    ],
+    "app_MiB": {
+      "38724": 2044.0,
+      "38858": 1048.0,
+      "38889": 4932.0,
+      "38940": 1042.0
+    },
+    "orphan_accounting_partial": false
+  }
+}

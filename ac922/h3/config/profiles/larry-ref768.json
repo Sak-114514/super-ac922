@@ -1,0 +1,105 @@
+{
+  "id": "larry-ref768",
+  "name": "768p参考图 · Larry六步",
+  "lifecycle": "production",
+  "enabled": true,
+  "mode": "reference-video",
+  "release": "larry-ref768-v1",
+  "assets": {
+    "base": "h3-ref2va-q4",
+    "lora": "larry-v4-600",
+    "time_grid": "h3-time-grid"
+  },
+  "defaults": {
+    "steps": 6,
+    "cfg": 1.0,
+    "lora_strength": 1.0,
+    "video_shift": 12.0,
+    "audio_shift": 3.0,
+    "frames": 124,
+    "fps": 24,
+    "width": 1344,
+    "height": 768
+  },
+  "sampling": {
+    "name": "author TurboSampler",
+    "scheduler": "simple",
+    "allowed_steps": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "recommended_steps": [
+      6,
+      8
+    ]
+  },
+  "duration_frames": {
+    "fixed": 124
+  },
+  "geometry": {
+    "alignment": 32,
+    "min_pixels": 825754,
+    "max_pixels": 1032192,
+    "presets": {
+      "landscape": [
+        1344,
+        768
+      ],
+      "portrait": [
+        768,
+        1344
+      ]
+    }
+  },
+  "inputs": {
+    "reference_count": [
+      1,
+      4
+    ],
+    "endpoint_images": 0,
+    "prompt_author": "caller_multimodal_director",
+    "encoder_role": "4B text/vision embedding only"
+  },
+  "fast_path": {
+    "q4_resident": true,
+    "static_lora_fold": true,
+    "dynamic_adaln_pairs": 51,
+    "chunk_tokens": 1024,
+    "query_tile": 128
+  },
+  "acceptance": {
+    "landscape": {
+      "status": "accepted",
+      "width": 1344,
+      "height": 768,
+      "steps": 6,
+      "reference_count": 4,
+      "video_sha256": "522f6f8c17a6a11c4559ae6d3c6afdfa8dc1a3e5037f60ff5a90f9cabfb5fd61",
+      "sampling_seconds": 576.8150534590022,
+      "post_seconds": 27.91170597076416
+    },
+    "portrait": {
+      "status": "code-supported_pending_Larry_video_acceptance"
+    },
+    "two_worker_concurrency": {
+      "status": "pending_current_Larry_service_acceptance"
+    }
+  },
+  "service_validation": {
+    "status": "real_unified_api_verified",
+    "evidence": "acceptance/20261104/FINAL_RESULTS.json",
+    "sampling_steps_gpu_tested": [
+      4,
+      6,
+      8
+    ],
+    "sampling_steps_note": "across thefivecases; not everyprofile/step combination",
+    "cases": [
+      "ref768-portrait-museum"
+    ],
+    "previous_landscape_preserved": true
+  }
+}

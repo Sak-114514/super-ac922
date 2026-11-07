@@ -1,0 +1,80 @@
+{
+  "schema": "larry-native-sixstep-baseline-lock-v1",
+  "created_at": "2026-11-03T16:55:43.490921+08:00",
+  "baseline_policy": "user accepts existing6 image quality apart from knownPPCx264 artifacts; do not resamplebaseline",
+  "frozen_files": {
+    "baseline/comfy-history.json": {
+      "bytes": 14013,
+      "sha256": "79a565245c429807a047276a3f1fe6670917603087bf60d4d110adfbe2500ec4"
+    },
+    "baseline/workflow.api.json": {
+      "bytes": 10871,
+      "sha256": "85c19370cd8f2f48ef58b2b469a1a5d812ddfbe2ea2b1df59e8894ae1e6dec7e"
+    },
+    "baseline/larry-result.json": {
+      "bytes": 3242,
+      "sha256": "f904b91935afc8487cab613a47f2cc3fdca002082901d9c3ae07e1ef13d71207"
+    }
+  },
+  "baseline_prompt_sha256": "c20a12c61d3ffd9ce70ada5648414d053c7629615626fba85792bf5129f769e4",
+  "parameters": {
+    "width": 1344,
+    "height": 768,
+    "frames": 124,
+    "steps": 6,
+    "scheduler": "simple",
+    "sampler": "MiniMaxH3TurboSampler",
+    "cfg": 1.0,
+    "strength": 1.0,
+    "seed": 42,
+    "fps": 24.0,
+    "references": [
+      "69c53761ec893dafef6919eaea022cd532fb7f27251fa24224bab9db238000a8",
+      "aa7bee53652cbc175322cc864d619deccecbd6c64a5271f7c87811f268e6dfcf",
+      "434739e231bd2a114ff646266f90b7d69671bd9999e3b7ca789b6fa631dd16fa",
+      "b3fe9944219f2d7c5f20dbf1cd0ee9cdd9314c4d203b297eb26a3f3448272e1b"
+    ]
+  },
+  "author_lora": {
+    "sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+    "bytes": 779849816,
+    "static_pairs": 208,
+    "dynamic_pairs": 51
+  },
+  "accepted_baseline_native_route": false,
+  "native_fast_path_original_sources": {
+    "resident_sampler_daemon.py": {
+      "path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/sampling/lane-fork/resident_sampler_daemon.py",
+      "sha256": "bbc5db53a401aba02e18be946befc82d780beb5bb47279270c7e6be2c54b9729"
+    },
+    "i2v_native1344_probe_4step124f_resident.py": {
+      "path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/sampling/lane-fork/i2v_native1344_probe_4step124f_resident.py",
+      "sha256": "eec4a5b6f9efb30f3638db86fe7f9d9d4f325c952a186d2fffadf7b6aede037a"
+    },
+    "fold_fa1_support.py": {
+      "path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/sampling/lane-fork/fold_fa1_support.py",
+      "sha256": "01c1614ea0e0b5486294f3e6705b52ec860c13a4d9f66a56a4194ad40c152113"
+    },
+    "lora_fold_core.py": {
+      "path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/sampling/lane-fork/lora_fold_core.py",
+      "sha256": "49385f7941e64bbdb587387d7aa289f1740ff82a3d72388b4837e71e82ca6568"
+    },
+    "h3_fourstep_schedule_gate.py": {
+      "path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/sampling/lane-fork/h3_fourstep_schedule_gate.py",
+      "sha256": "bcd728130c3908ebbce2b947d66cf10b8363dc1db0993c4844c7613dd644d942"
+    },
+    "h3_fourstep_sampler_bridge_gate.py": {
+      "path": "/Users/lyx/Desktop/ssh/research/h3-fleet-20261102/sampling/lane-fork/h3_fourstep_sampler_bridge_gate.py",
+      "sha256": "72b11cd73eab1219585953867e7efa65c5aaddd23f416f2755ab564419db1ea3"
+    }
+  },
+  "native_sources_match_frozen_production_manifest": true,
+  "baseline_timing": {
+    "sampling_s_approx": 741.8,
+    "cold_workflow_s_approx": 802,
+    "interpretation": "Comfyreference path, notnativefastpath timing"
+  },
+  "known_delivery_issue": "existinglibx264 PPC64 encode artifacts; decodePASSis not pixelcorrectness",
+  "gpu_tests_started_this_preparation": 0,
+  "production_files_changed": false
+}

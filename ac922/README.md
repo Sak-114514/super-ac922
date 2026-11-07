@@ -100,3 +100,7 @@ Operational pitfall records from the same campaign and earlier:
 - [`PITFALLS-MEMORY-LOWMEM.md`](PITFALLS-MEMORY-LOWMEM.md) — "ghost DIMM"
   HBM apertures, swap exhaustion, RAM-image build hygiene, and CUDA-graph
   headroom on 16GB cards.
+
+## H3 video generation on V100
+
+The independent [H3 resident-service source snapshot](h3/README.md) includes the four reference/text 544p/768p recipes, single-GPU-per-video scheduling, SM70 kernel sources, preparation/decoding integration and a [59-record test ledger](h3/reports/test-inventory/README.md). It is separate from the LLM inference engine. Model checkpoints and prebuilt runtime binaries are not redistributed; read the source/build/qualification boundaries before deployment.

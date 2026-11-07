@@ -1,0 +1,50 @@
+{
+  "schema": "h3-lightvae-release-candidate-v1",
+  "release": "lightvae-swiglu-v1",
+  "status": "enabled",
+  "derived_from": "lightvae-gpu-yuv-v1",
+  "base_source_hashes": {
+    "lightvae_worker.py": "edc1c1fd624b8ea194596d249f5676ce6573ec69794abbf486abdfc90c62b2f1",
+    "lightvae_fastpath.py": "d621fb35339cc143a2f2bf3a43b3348419b52eefca98a18293d044ce3b373255",
+    "_h3_vae_yuv_pack_sm70_trial.so": "27ae2b905c6110a74a55c713d028e21cd7bc9f08d1f18c35058e92f08c8f2075"
+  },
+  "canonical_baseline_pool": {
+    "source": "trials/lightvae-swiglu-20261107/live-baseline/private_pool.py",
+    "sha256": "93aeaa57de5c82cb0ec84f88e6fbda0a49630fe4cf2bf6cf072f10c03c331248"
+  },
+  "stable_library": {
+    "path": "/home/debian/ac922-vllm/latest-build/verify-site/vllm/_C_stable_libtorch.abi3.so",
+    "sha256": "46493e766086cfd146ef9382ae3e8d1f8d9448ecc24cb6b7d6b9552aaad55733"
+  },
+  "production_qualification": {
+    "status": "PASS",
+    "receipt_path": "acceptance/production-baseline-control.json",
+    "required_method": "Canonical production FA, cold baseline plus warm A/B; same RGB bits; actual versioned worker decode/export",
+    "full_rgb_bitwise": true,
+    "baseline_wall_seconds": 15.051911758999267,
+    "fused_wall_seconds": 14.833513827999923,
+    "fused_calls": 2352,
+    "production_worker_route": "PASS",
+    "production_pool_before_sha256": "93aeaa57de5c82cb0ec84f88e6fbda0a49630fe4cf2bf6cf072f10c03c331248",
+    "production_pool_after_sha256": "6be323c0156692bb04302a06ca5167ae66e57874040bf224487c3c46a834a05a"
+  },
+  "prior_attempts": [
+    {
+      "status": "FAIL_INVALID_BASE_NOT_PRODUCTION_QUALIFICATION",
+      "base": "lightvae-d64-yuv-v1",
+      "archive": "trials/lightvae-swiglu-20261107/release-attempts/d64-base-before-gpuyuv-rebase/ATTEMPT.json",
+      "note": "The D64 attention experiment was not production-enabled; its mismatched full RGB result is archived and does not qualify this GPU-YUV-based release."
+    }
+  ],
+  "files": {
+    "_h3_vae_yuv_pack_sm70_trial.so": "27ae2b905c6110a74a55c713d028e21cd7bc9f08d1f18c35058e92f08c8f2075",
+    "baseline/private_pool.py": "93aeaa57de5c82cb0ec84f88e6fbda0a49630fe4cf2bf6cf072f10c03c331248",
+    "deploy.py": "bdda558ce071a25d17e1d43b3410365635ffd3532013ca059843c634974914e0",
+    "lightvae_fastpath.py": "f28ed0f58228bbd7691bfad152a4019416cf4f70f345c93dcd345619036d2ecf",
+    "lightvae_swiglu.py": "f129fc9508d74152d3feb909188913fabfd307fe00bf7a07f6d6b0bf4c06dc12",
+    "lightvae_worker.py": "b11e00759a041f90d014b62fc67f831c9d3307698e7d2885afb0ed39b3f28ea2",
+    "private_pool.py": "6be323c0156692bb04302a06ca5167ae66e57874040bf224487c3c46a834a05a",
+    "tests/test_lightvae_swiglu.py": "dc512a035917f145bceb4e5a6d4287dab35e3baaea8fb058c67973ab79a90f98",
+    "README.md": "ae8278a46dc99f6e9b9d140c8c1b481815810dd3d17696074091bd0e4c3164c6"
+  }
+}

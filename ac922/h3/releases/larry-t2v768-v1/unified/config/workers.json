@@ -1,0 +1,141 @@
+{
+  "policy": "family and asset compatible resident actors; orientation is request geometry, not card affinity",
+  "generators": [
+    {
+      "id": "gpu0",
+      "gpu": 0,
+      "uuid": "GPU-80452dac-e8c1-99fd-225c-ea846276ae6f",
+      "numa_node": 0,
+      "default_profile": "larry-ref544",
+      "profiles": ["larry-ref544"],
+      "fallback_profiles": [],
+      "max_frames": 124,
+      "chunk_tokens": 1024,
+      "query_tile": 128,
+      "enabled": true,
+      "deployment": "adopt_existing_ref544",
+      "socket": "/dev/shm/h3-trial-larry-ref544-gpu0.sock",
+      "spool": "/dev/shm/h3-trial-larry-ref544-gpu0",
+      "adoption_record": "/home/debian/research/h3-service/data/jobs/ref544-cats-001/worker-launch-004.json",
+      "receipt_family": "ref2va"
+    },
+    {
+      "id": "gpu1",
+      "gpu": 1,
+      "uuid": "GPU-ac5b33c1-276d-c1ae-15a6-46f7894daefb",
+      "numa_node": 0,
+      "default_profile": "larry-t2v544",
+      "profiles": ["larry-t2v544", "larry-t2v768"],
+      "fallback_profiles": ["larry-t2v768"],
+      "max_frames": 243,
+      "chunk_tokens": 1024,
+      "query_tile": 128,
+      "enabled": true,
+      "deployment": "upgrade_existing_t2v",
+      "socket": "/dev/shm/h3-trial-larry-t2v544-gpu1.sock",
+      "spool": "/dev/shm/h3-trial-larry-t2v544-gpu1",
+      "adoption_record": "/home/debian/research/h3-service/data/jobs/t2v544-kobe-001/worker-launch-003.json",
+      "receipt_family": "fl2va"
+    },
+    {
+      "id": "gpu3",
+      "gpu": 3,
+      "uuid": "GPU-fadb0459-4d30-907b-289a-862b3014f165",
+      "numa_node": 8,
+      "default_profile": "larry-ref544",
+      "profiles": ["larry-ref544"],
+      "fallback_profiles": [],
+      "max_frames": 124,
+      "chunk_tokens": 1024,
+      "query_tile": 128,
+      "enabled": true,
+      "deployment": "adopt_existing_ref544",
+      "socket": "/dev/shm/h3-trial-larry-ref544-gpu3.sock",
+      "spool": "/dev/shm/h3-trial-larry-ref544-gpu3",
+      "adoption_record": "/home/debian/research/h3-service/data/jobs/ref544-einstein-001/worker-launch-002.json",
+      "receipt_family": "ref2va"
+    },
+    {
+      "id": "gpu4",
+      "gpu": 4,
+      "uuid": "GPU-760ce501-32f6-69b6-215b-1020da68bbfc",
+      "default_profile": "larry-ref768",
+      "profiles": ["larry-ref768", "larry-ref544"],
+      "fallback_profiles": ["larry-ref544"],
+      "fallback_policy": "same Ref2VA base and Larry v4-600; explicit requested profile; duration/geometry revalidated",
+      "max_frames": 243,
+      "chunk_tokens": 1024,
+      "query_tile": 128,
+      "enabled": true,
+      "deployment": "managed",
+      "socket": "/dev/shm/h3-unified-larry-gpu4.sock",
+      "spool": "/dev/shm/h3-unified-larry-gpu4",
+      "receipt_family": "ref2va"
+    },
+    {
+      "id": "gpu5",
+      "gpu": 5,
+      "uuid": "GPU-d3558623-deca-c702-3cc0-01b4aa9c667a",
+      "default_profile": "larry-ref768",
+      "profiles": ["larry-ref768", "larry-ref544"],
+      "fallback_profiles": ["larry-ref544"],
+      "fallback_policy": "same Ref2VA base and Larry v4-600; explicit requested profile; duration/geometry revalidated",
+      "max_frames": 243,
+      "chunk_tokens": 1024,
+      "query_tile": 128,
+      "enabled": true,
+      "deployment": "managed",
+      "socket": "/dev/shm/h3-unified-larry-gpu5.sock",
+      "spool": "/dev/shm/h3-unified-larry-gpu5",
+      "receipt_family": "ref2va"
+    }
+  ],
+  "shared": {
+    "gpu": 2,
+    "uuid": "GPU-e6529eb8-aa1f-1d02-5d63-dfb7995bf1eb",
+    "roles": ["condition-preparation", "video-decode", "audio-decode"],
+    "queue": "/home/debian/research/h3-fleet-20261102/spool/gpu2",
+    "python": "/home/user1/ac922-video-a14b-research-20261024/venv/bin/python",
+    "guard_record_builder": "/home/debian/research/m3-orderform-20261102/tools_res/build_guard_record.py",
+    "lightvae_socket": "/dev/shm/h3-fleet-lightvae.sock",
+    "audio_socket": "/dev/shm/h3-fleet-audio.sock",
+    "policy": "one executor queue; trusted h3-prepare-v2 and h3-post-v2 operations only"
+  },
+  "limits": {
+    "temperature_c": 65,
+    "min_free_gpu_mib": 256,
+    "power_limit_w": 300,
+    "min_free_physical_ddr_mib": 8192
+  },
+  "receipts": {
+    "ref2va": {
+      "path": "/home/debian/research/h3-fleet-20261102/larry-native/asset-receipt.json",
+      "base_sha256": "9ca1aef9f4609a56c2c751484013e1b20fe352f892122e5ab0a428fb95a7956e",
+      "lora_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+      "profiles": ["larry-ref544", "larry-ref768"],
+      "verify_actual_file_before_use": true
+    },
+    "fl2va": {
+      "paths": [
+        "/home/debian/research/h3-fleet-20261102/fasth3/candidate/CPU_ASSETS_FL2VA_T2VA.json",
+        "/home/debian/research/h3-fleet-20261102/larry-assets/ASSET_RECEIPT.json"
+      ],
+      "base_sha256": "dd948e08ad0ba3c71bd42f368e283dd82e790f5122a63b276e22a3e0283d0c10",
+      "lora_sha256": "5f3a626cd72c93a8b9318d6760c510bc5092d2ab13aaba1f932c5bab07a416d3",
+      "profiles": ["larry-t2v544", "larry-t2v768"],
+      "verify_actual_file_before_use": true
+    }
+  },
+  "bootstrap_bundles": {
+    "ref2va": {
+      "path": "/home/debian/research/h3-service/data/jobs/ref544-cats-001/bundle",
+      "profile": "larry-ref544",
+      "policy": "load-only bootstrap; never sampled or used as a request input"
+    },
+    "fl2va": {
+      "path": "/home/debian/research/h3-service/data/jobs/t2v544-kobe-001/bundle",
+      "profile": "larry-t2v544",
+      "policy": "load-only bootstrap; never sampled or used as a request input"
+    }
+  }
+}

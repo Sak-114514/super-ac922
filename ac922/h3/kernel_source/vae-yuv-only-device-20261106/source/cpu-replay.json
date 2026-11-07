@@ -1,0 +1,137 @@
+{
+  "scope": "Mac CPU C++ vs archived-RGB-derived and synthetic NumPy references",
+  "ptx": "clang device-source compilation only",
+  "fixtures": {
+    "finite_half_bit_patterns": 63488,
+    "numerical_cases": 5,
+    "nonfinite_and_odd_shape_rejections": 8,
+    "all_output_canaries_unchanged": true
+  },
+  "frames": 739,
+  "compared_yuv_bytes": 1537210368,
+  "clips": [
+    {
+      "clip": "ref544-landscape-cat10s.mp4",
+      "width": 960,
+      "height": 544,
+      "frames": 243,
+      "full_rgb_f32_bytes": 1522851840,
+      "packed_yuv_bytes": 190356480,
+      "compared_yuv_bytes": 380712960,
+      "exact_output_sha256": {
+        "half": "f2bca9ff0d2e0642438ed4414caae756031659e801d0ae81a51ed0a8acc538bf",
+        "float": "1930bd6595438398a5aa4f6354896fb77c461b737ae48f30b7358e93b3b2b65e"
+      },
+      "cpu_median_ms_per_frame": {
+        "half": {
+          "reference": 8.058771,
+          "candidate": 5.1027915
+        },
+        "float": {
+          "reference": 8.044938,
+          "candidate": 5.071999999999999
+        }
+      }
+    },
+    {
+      "clip": "ref544-portrait-cat-window.mp4",
+      "width": 544,
+      "height": 960,
+      "frames": 124,
+      "full_rgb_f32_bytes": 777093120,
+      "packed_yuv_bytes": 97136640,
+      "compared_yuv_bytes": 194273280,
+      "exact_output_sha256": {
+        "half": "212ee54856b61ec21e8028beacdd092d312e52700a46629a50837a89a310dbc6",
+        "float": "bf0cdfa0f9807c9b654cc9f2a1dab697cccc588caa82e4522875cced6923dc78"
+      },
+      "cpu_median_ms_per_frame": {
+        "half": {
+          "reference": 8.093583,
+          "candidate": 4.876375
+        },
+        "float": {
+          "reference": 8.089291,
+          "candidate": 4.839667
+        }
+      }
+    },
+    {
+      "clip": "ref768-portrait-museum.mp4",
+      "width": 768,
+      "height": 1344,
+      "frames": 124,
+      "full_rgb_f32_bytes": 1535901696,
+      "packed_yuv_bytes": 191987712,
+      "compared_yuv_bytes": 383975424,
+      "exact_output_sha256": {
+        "half": "18de3f2d1ab8894bdd205a27dab9f048e21e5e462f10785353c848aef0db6a9d",
+        "float": "be15c97ad319e8f470b2ae5a5ba2c17996e56f1ac9da66870e6e2843cb90d584"
+      },
+      "cpu_median_ms_per_frame": {
+        "half": {
+          "reference": 16.187625,
+          "candidate": 7.813333
+        },
+        "float": {
+          "reference": 16.205958,
+          "candidate": 7.729542
+        }
+      }
+    },
+    {
+      "clip": "t2v544-landscape-astronaut.mp4",
+      "width": 960,
+      "height": 544,
+      "frames": 124,
+      "full_rgb_f32_bytes": 777093120,
+      "packed_yuv_bytes": 97136640,
+      "compared_yuv_bytes": 194273280,
+      "exact_output_sha256": {
+        "half": "4c969c69158969537042c1efc6f44e60705c5cbaf8af1b8ad8c012e386dc0db1",
+        "float": "f3e3263aae87e58912be0d51122c9a48b9639908b0d1576a8f8a8020616ed6a6"
+      },
+      "cpu_median_ms_per_frame": {
+        "half": {
+          "reference": 8.107625,
+          "candidate": 4.348708
+        },
+        "float": {
+          "reference": 8.114458,
+          "candidate": 4.309875
+        }
+      }
+    },
+    {
+      "clip": "t2v768-portrait-chef.mp4",
+      "width": 768,
+      "height": 1344,
+      "frames": 124,
+      "full_rgb_f32_bytes": 1535901696,
+      "packed_yuv_bytes": 191987712,
+      "compared_yuv_bytes": 383975424,
+      "exact_output_sha256": {
+        "half": "9851689639c9663bd5814298b1df3528081afdb6d2212a00808478e3c1ad75f2",
+        "float": "8c6a7670f6152f2f7b0fc2464afe81835a9743a939d788b42bbd00bbff7180c0"
+      },
+      "cpu_median_ms_per_frame": {
+        "half": {
+          "reference": 16.184791,
+          "candidate": 9.600667
+        },
+        "float": {
+          "reference": 16.1785,
+          "candidate": 9.533416
+        }
+      }
+    }
+  ],
+  "sha256": {
+    "pack_cpu.cpp": "4de4d585d04d6a5da73b57698369b25c6ddd7f6c48eff8020a3529abf791513c",
+    "pack_yuv420p.cu": "100f1283b7d239d729cd53ebad9398fc05227fe99e4df3c9915c9be0895030e8",
+    "pixel_math.h": "8e8132ad22c687680b2cd9a15c8da8f9454d2ee6eef575d4963681af329e30eb",
+    "pack_yuv420p.sm70.ptx": "5d7a2d9fd11b2da05c7b7eca341b1446362ba2c88750d1b931a456e63d107b84",
+    "check_cpu.py": "d08eb693d2de37f3e1f6157673ab256765cd46b0644bf5a522bf989c96a8d1b3",
+    "lightvae_worker.py": "0279aa20330ea69c42e5fa6f3ac7691af546749138fb53e522956dadbb18b395"
+  }
+}

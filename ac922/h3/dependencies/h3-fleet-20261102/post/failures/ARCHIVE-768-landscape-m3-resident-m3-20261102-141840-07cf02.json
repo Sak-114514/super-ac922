@@ -1,0 +1,17 @@
+{
+  "status": "PRESERVED_CPU_PREPARE_FAILURE",
+  "from": "/home/debian/research/post/prepared/768-landscape-m3-resident-m3-20261102-141840-07cf02",
+  "to": "/home/debian/research/h3-fleet-20261102/post/failures/768-landscape-m3-resident-m3-20261102-141840-07cf02",
+  "files": {
+    "handoff.log": "bb70d9e422a58b961a0b69559cb96038f0927c67c0b8bc45b49b13e9dde5d1ed",
+    "audio-prepare.log": "040288c22c9ea773f27f684a1dbf4f7b7ecc985dabc69e1a13da0fdc61f3eb1e",
+    "lightvae-prepare.log": "c1e9d0f4ea27582b1481f2c3d690aa971d6a7d9eaec3038fe9f54eabadc1dae0",
+    "lightvae/worker-request.jsonl": "d191d4c66fc642ce8488045617f306edc32fc31efd8cc83930e1d74328167b8c",
+    "lightvae/input/video_vae_input.json": "d470141bb2d2552345b9d0e19ab04f97d61d22fd4294147ec14b098ff99e6740",
+    "handoff/video_vae_input.f32": "8d453e041868b122a61b776d050a279cc201285c9e882e5f9c7e25df6f5d21fb",
+    "handoff/audio_vae_input.f32": "c591f40d693c99a8725df8313727c9105add0a0e9d03885e46621547a1cfd316",
+    "handoff/manifest.json": "0291667fe1bb8249070b04c7ca2ae9d0380f189c51652aa947374473b374d850"
+  },
+  "time_cst": "2026-11-03T00:07:00.255260+08:00",
+  "reason": "audio-refined-context hash remained release-pinned in the stock helper; retry uses the existing per-run shared_stage context override. No GPU, RPC or decode ran."
+}

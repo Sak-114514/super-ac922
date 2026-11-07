@@ -1,0 +1,14 @@
+{
+  "selection": "activeunifiedcontrolplaneonly; oldnumeric dependencies explicitlyfrozen",
+  "excluded_unused_control_helpers": [
+    "unified/service/native_handoff.py",
+    "unified/service/finish_reference_jobs.py",
+    "unified/service/prepare_t2v_job.py",
+    "unified/service/prepare_reference_job.py",
+    "unified/service/start_t2v_worker.py",
+    "unified/service/native_workers.py",
+    "unified/service/resident_entry.py"
+  ],
+  "originals_preserved": true,
+  "reason": "legacytestlaunchersare notproductionAPIentrypoints"
+}
